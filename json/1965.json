@@ -1,0 +1,463 @@
+{
+  "competition": "Moto3",
+  "season": 1965,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Daytona Speedway",
+      "location": "Daytona Beach",
+      "country": "US",
+      "official_name": "United States Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1965-03-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1965-03-20",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-03-21",
+          "time": null,
+          "result": {
+            "winner": "Hugh Anderson",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hugh Anderson",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "West German Grand Prix",
+      "circuit": "Nürburgring Sudschleife",
+      "location": "Nürburg",
+      "country": "DE",
+      "official_name": "West German Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1965-04-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1965-04-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-04-25",
+          "time": null,
+          "result": {
+            "winner": "Hugh Anderson",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hugh Anderson",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Montjuïc Circuit",
+      "location": "Barcelona",
+      "country": "ES",
+      "official_name": "Spanish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1965-05-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1965-05-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-05-09",
+          "time": null,
+          "result": {
+            "winner": "Hugh Anderson",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hugh Anderson",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Rouen-Les-Essarts",
+      "location": "Orival",
+      "country": "FR",
+      "official_name": "French Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1965-05-13",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1965-05-14",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-05-15",
+          "time": null,
+          "result": {
+            "winner": "Hugh Anderson",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hugh Anderson",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Isle of Man TT",
+      "circuit": "Snaefell Mountain Course",
+      "location": "Douglas",
+      "country": "IM",
+      "official_name": "Isle of Man TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1965-06-12",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1965-06-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-06-14",
+          "time": null,
+          "result": {
+            "winner": "Phil Read",
+            "team": "Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Phil Read",
+        "team": "Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1965-06-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1965-06-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-06-26",
+          "time": null,
+          "result": {
+            "winner": "Michelle Duff",
+            "team": "Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Michelle Duff",
+        "team": "Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "East German Grand Prix",
+      "circuit": "Sachsenring",
+      "location": "Hohenstein-Ernstthal",
+      "country": "DE",
+      "official_name": "East German Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1965-07-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1965-07-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-07-18",
+          "time": null,
+          "result": {
+            "winner": "Frank Perris",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Frank Perris",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Czechoslovak Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CZ",
+      "official_name": "Czechoslovak Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1965-07-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1965-07-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-07-25",
+          "time": null,
+          "result": {
+            "winner": "Frank Perris",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Frank Perris",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "Ulster Grand Prix",
+      "circuit": "Dundrod Circuit",
+      "location": "Lisburn",
+      "country": "GB",
+      "official_name": "Ulster Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1965-08-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1965-08-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-08-07",
+          "time": null,
+          "result": {
+            "winner": "Ernst Degner",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ernst Degner",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Finnish Grand Prix",
+      "circuit": "Imatra Circuit",
+      "location": "Imatra",
+      "country": "FI",
+      "official_name": "Finnish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1965-08-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1965-08-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-08-22",
+          "time": null,
+          "result": {
+            "winner": "Hugh Anderson",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hugh Anderson",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Nations Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1965-09-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1965-09-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-09-05",
+          "time": null,
+          "result": {
+            "winner": "Hugh Anderson",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hugh Anderson",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "country": "JP",
+      "official_name": "Japanese Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1965-10-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1965-10-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-10-24",
+          "time": null,
+          "result": {
+            "winner": "Hugh Anderson",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hugh Anderson",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    }
+  ]
+}

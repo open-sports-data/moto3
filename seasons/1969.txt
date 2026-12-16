@@ -1,0 +1,59 @@
+# 1969 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Spanish Grand Prix | Circuito Permanente del Jarama | San Sebastián de los Reyes | Country: ES | Official: Spanish Grand Prix | Class: 125cc
+1969-05-02 TBD | Practice
+1969-05-03 TBD | Qualifying
+1969-05-04 TBD | Race | Winner: Cees van Dongen | Team: Suzuki
+
+Round 2 | West German Grand Prix | Hockenheimring | Hockenheim | Country: DE | Official: West German Grand Prix | Class: 125cc
+1969-05-09 TBD | Practice
+1969-05-10 TBD | Qualifying
+1969-05-11 TBD | Race | Winner: Dave Simmonds | Team: Kawasaki
+
+Round 3 | French Grand Prix | Le Mans Bugatti | Le Mans | Country: FR | Official: French Grand Prix | Class: 125cc
+1969-05-16 TBD | Practice
+1969-05-17 TBD | Qualifying
+1969-05-18 TBD | Race | Winner: Jean Auréal | Team: Yamaha
+
+Round 4 | Isle of Man TT | Snaefell Mountain Course | Douglas | Country: IM | Official: Isle of Man TT | Class: 125cc
+1969-06-11 TBD | Practice
+1969-06-12 TBD | Qualifying
+1969-06-13 TBD | Race | Winner: Dave Simmonds | Team: Kawasaki
+
+Round 5 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT | Class: 125cc
+1969-06-26 TBD | Practice
+1969-06-27 TBD | Qualifying
+1969-06-28 TBD | Race | Winner: Dave Simmonds | Team: Kawasaki
+
+Round 6 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Country: BE | Official: Belgian Grand Prix | Class: 125cc
+1969-07-04 TBD | Practice
+1969-07-05 TBD | Qualifying
+1969-07-06 TBD | Race | Winner: Dave Simmonds | Team: Kawasaki
+
+Round 7 | East German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: East German Grand Prix | Class: 125cc
+1969-07-11 TBD | Practice
+1969-07-12 TBD | Qualifying
+1969-07-13 TBD | Race | Winner: Dave Simmonds | Team: Kawasaki
+
+Round 8 | Czechoslovak Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Czechoslovak Grand Prix | Class: 125cc
+1969-07-18 TBD | Practice
+1969-07-19 TBD | Qualifying
+1969-07-20 TBD | Race | Winner: Dave Simmonds | Team: Kawasaki
+
+Round 9 | Finnish Grand Prix | Imatra Circuit | Imatra | Country: FI | Official: Finnish Grand Prix | Class: 125cc
+1969-08-01 TBD | Practice
+1969-08-02 TBD | Qualifying
+1969-08-03 TBD | Race | Winner: Dave Simmonds | Team: Kawasaki
+
+Round 10 | Nations Grand Prix | Imola | Imola | Country: IT | Official: Nations Grand Prix | Class: 125cc
+1969-09-05 TBD | Practice
+1969-09-06 TBD | Qualifying
+1969-09-07 TBD | Race | Winner: Dave Simmonds | Team: Kawasaki
+
+Round 11 | Yugoslavian Grand Prix | Opatija Circuit | Opatija | Country: HR | Official: Yugoslavian Grand Prix | Class: 125cc
+1969-09-12 TBD | Practice
+1969-09-13 TBD | Qualifying
+1969-09-14 TBD | Race | Winner: Dieter Braun | Team: Suzuki

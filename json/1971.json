@@ -1,0 +1,425 @@
+{
+  "competition": "Moto3",
+  "season": 1971,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Salzburgring",
+      "location": "Koppl",
+      "country": "AT",
+      "official_name": "Austrian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1971-05-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1971-05-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1971-05-09",
+          "time": null,
+          "result": {
+            "winner": "Angel Nieto",
+            "team": "Derbi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Angel Nieto",
+        "team": "Derbi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "West German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "country": "DE",
+      "official_name": "West German Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1971-05-14",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1971-05-15",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1971-05-16",
+          "time": null,
+          "result": {
+            "winner": "Dave Simmonds",
+            "team": "Kawasaki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dave Simmonds",
+        "team": "Kawasaki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Isle of Man TT",
+      "circuit": "Snaefell Mountain Course",
+      "location": "Douglas",
+      "country": "IM",
+      "official_name": "Isle of Man TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1971-06-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1971-06-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1971-06-12",
+          "time": null,
+          "result": {
+            "winner": "Chas Mortimer",
+            "team": "Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Chas Mortimer",
+        "team": "Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1971-06-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1971-06-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1971-06-26",
+          "time": null,
+          "result": {
+            "winner": "Angel Nieto",
+            "team": "Derbi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Angel Nieto",
+        "team": "Derbi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Spa",
+      "country": "BE",
+      "official_name": "Belgian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1971-07-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1971-07-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1971-07-04",
+          "time": null,
+          "result": {
+            "winner": "Barry Sheene",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Barry Sheene",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "East German Grand Prix",
+      "circuit": "Sachsenring",
+      "location": "Hohenstein-Ernstthal",
+      "country": "DD",
+      "official_name": "East German Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1971-07-09",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1971-07-10",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1971-07-11",
+          "time": null,
+          "result": {
+            "winner": "Angel Nieto",
+            "team": "Derbi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Angel Nieto",
+        "team": "Derbi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Czechoslovak Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CS",
+      "official_name": "Czechoslovak Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1971-07-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1971-07-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1971-07-18",
+          "time": null,
+          "result": {
+            "winner": "Angel Nieto",
+            "team": "Derbi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Angel Nieto",
+        "team": "Derbi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Swedish Grand Prix",
+      "circuit": "Anderstorp",
+      "location": "Anderstorp",
+      "country": "SE",
+      "official_name": "Swedish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1971-07-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1971-07-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1971-07-25",
+          "time": null,
+          "result": {
+            "winner": "Barry Sheene",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Barry Sheene",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "Finnish Grand Prix",
+      "circuit": "Imatra Circuit",
+      "location": "Imatra",
+      "country": "FI",
+      "official_name": "Finnish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1971-07-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1971-07-31",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1971-08-01",
+          "time": null,
+          "result": {
+            "winner": "Barry Sheene",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Barry Sheene",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Nations Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1971-09-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1971-09-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1971-09-12",
+          "time": null,
+          "result": {
+            "winner": "Gilberto Parlotti",
+            "team": "Morbidelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Gilberto Parlotti",
+        "team": "Morbidelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito Permanente del Jarama",
+      "location": "San Sebastián de los Reyes",
+      "country": "ES",
+      "official_name": "Spanish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1971-09-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1971-09-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1971-09-26",
+          "time": null,
+          "result": {
+            "winner": "Angel Nieto",
+            "team": "Derbi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Angel Nieto",
+        "team": "Derbi"
+      },
+      "sprint_result": null
+    }
+  ]
+}

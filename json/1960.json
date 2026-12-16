@@ -1,0 +1,197 @@
+{
+  "competition": "Moto3",
+  "season": 1960,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Isle of Man TT",
+      "circuit": "Snaefell Mountain Course",
+      "location": "Douglas",
+      "country": "IM",
+      "official_name": "Isle of Man TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1960-06-15",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1960-06-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1960-06-17",
+          "time": null,
+          "result": {
+            "winner": "Carlo Ubbiali",
+            "team": "MV Agusta"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Carlo Ubbiali",
+        "team": "MV Agusta"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1960-06-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1960-06-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1960-06-25",
+          "time": null,
+          "result": {
+            "winner": "Carlo Ubbiali",
+            "team": "MV Agusta"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Carlo Ubbiali",
+        "team": "MV Agusta"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "country": "BE",
+      "official_name": "Belgian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1960-07-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1960-07-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1960-07-03",
+          "time": null,
+          "result": {
+            "winner": "Ernst Degner",
+            "team": "MZ"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ernst Degner",
+        "team": "MZ"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Ulster Grand Prix",
+      "circuit": "Dundrod Circuit",
+      "location": "Lisburn",
+      "country": "GB",
+      "official_name": "Ulster Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1960-08-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1960-08-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1960-08-06",
+          "time": null,
+          "result": {
+            "winner": "Carlo Ubbiali",
+            "team": "MV Agusta"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Carlo Ubbiali",
+        "team": "MV Agusta"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Nations Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1960-09-09",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1960-09-10",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1960-09-11",
+          "time": null,
+          "result": {
+            "winner": "Carlo Ubbiali",
+            "team": "MV Agusta"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Carlo Ubbiali",
+        "team": "MV Agusta"
+      },
+      "sprint_result": null
+    }
+  ]
+}

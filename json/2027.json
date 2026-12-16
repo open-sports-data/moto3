@@ -1,0 +1,1085 @@
+{
+  "competition": "Moto3",
+  "season": 2027,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Thailand Grand Prix",
+      "circuit": "Buriram International Circuit",
+      "location": "Buriram",
+      "country": "TH",
+      "official_name": "Grand Prix of Thailand",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-03-05",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-03-05",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-03-06",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-03-06",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-03-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-03-07",
+          "time": "05:00"
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Qatar Grand Prix",
+      "circuit": "Lusail International Circuit",
+      "location": "Lusail",
+      "country": "QA",
+      "official_name": "Grand Prix of Qatar",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-03-12",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-03-12",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-03-13",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-03-13",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-03-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-03-14",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autódromo Internacional Ayrton Senna",
+      "location": "Goiânia",
+      "country": "BR",
+      "official_name": "Grand Prix of Brazil",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-04-02",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-04-02",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-04-03",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-04-03",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-04-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-04-04",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autódromo Oscar Alfredo Gálvez",
+      "location": "Buenos Aires",
+      "country": "AR",
+      "official_name": "Grand Prix of Argentina",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-04-09",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-04-09",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-04-10",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-04-10",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-04-10",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-04-11",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Circuit of the Americas",
+      "location": "Austin",
+      "country": "US",
+      "official_name": "Grand Prix of the United States",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-04-23",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-04-23",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-04-24",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-04-24",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-04-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-04-25",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Grand Prix of Spain",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-05-07",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-05-07",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-05-08",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-05-08",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-05-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-05-09",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Bugatti Circuit",
+      "location": "Le Mans",
+      "country": "FR",
+      "official_name": "Grand Prix of France",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-05-14",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-05-14",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-05-15",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-05-15",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-05-15",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-05-16",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Mugello Circuit",
+      "location": "Scarperia e San Piero",
+      "country": "IT",
+      "official_name": "Grand Prix of Italy",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-05-28",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-05-28",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-05-29",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-05-29",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-05-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-05-30",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "Catalan Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "Grand Prix of Catalonia",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-06-11",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-06-11",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-06-12",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-06-12",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-06-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-06-13",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Grand Prix of the Netherlands",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-06-25",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-06-25",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-06-26",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-06-26",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-06-26",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-06-27",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Sachsenring",
+      "location": "Hohenstein-Ernstthal",
+      "country": "DE",
+      "official_name": "Grand Prix of Germany",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-07-09",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-07-09",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-07-10",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-07-10",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-07-10",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-07-11",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Czech Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CZ",
+      "official_name": "Grand Prix of Czechia",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-07-16",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-07-16",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-07-17",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-07-17",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-07-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-07-18",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "country": "GB",
+      "official_name": "Grand Prix of Great Britain",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-08-13",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-08-13",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-08-14",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-08-14",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-08-14",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-08-15",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 14,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "country": "AT",
+      "official_name": "Grand Prix of Austria",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-08-27",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-08-27",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-08-28",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-08-28",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-08-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-08-29",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 15,
+      "grand_prix": "San Marino and Rimini Riviera Grand Prix",
+      "circuit": "Misano World Circuit",
+      "location": "Misano Adriatico",
+      "country": "SM",
+      "official_name": "Grand Prix of San Marino and the Rimini Riviera",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-09-10",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-09-10",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-09-11",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-09-11",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-09-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-09-12",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 16,
+      "grand_prix": "Aragon Grand Prix",
+      "circuit": "MotorLand Aragón",
+      "location": "Alcañiz",
+      "country": "None",
+      "official_name": "Grand Prix of Aragon",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-09-17",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-09-17",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-09-18",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-09-18",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-09-18",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-09-19",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 17,
+      "grand_prix": "Portuguese Grand Prix",
+      "circuit": "Autódromo Internacional do Algarve",
+      "location": "Portimão",
+      "country": "PT",
+      "official_name": "Grand Prix of Portugal",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-10-01",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-10-01",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-10-02",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-10-02",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-10-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-10-03",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 18,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Twin Ring Motegi",
+      "location": "Motegi",
+      "country": "JP",
+      "official_name": "Grand Prix of Japan",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-10-15",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-10-15",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-10-16",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-10-16",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-10-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-10-17",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 19,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Sepang",
+      "country": "MY",
+      "official_name": "Grand Prix of Malaysia",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-10-22",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-10-22",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-10-23",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-10-23",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-10-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-10-24",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 20,
+      "grand_prix": "Indonesian Grand Prix",
+      "circuit": "Mandalika International Street Circuit",
+      "location": "Mandalika",
+      "country": "ID",
+      "official_name": "Grand Prix of Indonesia",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-10-29",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-10-29",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-10-30",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-10-30",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-10-30",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-10-31",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 21,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Adelaide Street Circuit",
+      "location": "Adelaide",
+      "country": "AU",
+      "official_name": "Red Bull Grand Prix of Australia",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-11-12",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-11-12",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-11-13",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-11-13",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-11-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-11-14",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 22,
+      "grand_prix": "Valencian Grand Prix",
+      "circuit": "Circuit Ricardo Tormo",
+      "location": "Valencia",
+      "country": "ES",
+      "official_name": "Grand Prix of Valencia",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-11-26",
+          "time": null
+        },
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2027-11-26",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-11-27",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2027-11-27",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2027-11-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-11-28",
+          "time": null
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    }
+  ]
+}

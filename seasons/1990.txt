@@ -1,0 +1,74 @@
+# 1990 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Country: JP | Official: Kibun Japanese Grand Prix | Class: 125cc
+1990-03-23 TBD | Practice
+1990-03-24 TBD | Qualifying
+1990-03-25 TBD | Race | Winner: Hans Spaan | Team: Sharp-Samson Racing Team
+
+Round 2 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio de España | Class: 125cc
+1990-05-04 TBD | Practice
+1990-05-05 TBD | Qualifying
+1990-05-06 TBD | Race | Winner: Jorge Martínez | Team: Ducados JJ Cobas
+
+Round 3 | Italian Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: G.P d'Italia | Class: 125cc
+1990-05-18 TBD | Practice
+1990-05-19 TBD | Qualifying
+1990-05-20 TBD | Race | Winner: Jorge Martínez | Team: Ducados JJ Cobas
+
+Round 4 | German Grand Prix | Nürburgring | Nürburg | Country: DE | Official: Großer Preis von Deutschland | Class: 125cc
+1990-05-25 TBD | Practice
+1990-05-26 TBD | Qualifying
+1990-05-27 TBD | Race | Winner: Doriano Romboni | Team: Moto Club Crostolo
+
+Round 5 | Austrian Grand Prix | Salzburgring | Plainfeld | Country: AT | Official: Großer Preis von Österreich | Class: 125cc
+1990-06-08 TBD | Practice
+1990-06-09 TBD | Qualifying
+1990-06-10 TBD | Race | Winner: Jorge Martínez | Team: Ducados JJ Cobas
+
+Round 6 | Yugoslavian Grand Prix | Automotodrom Rijeka | Čavle | Country: YU | Official: Yu Grand Prix | Class: 125cc
+1990-06-15 TBD | Practice
+1990-06-16 TBD | Qualifying
+1990-06-17 TBD | Race | Winner: Stefan Prein | Team: Lanson Honda Racing
+
+Round 7 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT | Class: 125cc
+1990-06-28 TBD | Practice
+1990-06-29 TBD | Qualifying
+1990-06-30 TBD | Race | Winner: Doriano Romboni | Team: Moto Club Crostolo
+
+Round 8 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Country: BE | Official: Belgian Motorcycle Grand Prix | Class: 125cc
+1990-07-05 TBD | Practice
+1990-07-06 TBD | Qualifying
+1990-07-07 TBD | Race | Winner: Hans Spaan | Team: Sharp-Samson Racing Team
+
+Round 9 | French Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Grand Prix de France | Class: 125cc
+1990-07-20 TBD | Practice
+1990-07-21 TBD | Qualifying
+1990-07-22 TBD | Race | Winner: Hans Spaan | Team: Sharp-Samson Racing Team
+
+Round 10 | British Grand Prix | Donington Park | Castle Donington | Country: GB | Official: Shell British Motorcycle Grand Prix | Class: 125cc
+1990-08-03 TBD | Practice
+1990-08-04 TBD | Qualifying
+1990-08-05 TBD | Race | Winner: Loris Capirossi | Team: AGV Pileri Corse
+
+Round 11 | Swedish Grand Prix | Scandinavian Raceway | Anderstorp | Country: SE | Official: Nordic TT | Class: 125cc
+1990-08-10 TBD | Practice
+1990-08-11 TBD | Qualifying
+1990-08-12 TBD | Race | Winner: Hans Spaan | Team: Sharp-Samson Racing Team
+
+Round 12 | Czech Republic Grand Prix | Brno Circuit | Brno | Country: CS | Official: Grand Prix Brno-CSFR | Class: 125cc
+1990-08-24 TBD | Practice
+1990-08-25 TBD | Qualifying
+1990-08-26 TBD | Race | Winner: Hans Spaan | Team: Sharp-Samson Racing Team
+
+Round 13 | Hungarian Grand Prix | Hungaroring | Mogyoród | Country: HU | Official: Grand Prix Magyar Nagydíj | Class: 125cc
+1990-08-31 TBD | Practice
+1990-09-01 TBD | Qualifying
+1990-09-02 TBD | Race | Winner: Loris Capirossi | Team: AGV Pileri Corse
+
+Round 14 | Australian Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: Drink/Drive Australian Motorcycle Grand Prix | Class: 125cc
+1990-09-14 TBD | Practice
+1990-09-15 TBD | Qualifying
+1990-09-16 TBD | Race | Winner: Loris Capirossi | Team: AGV Pileri Corse

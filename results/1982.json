@@ -1,0 +1,2569 @@
+{
+  "season": 1982,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1982_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Argentine Grand Prix",
+      "date": "1982-03-29",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Angel Nieto",
+              "team": "Garelli"
+            },
+            {
+              "pos": 2,
+              "driver": "Ricardo Tormo",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 3,
+              "driver": "Willy Perez",
+              "team": "MBA"
+            },
+            {
+              "pos": 4,
+              "driver": "August Auinger",
+              "team": "MBA"
+            },
+            {
+              "pos": 5,
+              "driver": "Iván Palazzese",
+              "team": "MBA"
+            },
+            {
+              "pos": 6,
+              "driver": "Pier Paolo Bianchi",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 7,
+              "driver": "Hugo Vignetti",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 8,
+              "driver": "Eugenio Lazzarini",
+              "team": "Garelli"
+            },
+            {
+              "pos": 9,
+              "driver": "Gerhard Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 10,
+              "driver": "Per-Edward Carlsson",
+              "team": "MBA"
+            },
+            {
+              "pos": 11,
+              "driver": "Miguel Gonzales",
+              "team": "MBA"
+            },
+            {
+              "pos": 12,
+              "driver": "Norberto Gatti",
+              "team": "MBA"
+            },
+            {
+              "pos": 13,
+              "driver": "Oscar Recouso",
+              "team": "MBA"
+            },
+            {
+              "pos": 14,
+              "driver": "Jose Luis Sosa",
+              "team": "MBA"
+            },
+            {
+              "pos": 15,
+              "driver": "Jean-Claude Selini",
+              "team": "MBA"
+            },
+            {
+              "pos": 16,
+              "driver": "Juan Bocoy",
+              "team": "MBA"
+            },
+            {
+              "pos": 17,
+              "driver": "Fabian Gonzales",
+              "team": "MBA"
+            },
+            {
+              "pos": 18,
+              "driver": "Antonio Barbosa",
+              "team": "Honda"
+            },
+            {
+              "pos": "retired",
+              "driver": "Hans Müller",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alfred Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alex Bedford",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Henk van Kessel",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Peter Sommer",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Andreas Sanches-Marin",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Ivan Troisi",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Franco Incorvaia",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Dario Casais",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jaime Bustamante",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Miguel Gugliara",
+              "team": "MBA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Austrian Grand Prix",
+      "date": "1982-05-02",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Angel Nieto",
+              "team": "Garelli"
+            },
+            {
+              "pos": 2,
+              "driver": "August Auinger",
+              "team": "MBA"
+            },
+            {
+              "pos": 3,
+              "driver": "Pier Paolo Bianchi",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 4,
+              "driver": "Hans Müller",
+              "team": "MBA"
+            },
+            {
+              "pos": 5,
+              "driver": "Pier Luigi Aldrovandi",
+              "team": "MBA"
+            },
+            {
+              "pos": 6,
+              "driver": "Hans Hummel",
+              "team": "Sachs"
+            },
+            {
+              "pos": 7,
+              "driver": "Erich Klein",
+              "team": "MBA"
+            },
+            {
+              "pos": 8,
+              "driver": "Helmut Lichtenberg",
+              "team": "MBA"
+            },
+            {
+              "pos": 9,
+              "driver": "Alfred Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 10,
+              "driver": "Maurizio Vitali",
+              "team": "MBA"
+            },
+            {
+              "pos": 11,
+              "driver": "Olivier Liégeois",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 12,
+              "driver": "Matti Kinnunen",
+              "team": "MBA"
+            },
+            {
+              "pos": 13,
+              "driver": "Peter Sommer",
+              "team": "MBA"
+            },
+            {
+              "pos": 14,
+              "driver": "Theo Timmer",
+              "team": "MBA"
+            },
+            {
+              "pos": 15,
+              "driver": "Johnny Wickström",
+              "team": "MBA"
+            },
+            {
+              "pos": 16,
+              "driver": "Hugo Vignetti",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 17,
+              "driver": "Alex Bedford",
+              "team": "MBA"
+            },
+            {
+              "pos": 18,
+              "driver": "Robert Bauer",
+              "team": "MBA"
+            },
+            {
+              "pos": 19,
+              "driver": "Lucio Pietroniro",
+              "team": "MBA"
+            },
+            {
+              "pos": 20,
+              "driver": "Werner Schmied",
+              "team": "MBA"
+            },
+            {
+              "pos": 21,
+              "driver": "Thomas Pedersen",
+              "team": "MBA"
+            },
+            {
+              "pos": 22,
+              "driver": "Heinz Pristavnik",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Eugenio Lazzarini",
+              "team": "Garelli"
+            },
+            {
+              "pos": "retired",
+              "driver": "Iván Palazzese",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Ricardo Tormo",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Jean-Claude Selini",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Willy Perez",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not start",
+              "driver": "Gerhard Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bruno Kneubühler",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Stefan Dörflinger",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Henk van Kessel",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not start",
+              "driver": "Per-Edward Carlsson",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not start",
+              "driver": "Andreas Sanches-Marin",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Per Larsen",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Joe Genoud",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Janos Drapal",
+              "team": "Bartol"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Hagen Klein",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jan Eggens",
+              "team": "EGA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alojz Pavlic",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Günter Leitner",
+              "team": "MBA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "French Grand Prix",
+      "date": "1982-05-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Jean-Claude Selini",
+              "team": "MBA"
+            },
+            {
+              "pos": 2,
+              "driver": "Johnny Wickström",
+              "team": "MBA"
+            },
+            {
+              "pos": 3,
+              "driver": "Hugo Vignetti",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 4,
+              "driver": "Willy Perez",
+              "team": "MBA"
+            },
+            {
+              "pos": 5,
+              "driver": "Matti Kinnunen",
+              "team": "MBA"
+            },
+            {
+              "pos": 6,
+              "driver": "Alfred Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 7,
+              "driver": "Gerhard Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 8,
+              "driver": "Olivier Liégeois",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Bedford",
+              "team": "MBA"
+            },
+            {
+              "pos": 10,
+              "driver": "Esa Kytölä",
+              "team": "MBA"
+            },
+            {
+              "pos": 11,
+              "driver": "Per-Edward Carlsson",
+              "team": "MBA"
+            },
+            {
+              "pos": 12,
+              "driver": "Jacky Hutteau",
+              "team": "MBA"
+            },
+            {
+              "pos": 13,
+              "driver": "Henk van Kessel",
+              "team": "MBA"
+            },
+            {
+              "pos": 14,
+              "driver": "Lucio Pietroniro",
+              "team": "MBA"
+            },
+            {
+              "pos": 15,
+              "driver": "Jan Bäckström",
+              "team": "MBA"
+            },
+            {
+              "pos": 16,
+              "driver": "Andreas Sanches-Marin",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 17,
+              "driver": "Paul Bordes",
+              "team": "MBA"
+            },
+            {
+              "pos": 18,
+              "driver": "Frédéric Michel",
+              "team": "MBA"
+            },
+            {
+              "pos": 19,
+              "driver": "Werner Schmied",
+              "team": "MBA"
+            },
+            {
+              "pos": 20,
+              "driver": "François Wirtz",
+              "team": "MBA"
+            },
+            {
+              "pos": 21,
+              "driver": "Iván Palazzese",
+              "team": "MBA"
+            },
+            {
+              "pos": "withdrew",
+              "driver": "Angel Nieto",
+              "team": "Garelli"
+            },
+            {
+              "pos": "withdrew",
+              "driver": "Eugenio Lazzarini",
+              "team": "Garelli"
+            },
+            {
+              "pos": "retired",
+              "driver": "Pier Paolo Bianchi",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "withdrew",
+              "driver": "Ricardo Tormo",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "August Auinger",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Pier Luigi Aldrovandi",
+              "team": "MBA"
+            },
+            {
+              "pos": "withdrew",
+              "driver": "Hans Müller",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Maurizio Vitali",
+              "team": "MBA"
+            },
+            {
+              "pos": "withdrew",
+              "driver": "Bruno Kneubühler",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Erich Klein",
+              "team": "MBA"
+            },
+            {
+              "pos": "withdrew",
+              "driver": "Stefan Dörflinger",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Peter Sommer",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bady Hassaine",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Joe Genoud",
+              "team": "MBA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1982-05-23",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Angel Nieto",
+              "team": "Garelli"
+            },
+            {
+              "pos": 2,
+              "driver": "Eugenio Lazzarini",
+              "team": "Garelli"
+            },
+            {
+              "pos": 3,
+              "driver": "Pier Luigi Aldrovandi",
+              "team": "MBA"
+            },
+            {
+              "pos": 4,
+              "driver": "Hans Müller",
+              "team": "MBA"
+            },
+            {
+              "pos": 5,
+              "driver": "Jean-Claude Selini",
+              "team": "MBA"
+            },
+            {
+              "pos": 6,
+              "driver": "Johnny Wickström",
+              "team": "MBA"
+            },
+            {
+              "pos": 7,
+              "driver": "Bruno Kneubühler",
+              "team": "MBA"
+            },
+            {
+              "pos": 8,
+              "driver": "Ricardo Tormo",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 9,
+              "driver": "Maurizio Vitali",
+              "team": "MBA"
+            },
+            {
+              "pos": 10,
+              "driver": "Gerhard Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 11,
+              "driver": "Alfred Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 12,
+              "driver": "Per-Edward Carlsson",
+              "team": "MBA"
+            },
+            {
+              "pos": 13,
+              "driver": "Matti Kinnunen",
+              "team": "MBA"
+            },
+            {
+              "pos": 14,
+              "driver": "Willy Perez",
+              "team": "MBA"
+            },
+            {
+              "pos": 15,
+              "driver": "Jacky Hutteau",
+              "team": "MBA"
+            },
+            {
+              "pos": 16,
+              "driver": "Henk van Kessel",
+              "team": "MBA"
+            },
+            {
+              "pos": 17,
+              "driver": "Erich Klein",
+              "team": "MBA"
+            },
+            {
+              "pos": 18,
+              "driver": "Peter Sommer",
+              "team": "MBA"
+            },
+            {
+              "pos": 19,
+              "driver": "Giuseppe Ascareggi",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Iván Palazzese",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Pier Paolo Bianchi",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "August Auinger",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Hugo Vignetti",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Olivier Liégeois",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Stefan Dörflinger",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alex Bedford",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Andreas Sanches-Marin",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Theo Timmer",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jan Bäckström",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bady Hassaine",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Antonio Boronat",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Pablo Cegarra",
+              "team": "Sanvenero"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1982-05-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Angel Nieto",
+              "team": "Garelli"
+            },
+            {
+              "pos": 2,
+              "driver": "Pier Paolo Bianchi",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 3,
+              "driver": "Iván Palazzese",
+              "team": "MBA"
+            },
+            {
+              "pos": 4,
+              "driver": "Pier Luigi Aldrovandi",
+              "team": "MBA"
+            },
+            {
+              "pos": 5,
+              "driver": "Hugo Vignetti",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 6,
+              "driver": "Hans Müller",
+              "team": "MBA"
+            },
+            {
+              "pos": 7,
+              "driver": "Bruno Kneubühler",
+              "team": "MBA"
+            },
+            {
+              "pos": 8,
+              "driver": "Johnny Wickström",
+              "team": "MBA"
+            },
+            {
+              "pos": 9,
+              "driver": "Domenico Brigaglia",
+              "team": "MBA"
+            },
+            {
+              "pos": 10,
+              "driver": "Libero Piccirillo",
+              "team": "MBA"
+            },
+            {
+              "pos": 11,
+              "driver": "Roberto Ruosi",
+              "team": "MBA"
+            },
+            {
+              "pos": 12,
+              "driver": "Stefano Caracchi",
+              "team": "MBA"
+            },
+            {
+              "pos": 13,
+              "driver": "Jason Mraz (col)",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 14,
+              "driver": "Matti Kinnunen",
+              "team": "MBA"
+            },
+            {
+              "pos": 15,
+              "driver": "Alex Bedford",
+              "team": "MBA"
+            },
+            {
+              "pos": 16,
+              "driver": "Jacky Hutteau",
+              "team": "MBA"
+            },
+            {
+              "pos": 17,
+              "driver": "Alfred Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 18,
+              "driver": "Andreas Sanches-Marin",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 19,
+              "driver": "Per Larsen",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Eugenio Lazzarini",
+              "team": "Garelli"
+            },
+            {
+              "pos": "retired",
+              "driver": "Ricardo Tormo",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "August Auinger",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Claude Selini",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Willy Perez",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Maurizio Vitali",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Gerhard Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Erich Klein",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Stefan Dörflinger",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Henk van Kessel",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Per-Edward Carlsson",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Fausto Gresini",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Ezio Mischiatti",
+              "team": "MBA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Dutch TT",
+      "date": "1982-06-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Angel Nieto",
+              "team": "Garelli"
+            },
+            {
+              "pos": 2,
+              "driver": "Eugenio Lazzarini",
+              "team": "Garelli"
+            },
+            {
+              "pos": 3,
+              "driver": "Pier Luigi Aldrovandi",
+              "team": "MBA"
+            },
+            {
+              "pos": 4,
+              "driver": "Hans Müller",
+              "team": "MBA"
+            },
+            {
+              "pos": 5,
+              "driver": "Ricardo Tormo",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 6,
+              "driver": "Iván Palazzese",
+              "team": "MBA"
+            },
+            {
+              "pos": 7,
+              "driver": "Jean-Claude Selini",
+              "team": "MBA"
+            },
+            {
+              "pos": 8,
+              "driver": "Hugo Vignetti",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 9,
+              "driver": "Gerhard Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 10,
+              "driver": "Johnny Wickström",
+              "team": "MBA"
+            },
+            {
+              "pos": 11,
+              "driver": "Erich Klein",
+              "team": "MBA"
+            },
+            {
+              "pos": 12,
+              "driver": "Per-Edward Carlsson",
+              "team": "MBA"
+            },
+            {
+              "pos": 13,
+              "driver": "Alfred Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 14,
+              "driver": "Andreas Sanches-Marin",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 15,
+              "driver": "Roberto Ruosi",
+              "team": "MBA"
+            },
+            {
+              "pos": 16,
+              "driver": "Jacky Hutteau",
+              "team": "MBA"
+            },
+            {
+              "pos": 17,
+              "driver": "Anton Straver",
+              "team": "MBA"
+            },
+            {
+              "pos": 18,
+              "driver": "Jan Bäckström",
+              "team": "MBA"
+            },
+            {
+              "pos": 19,
+              "driver": "Lucio Pietroniro",
+              "team": "MBA"
+            },
+            {
+              "pos": 20,
+              "driver": "Theo Timmer",
+              "team": "MBA"
+            },
+            {
+              "pos": 21,
+              "driver": "Kees van der Ven",
+              "team": "MBA"
+            },
+            {
+              "pos": 22,
+              "driver": "Hans Spaan",
+              "team": "MBA"
+            },
+            {
+              "pos": 23,
+              "driver": "Helmut Lichtenberg",
+              "team": "MBA"
+            },
+            {
+              "pos": 24,
+              "driver": "Jan Huberts",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Pier Paolo Bianchi",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "August Auinger",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Willy Perez",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Maurizio Vitali",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bruno Kneubühler",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Matti Kinnunen",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Hans Hummel",
+              "team": "Sachs"
+            },
+            {
+              "pos": "retired",
+              "driver": "Olivier Liégeois",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Stefan Dörflinger",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alex Bedford",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Henk van Kessel",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Willem Heykoop",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Per Larsen",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Robert Bauer",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Giuseppe Ascareggi",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Chris Baert",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Reiner Koster",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Joe Genoud",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Hagen Klein",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "George Looijesteijn",
+              "team": "EGA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Belgian Grand Prix",
+      "date": "1982-07-04",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ricardo Tormo",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 2,
+              "driver": "Eugenio Lazzarini",
+              "team": "Garelli"
+            },
+            {
+              "pos": 3,
+              "driver": "Pier Paolo Bianchi",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 4,
+              "driver": "Hans Müller",
+              "team": "MBA"
+            },
+            {
+              "pos": 5,
+              "driver": "Angel Nieto",
+              "team": "Garelli"
+            },
+            {
+              "pos": 6,
+              "driver": "August Auinger",
+              "team": "MBA"
+            },
+            {
+              "pos": 7,
+              "driver": "Jean-Claude Selini",
+              "team": "MBA"
+            },
+            {
+              "pos": 8,
+              "driver": "Hugo Vignetti",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 9,
+              "driver": "Gerhard Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 10,
+              "driver": "Willy Perez",
+              "team": "MBA"
+            },
+            {
+              "pos": 11,
+              "driver": "Johnny Wickström",
+              "team": "MBA"
+            },
+            {
+              "pos": 12,
+              "driver": "Willem Heykoop",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 13,
+              "driver": "Alex Bedford",
+              "team": "MBA"
+            },
+            {
+              "pos": 14,
+              "driver": "Matti Kinnunen",
+              "team": "MBA"
+            },
+            {
+              "pos": 15,
+              "driver": "Anton Straver",
+              "team": "MBA"
+            },
+            {
+              "pos": 16,
+              "driver": "Lucio Pietroniro",
+              "team": "MBA"
+            },
+            {
+              "pos": 17,
+              "driver": "Erich Klein",
+              "team": "MBA"
+            },
+            {
+              "pos": 18,
+              "driver": "Esa Kytölä",
+              "team": "MBA"
+            },
+            {
+              "pos": 19,
+              "driver": "Andreas Sanches-Marin",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 20,
+              "driver": "Jacky Hutteau",
+              "team": "MBA"
+            },
+            {
+              "pos": 21,
+              "driver": "Helmut Lichtenberg",
+              "team": "MBA"
+            },
+            {
+              "pos": 22,
+              "driver": "Frédéric Michel",
+              "team": "MBA"
+            },
+            {
+              "pos": 23,
+              "driver": "Kees van der Ven",
+              "team": "MBA"
+            },
+            {
+              "pos": 24,
+              "driver": "Serge Julin",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Iván Palazzese",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Pier Luigi Aldrovandi",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Maurizio Vitali",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alfred Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Roberto Ruosi",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Olivier Liégeois",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Stefan Dörflinger",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Henk van Kessel",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Per-Edward Carlsson",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jan Bäckström",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Paul Bordes",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Per Larsen",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Reiner Koster",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "René Renier",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "George Looijesteijn",
+              "team": "EGA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Freddy Blaise",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Luc Beugnier",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Yugoslavian Grand Prix",
+      "date": "1982-07-18",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Eugenio Lazzarini",
+              "team": "Garelli"
+            },
+            {
+              "pos": 2,
+              "driver": "Pier Paolo Bianchi",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 3,
+              "driver": "Angel Nieto",
+              "team": "Garelli"
+            },
+            {
+              "pos": 4,
+              "driver": "Maurizio Vitali",
+              "team": "MBA"
+            },
+            {
+              "pos": 5,
+              "driver": "Iván Palazzese",
+              "team": "MBA"
+            },
+            {
+              "pos": 6,
+              "driver": "Pier Luigi Aldrovandi",
+              "team": "MBA"
+            },
+            {
+              "pos": 7,
+              "driver": "Roberto Ruosi",
+              "team": "MBA"
+            },
+            {
+              "pos": 8,
+              "driver": "Stefan Dörflinger",
+              "team": "MBA"
+            },
+            {
+              "pos": 9,
+              "driver": "Gerhard Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 10,
+              "driver": "Domenico Brigaglia",
+              "team": "MBA"
+            },
+            {
+              "pos": 11,
+              "driver": "Matti Kinnunen",
+              "team": "MBA"
+            },
+            {
+              "pos": 12,
+              "driver": "Alfred Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 13,
+              "driver": "Willy Perez",
+              "team": "MBA"
+            },
+            {
+              "pos": 14,
+              "driver": "Zdravko Ljeljak",
+              "team": "MBA"
+            },
+            {
+              "pos": 15,
+              "driver": "Helmut Lichtenberg",
+              "team": "MBA"
+            },
+            {
+              "pos": 16,
+              "driver": "Jan Bäckström",
+              "team": "MBA"
+            },
+            {
+              "pos": 17,
+              "driver": "Janez Pintar",
+              "team": "MBA"
+            },
+            {
+              "pos": 18,
+              "driver": "Per Larsen",
+              "team": "MBA"
+            },
+            {
+              "pos": 19,
+              "driver": "Peter Sommer",
+              "team": "MBA"
+            },
+            {
+              "pos": 20,
+              "driver": "Werner Schmied",
+              "team": "MBA"
+            },
+            {
+              "pos": 21,
+              "driver": "Marijan Kosic",
+              "team": "MBA"
+            },
+            {
+              "pos": 22,
+              "driver": "Drago Josipovic",
+              "team": "MBA"
+            },
+            {
+              "pos": 23,
+              "driver": "Olivier Liégeois",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 24,
+              "driver": "Reiner Koster",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Ricardo Tormo",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "August Auinger",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Hans Müller",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Claude Selini",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Johnny Wickström",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Hugo Vignetti",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Erich Klein",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Anton Straver",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Per-Edward Carlsson",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jacky Hutteau",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Andreas Sanches-Marin",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Theo Timmer",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Giuseppe Ascareggi",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Hagen Klein",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Rino Zuliani",
+              "team": "MBA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "British Grand Prix",
+      "date": "1982-08-01",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Angel Nieto",
+              "team": "Garelli"
+            },
+            {
+              "pos": 2,
+              "driver": "Ricardo Tormo",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 3,
+              "driver": "Pier Paolo Bianchi",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 4,
+              "driver": "Eugenio Lazzarini",
+              "team": "Garelli"
+            },
+            {
+              "pos": 5,
+              "driver": "Iván Palazzese",
+              "team": "MBA"
+            },
+            {
+              "pos": 6,
+              "driver": "Pier Luigi Aldrovandi",
+              "team": "MBA"
+            },
+            {
+              "pos": 7,
+              "driver": "Hans Müller",
+              "team": "MBA"
+            },
+            {
+              "pos": 8,
+              "driver": "August Auinger",
+              "team": "MBA"
+            },
+            {
+              "pos": 9,
+              "driver": "Bruno Kneubühler",
+              "team": "MBA"
+            },
+            {
+              "pos": 10,
+              "driver": "Willy Perez",
+              "team": "MBA"
+            },
+            {
+              "pos": 11,
+              "driver": "Stefan Dörflinger",
+              "team": "MBA"
+            },
+            {
+              "pos": 12,
+              "driver": "Lucio Pietroniro",
+              "team": "MBA"
+            },
+            {
+              "pos": 13,
+              "driver": "Matti Kinnunen",
+              "team": "MBA"
+            },
+            {
+              "pos": 14,
+              "driver": "Maurizio Vitali",
+              "team": "MBA"
+            },
+            {
+              "pos": 15,
+              "driver": "Anton Straver",
+              "team": "MBA"
+            },
+            {
+              "pos": 16,
+              "driver": "Johnny Wickström",
+              "team": "MBA"
+            },
+            {
+              "pos": 17,
+              "driver": "Jean-Claude Selini",
+              "team": "MBA"
+            },
+            {
+              "pos": 18,
+              "driver": "Gerhard Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 19,
+              "driver": "Willem Heykoop",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 20,
+              "driver": "Erich Klein",
+              "team": "MBA"
+            },
+            {
+              "pos": 21,
+              "driver": "Frédéric Michel",
+              "team": "MBA"
+            },
+            {
+              "pos": 22,
+              "driver": "Chris Baert",
+              "team": "MBA"
+            },
+            {
+              "pos": 23,
+              "driver": "Alfred Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 24,
+              "driver": "Andreas Sanches-Marin",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 25,
+              "driver": "Jan Bäckström",
+              "team": "MBA"
+            },
+            {
+              "pos": 26,
+              "driver": "Ray Swann",
+              "team": "MBA"
+            },
+            {
+              "pos": 27,
+              "driver": "Dave Shearer",
+              "team": "MBA"
+            },
+            {
+              "pos": 28,
+              "driver": "Jacky Hutteau",
+              "team": "MBA"
+            },
+            {
+              "pos": 29,
+              "driver": "Peter Sommer",
+              "team": "MBA"
+            },
+            {
+              "pos": 30,
+              "driver": "Tore Alexandersson",
+              "team": "MBA"
+            },
+            {
+              "pos": 31,
+              "driver": "Helmut Lichtenberg",
+              "team": "MBA"
+            },
+            {
+              "pos": 32,
+              "driver": "Paul Bordes",
+              "team": "MBA"
+            },
+            {
+              "pos": 33,
+              "driver": "Werner Schmied",
+              "team": "MBA"
+            },
+            {
+              "pos": 34,
+              "driver": "Rolf Rüttimann",
+              "team": "MBA"
+            },
+            {
+              "pos": 35,
+              "driver": "Bill Robertson",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Roberto Ruosi",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Olivier Liégeois",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alex Bedford",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Per-Edward Carlsson",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Reiner Koster",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "David Fabian",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Tony Smith",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Peter Banks",
+              "team": "MBA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Swedish Grand Prix",
+      "date": "1982-08-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Iván Palazzese",
+              "team": "MBA"
+            },
+            {
+              "pos": 2,
+              "driver": "Eugenio Lazzarini",
+              "team": "Garelli"
+            },
+            {
+              "pos": 3,
+              "driver": "August Auinger",
+              "team": "MBA"
+            },
+            {
+              "pos": 4,
+              "driver": "Maurizio Vitali",
+              "team": "MBA"
+            },
+            {
+              "pos": 5,
+              "driver": "Jean-Claude Selini",
+              "team": "MBA"
+            },
+            {
+              "pos": 6,
+              "driver": "Angel Nieto",
+              "team": "Garelli"
+            },
+            {
+              "pos": 7,
+              "driver": "Bruno Kneubühler",
+              "team": "MBA"
+            },
+            {
+              "pos": 8,
+              "driver": "Domenico Brigaglia",
+              "team": "MBA"
+            },
+            {
+              "pos": 9,
+              "driver": "Johnny Wickström",
+              "team": "MBA"
+            },
+            {
+              "pos": 10,
+              "driver": "Ilkka Jaakkola",
+              "team": "MBA"
+            },
+            {
+              "pos": 11,
+              "driver": "Gerhard Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 12,
+              "driver": "Erich Klein",
+              "team": "MBA"
+            },
+            {
+              "pos": 13,
+              "driver": "Alex Bedford",
+              "team": "MBA"
+            },
+            {
+              "pos": 14,
+              "driver": "Anton Straver",
+              "team": "MBA"
+            },
+            {
+              "pos": 15,
+              "driver": "Jacky Hutteau",
+              "team": "MBA"
+            },
+            {
+              "pos": 16,
+              "driver": "Håkon Olsson",
+              "team": "Starol"
+            },
+            {
+              "pos": 17,
+              "driver": "Henry Riedel",
+              "team": "MBA"
+            },
+            {
+              "pos": 18,
+              "driver": "Theo Timmer",
+              "team": "MBA"
+            },
+            {
+              "pos": 19,
+              "driver": "Tore Alexandersson",
+              "team": "MBA"
+            },
+            {
+              "pos": 20,
+              "driver": "Helmut Lichtenberg",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Pier Paolo Bianchi",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Ricardo Tormo",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Pier Luigi Aldrovandi",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Hans Müller",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Willy Perez",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alfred Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Matti Kinnunen",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Roberto Ruosi",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Olivier Liégeois",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Stefan Dörflinger",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Esa Kytölä",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Henk van Kessel",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Per-Edward Carlsson",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Peter Sommer",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Andreas Sanches-Marin",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jan Bäckström",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Juha Pakkanen",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Frédéric Michel",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Per Larsen",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Thomas Pedersen",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Lars Carlsson",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Olli Kujansuu",
+              "team": "MBA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Finnish Grand Prix",
+      "date": "1982-08-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Iván Palazzese",
+              "team": "MBA"
+            },
+            {
+              "pos": 2,
+              "driver": "August Auinger",
+              "team": "MBA"
+            },
+            {
+              "pos": 3,
+              "driver": "Johnny Wickström",
+              "team": "MBA"
+            },
+            {
+              "pos": 4,
+              "driver": "Pier Luigi Aldrovandi",
+              "team": "MBA"
+            },
+            {
+              "pos": 5,
+              "driver": "Eugenio Lazzarini",
+              "team": "Garelli"
+            },
+            {
+              "pos": 6,
+              "driver": "Domenico Brigaglia",
+              "team": "MBA"
+            },
+            {
+              "pos": 7,
+              "driver": "Anton Straver",
+              "team": "MBA"
+            },
+            {
+              "pos": 8,
+              "driver": "Ilkka Jaakkola",
+              "team": "MBA"
+            },
+            {
+              "pos": 9,
+              "driver": "Jean-Claude Selini",
+              "team": "MBA"
+            },
+            {
+              "pos": 10,
+              "driver": "Roberto Ruosi",
+              "team": "MBA"
+            },
+            {
+              "pos": 11,
+              "driver": "Erich Klein",
+              "team": "MBA"
+            },
+            {
+              "pos": 12,
+              "driver": "Willy Perez",
+              "team": "MBA"
+            },
+            {
+              "pos": 13,
+              "driver": "Bruno Kneubühler",
+              "team": "MBA"
+            },
+            {
+              "pos": 14,
+              "driver": "Alfred Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 15,
+              "driver": "Juha Pakkanen",
+              "team": "MBA"
+            },
+            {
+              "pos": 16,
+              "driver": "Frédéric Michel",
+              "team": "MBA"
+            },
+            {
+              "pos": 17,
+              "driver": "Helmut Lichtenberg",
+              "team": "MBA"
+            },
+            {
+              "pos": 18,
+              "driver": "Rolf Rüttimann",
+              "team": "MBA"
+            },
+            {
+              "pos": 19,
+              "driver": "Per-Edward Carlsson",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Ricardo Tormo",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Hans Müller",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Maurizio Vitali",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Gerhard Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Matti Kinnunen",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Olivier Liégeois",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Stefan Dörflinger",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alex Bedford",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Esa Kytölä",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jan Bäckström",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Tore Alexandersson",
+              "team": "MBA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Czechoslovak Grand Prix",
+      "date": "1982-08-29",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Eugenio Lazzarini",
+              "team": "Garelli"
+            },
+            {
+              "pos": 2,
+              "driver": "Iván Palazzese",
+              "team": "MBA"
+            },
+            {
+              "pos": 3,
+              "driver": "Ricardo Tormo",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 4,
+              "driver": "Hans Müller",
+              "team": "MBA"
+            },
+            {
+              "pos": 5,
+              "driver": "Gerhard Waibel",
+              "team": "MBA"
+            },
+            {
+              "pos": 6,
+              "driver": "August Auinger",
+              "team": "MBA"
+            },
+            {
+              "pos": 7,
+              "driver": "Bruno Kneubühler",
+              "team": "MBA"
+            },
+            {
+              "pos": 8,
+              "driver": "Domenico Brigaglia",
+              "team": "MBA"
+            },
+            {
+              "pos": 9,
+              "driver": "Jean-Claude Selini",
+              "team": "MBA"
+            },
+            {
+              "pos": 10,
+              "driver": "Henk van Kessel",
+              "team": "MBA"
+            },
+            {
+              "pos": 11,
+              "driver": "Johnny Wickström",
+              "team": "MBA"
+            },
+            {
+              "pos": 12,
+              "driver": "Erich Klein",
+              "team": "MBA"
+            },
+            {
+              "pos": 13,
+              "driver": "Olivier Liégeois",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": 14,
+              "driver": "Willy Perez",
+              "team": "MBA"
+            },
+            {
+              "pos": 15,
+              "driver": "Peter Baláž",
+              "team": "MBA"
+            },
+            {
+              "pos": 16,
+              "driver": "Jan Bäckström",
+              "team": "MBA"
+            },
+            {
+              "pos": 17,
+              "driver": "Ilkka Jaakkola",
+              "team": "MBA"
+            },
+            {
+              "pos": 18,
+              "driver": "Helmut Lichtenberg",
+              "team": "MBA"
+            },
+            {
+              "pos": 19,
+              "driver": "Zbyněk Havrda",
+              "team": "MBA"
+            },
+            {
+              "pos": 20,
+              "driver": "Peter Sommer",
+              "team": "MBA"
+            },
+            {
+              "pos": 21,
+              "driver": "Carlo Succi",
+              "team": "MBA"
+            },
+            {
+              "pos": 22,
+              "driver": "Tore Alexandersson",
+              "team": "MBA"
+            },
+            {
+              "pos": 23,
+              "driver": "Patrick Gross",
+              "team": "Condor"
+            },
+            {
+              "pos": "retired",
+              "driver": "Pier Luigi Aldrovandi",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Hugo Vignetti",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Maurizio Vitali",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Matti Kinnunen",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Hans Hummel",
+              "team": "Sachs"
+            },
+            {
+              "pos": "retired",
+              "driver": "Anton Straver",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Per-Edward Carlsson",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jacky Hutteau",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Willem Heykoop",
+              "team": "Sanvenero"
+            },
+            {
+              "pos": "retired",
+              "driver": "Paul Bordes",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Chris Baert",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Reiner Koster",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bady Hassaine",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Janos Drapal",
+              "team": "Bartol"
+            },
+            {
+              "pos": "retired",
+              "driver": "Wolfgang Glawaty",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Zbyněk Havrda Jr.",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bedřich Fendrich",
+              "team": "Juventa"
+            },
+            {
+              "pos": "retired",
+              "driver": "Ladislav Polák",
+              "team": "MBA"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Angel Nieto",
+              "team": "Garelli",
+              "points": 111
+            },
+            {
+              "pos": 2,
+              "driver": "Eugenio Lazzarini",
+              "team": "Garelli",
+              "points": 95
+            },
+            {
+              "pos": 3,
+              "driver": "Iván Palazzese",
+              "team": "MBA",
+              "points": 75
+            },
+            {
+              "pos": 4,
+              "driver": "Pier Paolo Bianchi",
+              "team": "Sanvenero",
+              "points": 59
+            },
+            {
+              "pos": 5,
+              "driver": "Ricardo Tormo",
+              "team": "Sanvenero",
+              "points": 58
+            },
+            {
+              "pos": 6,
+              "driver": "August Auinger",
+              "team": "MBA",
+              "points": 55
+            },
+            {
+              "pos": 7,
+              "driver": "Pier Luigi Aldrovandi",
+              "team": "MBA",
+              "points": 52
+            },
+            {
+              "pos": 8,
+              "driver": "Hans Müller",
+              "team": "MBA",
+              "points": 49
+            },
+            {
+              "pos": 9,
+              "driver": "Jean-Claude Selini",
+              "team": "MBA",
+              "points": 39
+            },
+            {
+              "pos": 10,
+              "driver": "Johnny Wickström",
+              "team": "MBA",
+              "points": 33
+            },
+            {
+              "pos": 11,
+              "driver": "Hugo Vignetti",
+              "team": "Sanvenero",
+              "points": 26
+            },
+            {
+              "pos": 12,
+              "driver": "Willy Perez",
+              "team": "MBA",
+              "points": 20
+            },
+            {
+              "pos": 13,
+              "driver": "Maurizio Vitali",
+              "team": "MBA",
+              "points": 19
+            },
+            {
+              "pos": 14,
+              "driver": "Gerhard Waibel",
+              "team": "MBA",
+              "points": 19
+            },
+            {
+              "pos": 15,
+              "driver": "Bruno Kneubühler",
+              "team": "MBA",
+              "points": 18
+            },
+            {
+              "pos": 16,
+              "driver": "Domenico Brigaglia",
+              "team": "MBA",
+              "points": 14
+            },
+            {
+              "pos": 17,
+              "driver": "Alfred Waibel",
+              "team": "MBA",
+              "points": 7
+            },
+            {
+              "pos": 18,
+              "driver": "Matti Kinnunen",
+              "team": "MBA",
+              "points": 6
+            },
+            {
+              "pos": 19,
+              "driver": "Hans Hummel",
+              "team": "Sachs",
+              "points": 5
+            },
+            {
+              "pos": 20,
+              "driver": "Roberto Ruosi",
+              "team": "MBA",
+              "points": 5
+            },
+            {
+              "pos": 21,
+              "driver": "Erich Klein",
+              "team": "MBA",
+              "points": 4
+            },
+            {
+              "pos": 22,
+              "driver": "Anton Straver",
+              "team": "MBA",
+              "points": 4
+            },
+            {
+              "pos": 23,
+              "driver": "Ilkka Jaakkola",
+              "team": "MBA",
+              "points": 4
+            },
+            {
+              "pos": 24,
+              "driver": "Helmut Lichtenberg",
+              "team": "MBA",
+              "points": 3
+            },
+            {
+              "pos": 25,
+              "driver": "Olivier Liégeois",
+              "team": "Sanvenero",
+              "points": 3
+            },
+            {
+              "pos": 26,
+              "driver": "Stefan Dörflinger",
+              "team": "MBA",
+              "points": 3
+            },
+            {
+              "pos": 27,
+              "driver": "Alex Bedford",
+              "team": "MBA",
+              "points": 2
+            },
+            {
+              "pos": 28,
+              "driver": "Esa Kytölä",
+              "team": "MBA",
+              "points": 1
+            },
+            {
+              "pos": 29,
+              "driver": "Henk van Kessel",
+              "team": "MBA",
+              "points": 1
+            },
+            {
+              "pos": 30,
+              "driver": "Per-Edward Carlsson",
+              "team": "MBA",
+              "points": 1
+            },
+            {
+              "pos": 31,
+              "driver": "Libero Piccirillo",
+              "team": "MBA",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

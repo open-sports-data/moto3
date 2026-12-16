@@ -1,0 +1,235 @@
+{
+  "competition": "Moto3",
+  "season": 1956,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Isle of Man TT",
+      "circuit": "Snaefell Mountain Course",
+      "location": "Douglas",
+      "country": "IM",
+      "official_name": "Isle of Man TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1956-06-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1956-06-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1956-06-08",
+          "time": null,
+          "result": {
+            "winner": "Carlo Ubbiali",
+            "team": "MV Agusta"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Carlo Ubbiali",
+        "team": "MV Agusta"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1956-06-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1956-06-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1956-06-30",
+          "time": null,
+          "result": {
+            "winner": "Carlo Ubbiali",
+            "team": "MV Agusta"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Carlo Ubbiali",
+        "team": "MV Agusta"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "country": "BE",
+      "official_name": "Belgian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1956-07-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1956-07-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1956-07-08",
+          "time": null,
+          "result": {
+            "winner": "Carlo Ubbiali",
+            "team": "MV Agusta"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Carlo Ubbiali",
+        "team": "MV Agusta"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Solitude",
+      "location": "Stuttgart",
+      "country": "DE",
+      "official_name": "German Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1956-07-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1956-07-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1956-07-22",
+          "time": null,
+          "result": {
+            "winner": "Romolo Ferri",
+            "team": "Gilera"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Romolo Ferri",
+        "team": "Gilera"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Ulster Grand Prix",
+      "circuit": "Dundrod Circuit",
+      "location": "Lisburn",
+      "country": "GB",
+      "official_name": "Ulster Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1956-08-09",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1956-08-10",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1956-08-11",
+          "time": null,
+          "result": {
+            "winner": "Carlo Ubbiali",
+            "team": "MV Agusta"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Carlo Ubbiali",
+        "team": "MV Agusta"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Nations Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1956-09-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1956-09-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1956-09-09",
+          "time": null,
+          "result": {
+            "winner": "Carlo Ubbiali",
+            "team": "MV Agusta"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Carlo Ubbiali",
+        "team": "MV Agusta"
+      },
+      "sprint_result": null
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "competition": "Moto3",
+  "season": 2002,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "country": "JP",
+      "official_name": "SKYY vodka Grand Prix of Japan",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2002-04-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2002-04-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-04-07",
+          "time": null,
+          "result": {
+            "winner": "Arnaud Vincent",
+            "team": "Imola Circuit Exalt Cycle Race"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Arnaud Vincent",
+        "team": "Imola Circuit Exalt Cycle Race"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Phakisa Freeway",
+      "location": "Odendaalsrus",
+      "country": "ZA",
+      "official_name": "Africa's Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2002-04-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2002-04-20",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-04-21",
+          "time": null,
+          "result": {
+            "winner": "Manuel Poggiali",
+            "team": "Gilera Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Manuel Poggiali",
+        "team": "Gilera Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Gran Premio Marlboro de España",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2002-05-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2002-05-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-05-05",
+          "time": null,
+          "result": {
+            "winner": "Lucio Cecchinello",
+            "team": "Safilo Oxydo Race LCR"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Lucio Cecchinello",
+        "team": "Safilo Oxydo Race LCR"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Bugatti Circuit",
+      "location": "Le Mans",
+      "country": "FR",
+      "official_name": "Polini Grand Prix de France",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2002-05-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2002-05-18",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-05-19",
+          "time": null,
+          "result": {
+            "winner": "Lucio Cecchinello",
+            "team": "Safilo Oxydo Race LCR"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Lucio Cecchinello",
+        "team": "Safilo Oxydo Race LCR"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Mugello Circuit",
+      "location": "Scarperia e San Piero",
+      "country": "IT",
+      "official_name": "Gran Premio Cinzano d'Italia",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2002-05-31",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2002-06-01",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-06-02",
+          "time": null,
+          "result": {
+            "winner": "Manuel Poggiali",
+            "team": "Gilera Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Manuel Poggiali",
+        "team": "Gilera Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Catalan Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "Gran Premi Marlboro de Catalunya",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2002-06-14",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2002-06-15",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-06-16",
+          "time": null,
+          "result": {
+            "winner": "Manuel Poggiali",
+            "team": "Gilera Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Manuel Poggiali",
+        "team": "Gilera Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Gauloises Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2002-06-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2002-06-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-06-29",
+          "time": null,
+          "result": {
+            "winner": "Daniel Pedrosa",
+            "team": "Telefónica Movistar jnr Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Daniel Pedrosa",
+        "team": "Telefónica Movistar jnr Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Donington Park",
+      "location": "Castle Donington",
+      "country": "GB",
+      "official_name": "Cinzano British Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2002-07-12",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2002-07-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-07-14",
+          "time": null,
+          "result": {
+            "winner": "Arnaud Vincent",
+            "team": "Imola Circuit Exalt Cycle Race"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Arnaud Vincent",
+        "team": "Imola Circuit Exalt Cycle Race"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Sachsenring",
+      "location": "Hohenstein-Ernstthal",
+      "country": "DE",
+      "official_name": "Cinzano Motorrad Grand Prix Deutschland",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2002-07-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2002-07-20",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-07-21",
+          "time": null,
+          "result": {
+            "winner": "Arnaud Vincent",
+            "team": "Imola Circuit Exalt Cycle Race"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Arnaud Vincent",
+        "team": "Imola Circuit Exalt Cycle Race"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Czech Republic Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CZ",
+      "official_name": "Gauloises Grand Prix České republiky",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2002-08-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2002-08-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-08-25",
+          "time": null,
+          "result": {
+            "winner": "Lucio Cecchinello",
+            "team": "Safilo Oxydo Race LCR"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Lucio Cecchinello",
+        "team": "Safilo Oxydo Race LCR"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Portuguese Grand Prix",
+      "circuit": "Autódromo do Estoril",
+      "location": "Alcabideche",
+      "country": "PT",
+      "official_name": "Grande Prémio Marlboro de Portugal",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2002-09-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2002-09-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-09-08",
+          "time": null,
+          "result": {
+            "winner": "Arnaud Vincent",
+            "team": "Imola Circuit Exalt Cycle Race"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Arnaud Vincent",
+        "team": "Imola Circuit Exalt Cycle Race"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Rio de Janeiro Grand Prix",
+      "circuit": "Autódromo Internacional Nelson Piquet",
+      "location": "Rio de Janeiro",
+      "country": "BR",
+      "official_name": "Cinzano Rio Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2002-09-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2002-09-20",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-09-21",
+          "time": null,
+          "result": {
+            "winner": "Masao Azuma",
+            "team": "Tribe by Breil"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Masao Azuma",
+        "team": "Tribe by Breil"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "Pacific Grand Prix",
+      "circuit": "Twin Ring Motegi",
+      "location": "Motegi",
+      "country": "JP",
+      "official_name": "Gauloises Pacific Grand Prix of Motegi",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2002-10-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2002-10-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-10-06",
+          "time": null,
+          "result": {
+            "winner": "Daniel Pedrosa",
+            "team": "Telefónica Movistar jnr Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Daniel Pedrosa",
+        "team": "Telefónica Movistar jnr Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 14,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Sepang",
+      "country": "MY",
+      "official_name": "Gauloises Malaysian Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2002-10-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2002-10-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-10-13",
+          "time": null,
+          "result": {
+            "winner": "Arnaud Vincent",
+            "team": "Imola Circuit Exalt Cycle Race"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Arnaud Vincent",
+        "team": "Imola Circuit Exalt Cycle Race"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 15,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Phillip Island Grand Prix Circuit",
+      "location": "Ventnor",
+      "country": "AU",
+      "official_name": "SKYY vodka Australian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2002-10-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2002-10-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-10-20",
+          "time": null,
+          "result": {
+            "winner": "Manuel Poggiali",
+            "team": "Gilera Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Manuel Poggiali",
+        "team": "Gilera Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 16,
+      "grand_prix": "Valencian Community Grand Prix",
+      "circuit": "Circuit Ricardo Tormo",
+      "location": "Cheste",
+      "country": "ES",
+      "official_name": "Gran Premio Marlboro de la Comunitat Valenciana",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2002-11-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2002-11-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-11-03",
+          "time": null,
+          "result": {
+            "winner": "Daniel Pedrosa",
+            "team": "Telefónica Movistar jnr Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Daniel Pedrosa",
+        "team": "Telefónica Movistar jnr Team"
+      },
+      "sprint_result": null
+    }
+  ]
+}

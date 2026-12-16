@@ -1,0 +1,463 @@
+{
+  "competition": "Moto3",
+  "season": 1967,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Montjuïc Circuit",
+      "location": "Barcelona",
+      "country": "ES",
+      "official_name": "Spanish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1967-04-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1967-04-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-04-30",
+          "time": null,
+          "result": {
+            "winner": "Bill Ivy",
+            "team": "Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Bill Ivy",
+        "team": "Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "West German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "country": "DE",
+      "official_name": "West German Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1967-05-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1967-05-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-05-07",
+          "time": null,
+          "result": {
+            "winner": "Yoshimi Katayama",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Yoshimi Katayama",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit de Charade",
+      "location": "Saint-Genès-Champanelle",
+      "country": "FR",
+      "official_name": "French Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1967-05-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1967-05-20",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-05-21",
+          "time": null,
+          "result": {
+            "winner": "Bill Ivy",
+            "team": "Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Bill Ivy",
+        "team": "Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Isle of Man TT",
+      "circuit": "Snaefell Mountain Course",
+      "location": "Douglas",
+      "country": "IM",
+      "official_name": "Isle of Man TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1967-06-14",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1967-06-15",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-06-16",
+          "time": null,
+          "result": {
+            "winner": "Phil Read",
+            "team": "Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Phil Read",
+        "team": "Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1967-06-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1967-06-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-06-24",
+          "time": null,
+          "result": {
+            "winner": "Phil Read",
+            "team": "Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Phil Read",
+        "team": "Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "East German Grand Prix",
+      "circuit": "Sachsenring",
+      "location": "Hohenstein-Ernstthal",
+      "country": "DE",
+      "official_name": "East German Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1967-07-14",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1967-07-15",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-07-16",
+          "time": null,
+          "result": {
+            "winner": "Bill Ivy",
+            "team": "Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Bill Ivy",
+        "team": "Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Czechoslovak Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CZ",
+      "official_name": "Czechoslovak Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1967-07-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1967-07-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-07-23",
+          "time": null,
+          "result": {
+            "winner": "Bill Ivy",
+            "team": "Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Bill Ivy",
+        "team": "Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Finnish Grand Prix",
+      "circuit": "Imatra Circuit",
+      "location": "Imatra",
+      "country": "FI",
+      "official_name": "Finnish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1967-08-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1967-08-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-08-06",
+          "time": null,
+          "result": {
+            "winner": "Stuart Graham",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Stuart Graham",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "Ulster Grand Prix",
+      "circuit": "Dundrod Circuit",
+      "location": "Lisburn",
+      "country": "GB",
+      "official_name": "Ulster Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1967-08-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1967-08-18",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-08-19",
+          "time": null,
+          "result": {
+            "winner": "Bill Ivy",
+            "team": "Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Bill Ivy",
+        "team": "Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Nations Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1967-09-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1967-09-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-09-03",
+          "time": null,
+          "result": {
+            "winner": "Bill Ivy",
+            "team": "Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Bill Ivy",
+        "team": "Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Mosport Park",
+      "location": "Clarington",
+      "country": "CA",
+      "official_name": "Canadian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1967-09-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1967-09-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-09-30",
+          "time": null,
+          "result": {
+            "winner": "Bill Ivy",
+            "team": "Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Bill Ivy",
+        "team": "Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Fuji Speedway",
+      "location": "Oyama",
+      "country": "JP",
+      "official_name": "Japanese Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1967-10-13",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1967-10-14",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-10-15",
+          "time": null,
+          "result": {
+            "winner": "Bill Ivy",
+            "team": "Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Bill Ivy",
+        "team": "Yamaha"
+      },
+      "sprint_result": null
+    }
+  ]
+}

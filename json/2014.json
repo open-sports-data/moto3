@@ -1,0 +1,1015 @@
+{
+  "competition": "Moto3",
+  "season": 2014,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Qatar motorcycle Grand Prix",
+      "circuit": "Lusail International Circuit",
+      "location": "Lusail",
+      "country": "QA",
+      "official_name": "Commercial Bank Grand Prix of Qatar",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-03-21",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-03-21",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-03-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-03-22",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-03-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-03-23",
+          "time": null,
+          "result": {
+            "winner": "Jack Miller",
+            "team": "KTM"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jack Miller",
+        "team": "KTM"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Motorcycle Grand Prix of the Americas",
+      "circuit": "Circuit of the Americas",
+      "location": "Austin",
+      "country": "US",
+      "official_name": "Red Bull Grand Prix of the Americas",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-04-11",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-04-11",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-04-12",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-04-12",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-04-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-04-13",
+          "time": null,
+          "result": {
+            "winner": "Jack Miller",
+            "team": "KTM"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jack Miller",
+        "team": "KTM"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Argentine Republic motorcycle Grand Prix",
+      "circuit": "Autódromo Termas de Río Hondo",
+      "location": "Termas de Río Hondo",
+      "country": "AR",
+      "official_name": "Gran Premio Red Bull de la República Argentina",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-04-25",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-04-25",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-04-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-04-26",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-04-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-04-27",
+          "time": null,
+          "result": {
+            "winner": "Romano Fenati",
+            "team": "KTM"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Romano Fenati",
+        "team": "KTM"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish motorcycle Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Gran Premio bwin de España",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-05-02",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-05-02",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-05-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-05-03",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-05-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-05-04",
+          "time": null,
+          "result": {
+            "winner": "Romano Fenati",
+            "team": "KTM"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Romano Fenati",
+        "team": "KTM"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "French motorcycle Grand Prix",
+      "circuit": "Bugatti Circuit",
+      "location": "Le Mans",
+      "country": "FR",
+      "official_name": "Monster Energy Grand Prix de France",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-05-16",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-05-16",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-05-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-05-17",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-05-18",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-05-18",
+          "time": null,
+          "result": {
+            "winner": "Jack Miller",
+            "team": "KTM"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jack Miller",
+        "team": "KTM"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Italian motorcycle Grand Prix",
+      "circuit": "Mugello Circuit",
+      "location": "Scarperia e San Piero",
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia TIM",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-05-30",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-05-30",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-05-31",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-05-31",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-06-01",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-06-01",
+          "time": null,
+          "result": {
+            "winner": "Romano Fenati",
+            "team": "KTM"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Romano Fenati",
+        "team": "KTM"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Catalan motorcycle Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "Gran Premi Monster Energy de Catalunya",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-06-13",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-06-13",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-06-14",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-06-14",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-06-15",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-06-15",
+          "time": null,
+          "result": {
+            "winner": "Álex Márquez",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Álex Márquez",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Iveco Daily TT Assen",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-06-26",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-06-26",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-06-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-06-27",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-06-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-06-28",
+          "time": null,
+          "result": {
+            "winner": "Álex Márquez",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Álex Márquez",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "German motorcycle Grand Prix",
+      "circuit": "Sachsenring",
+      "location": "Hohenstein-Ernstthal",
+      "country": "DE",
+      "official_name": "eni Motorrad Grand Prix Deutschland",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-07-11",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-07-11",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-07-12",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-07-12",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-07-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-07-13",
+          "time": null,
+          "result": {
+            "winner": "Jack Miller",
+            "team": "KTM"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jack Miller",
+        "team": "KTM"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Indianapolis motorcycle Grand Prix",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "Red Bull Indianapolis Grand Prix",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-08-08",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-08-08",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-08-09",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-08-09",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-08-10",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-08-10",
+          "time": null,
+          "result": {
+            "winner": "Efrén Vázquez",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Efrén Vázquez",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Czech Republic motorcycle Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CZ",
+      "official_name": "bwin Grand Prix České republiky",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-08-15",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-08-15",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-08-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-08-16",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-08-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-08-17",
+          "time": null,
+          "result": {
+            "winner": "Alexis Masbou",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Alexis Masbou",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "British motorcycle Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "country": "GB",
+      "official_name": "Hertz British Grand Prix",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-08-29",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-08-29",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-08-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-08-30",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-08-31",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-08-31",
+          "time": null,
+          "result": {
+            "winner": "Álex Rins",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Álex Rins",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "San Marino and Rimini Riviera motorcycle Grand Prix",
+      "circuit": "Misano World Circuit",
+      "location": "Misano Adriatico",
+      "country": "IT",
+      "official_name": "Gran Premio TIM di San Marino e Della Riviera di Rimini",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-09-12",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-09-12",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-09-13",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-09-13",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-09-14",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-09-14",
+          "time": null,
+          "result": {
+            "winner": "Álex Rins",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Álex Rins",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 14,
+      "grand_prix": "Aragon motorcycle Grand Prix",
+      "circuit": "MotorLand Aragón",
+      "location": "Alcañiz",
+      "country": "ES",
+      "official_name": "Gran Premio Movistar de Aragón",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-09-26",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-09-26",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-09-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-09-27",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-09-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-09-28",
+          "time": null,
+          "result": {
+            "winner": "Romano Fenati",
+            "team": "KTM"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Romano Fenati",
+        "team": "KTM"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 15,
+      "grand_prix": "Japanese motorcycle Grand Prix",
+      "circuit": "Twin Ring Motegi",
+      "location": "Motegi",
+      "country": "JP",
+      "official_name": "Motul Grand Prix of Japan",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-10-10",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-10-10",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-10-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-10-11",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-10-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-10-12",
+          "time": null,
+          "result": {
+            "winner": "Álex Márquez",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Álex Márquez",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 16,
+      "grand_prix": "Australian motorcycle Grand Prix",
+      "circuit": "Phillip Island Grand Prix Circuit",
+      "location": "Ventnor",
+      "country": "AU",
+      "official_name": "Tissot Australian Grand Prix",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-10-17",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-10-17",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-10-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-10-18",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-10-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-10-19",
+          "time": null,
+          "result": {
+            "winner": "Jack Miller",
+            "team": "KTM"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jack Miller",
+        "team": "KTM"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 17,
+      "grand_prix": "Malaysian motorcycle Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Sepang",
+      "country": "MY",
+      "official_name": "Shell Advance Malaysian Motorcycle Grand Prix",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-10-24",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-10-24",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-10-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-10-25",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-10-26",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-10-26",
+          "time": null,
+          "result": {
+            "winner": "Efrén Vázquez",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Efrén Vázquez",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 18,
+      "grand_prix": "Valencian Community motorcycle Grand Prix",
+      "circuit": "Circuit Ricardo Tormo",
+      "location": "Cheste",
+      "country": "ES",
+      "official_name": "Gran Premio Generali de la Comunitat Valenciana",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2014-11-07",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2014-11-07",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2014-11-08",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2014-11-08",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2014-11-09",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-11-09",
+          "time": null,
+          "result": {
+            "winner": "Jack Miller",
+            "team": "KTM"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jack Miller",
+        "team": "KTM"
+      },
+      "sprint_result": null
+    }
+  ]
+}

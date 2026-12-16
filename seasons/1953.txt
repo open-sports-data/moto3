@@ -1,0 +1,34 @@
+# 1953 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Isle of Man TT | Snaefell Mountain Course | Douglas | Country: IM | Official: Isle of Man TT | Class: 125cc
+1953-06-10 TBD | Practice
+1953-06-11 TBD | Qualifying
+1953-06-12 TBD | Race | Winner: Leslie Graham | Team: MV Agusta
+
+Round 2 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT | Class: 125cc
+1953-06-25 TBD | Practice
+1953-06-26 TBD | Qualifying
+1953-06-27 TBD | Race | Winner: Werner Haas | Team: NSU
+
+Round 3 | German Grand Prix | Schottenring | Schotten | Country: DE | Official: German Grand Prix | Class: 125cc
+1953-07-17 TBD | Practice
+1953-07-18 TBD | Qualifying
+1953-07-19 TBD | Race | Winner: Carlo Ubbiali | Team: MV Agusta
+
+Round 4 | Ulster Grand Prix | Dundrod Circuit | Lisburn | Country: GB | Official: Ulster Grand Prix | Class: 125cc
+1953-08-13 TBD | Practice
+1953-08-14 TBD | Qualifying
+1953-08-15 TBD | Race | Winner: Werner Haas | Team: NSU
+
+Round 5 | Nations Grand Prix | Autodromo Nazionale di Monza | Monza | Country: IT | Official: Nations Grand Prix | Class: 125cc
+1953-09-04 TBD | Practice
+1953-09-05 TBD | Qualifying
+1953-09-06 TBD | Race | Winner: Werner Haas | Team: NSU
+
+Round 6 | Spanish Grand Prix | Montjuïc Circuit | Barcelona | Country: ES | Official: Spanish Grand Prix | Class: 125cc
+1953-10-02 TBD | Practice
+1953-10-03 TBD | Qualifying
+1953-10-04 TBD | Race | Winner: Angelo Copeta | Team: MV Agusta

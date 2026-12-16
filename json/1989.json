@@ -1,0 +1,463 @@
+{
+  "competition": "Moto3",
+  "season": 1989,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "country": "JP",
+      "official_name": "Grand Prix of Japan",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1989-03-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1989-03-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1989-03-26",
+          "time": null,
+          "result": {
+            "winner": "Ezio Gianola",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ezio Gianola",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Phillip Island Grand Prix Circuit",
+      "location": "Cowes",
+      "country": "AU",
+      "official_name": "Swan Premium Australian Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1989-04-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1989-04-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1989-04-09",
+          "time": null,
+          "result": {
+            "winner": "Àlex Crivillé",
+            "team": "JJ Cobas"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Àlex Crivillé",
+        "team": "JJ Cobas"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Marlboro Gran Premio de España de Motociclismo",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1989-04-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1989-04-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1989-04-30",
+          "time": null,
+          "result": {
+            "winner": "Àlex Crivillé",
+            "team": "JJ Cobas"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Àlex Crivillé",
+        "team": "JJ Cobas"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Nations Grand Prix",
+      "circuit": "Misano World Circuit",
+      "location": "Misano Adriatico",
+      "country": "IT",
+      "official_name": "G.P. Delle Nazioni",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1989-05-12",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1989-05-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1989-05-14",
+          "time": null,
+          "result": {
+            "winner": "Ezio Gianola",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ezio Gianola",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "country": "DE",
+      "official_name": "Großer Preis von Deutschland für Motorräder",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1989-05-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1989-05-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1989-05-28",
+          "time": null,
+          "result": {
+            "winner": "Àlex Crivillé",
+            "team": "JJ Cobas"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Àlex Crivillé",
+        "team": "JJ Cobas"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Salzburgring",
+      "location": "Koppl",
+      "country": "AT",
+      "official_name": "Großer Preis von Österreich",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1989-06-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1989-06-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1989-06-04",
+          "time": null,
+          "result": {
+            "winner": "Hans Spaan",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hans Spaan",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1989-06-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1989-06-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1989-06-24",
+          "time": null,
+          "result": {
+            "winner": "Hans Spaan",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hans Spaan",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Spa",
+      "country": "BE",
+      "official_name": "Belgium Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1989-06-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1989-07-01",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1989-07-02",
+          "time": null,
+          "result": {
+            "winner": "Hans Spaan",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hans Spaan",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Le Mans Bugatti",
+      "location": "Le Mans",
+      "country": "FR",
+      "official_name": "Grand Prix de France",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1989-07-14",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1989-07-15",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1989-07-16",
+          "time": null,
+          "result": {
+            "winner": "Jorge Martínez",
+            "team": "Derbi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jorge Martínez",
+        "team": "Derbi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Donington Park",
+      "location": "Castle Donington",
+      "country": "GB",
+      "official_name": "Shell British Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1989-08-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1989-08-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1989-08-06",
+          "time": null,
+          "result": {
+            "winner": "Hans Spaan",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hans Spaan",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Swedish Grand Prix",
+      "circuit": "Anderstorp",
+      "location": "Anderstorp",
+      "country": "SE",
+      "official_name": "Swedish TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1989-08-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1989-08-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1989-08-13",
+          "time": null,
+          "result": {
+            "winner": "Àlex Crivillé",
+            "team": "JJ Cobas"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Àlex Crivillé",
+        "team": "JJ Cobas"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Czechoslovak Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CS",
+      "official_name": "Grand Prix CSSR-Brno",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1989-08-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1989-08-26",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1989-08-27",
+          "time": null,
+          "result": {
+            "winner": "Àlex Crivillé",
+            "team": "JJ Cobas"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Àlex Crivillé",
+        "team": "JJ Cobas"
+      },
+      "sprint_result": null
+    }
+  ]
+}

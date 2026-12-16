@@ -1,0 +1,2348 @@
+{
+  "season": 1996,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1996_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Malaysian Grand Prix",
+      "date": "1996-03-31",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Stefano Perugini",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Haruchika Aoki",
+              "team": "Rheos Arie Molenaar Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Peter Öttl",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Masaki Tokudome",
+              "team": "Team Ditter Plastic",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Emilio Alzamora",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Valentino Rossi",
+              "team": "Scuderia AGV",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT Europa",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Noboru Ueda",
+              "team": "Docshop Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona-Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Garry McCoy",
+              "team": "Scuderia Alfa Bieffe",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Andrea Ballerini",
+              "team": "Team Italia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jaroslav Huleš",
+              "team": "Team Pileri",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Paolo Tessari",
+              "team": "Team Pileri",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ivan Goi",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Stefano Cruciani",
+              "team": "Team Krona-Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Loek Bodelier",
+              "team": "Mobil 1-TNT-LB Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Josep Sarda",
+              "team": "Mobil 1-TNT-LB Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Yau Chuen Tang",
+              "team": "Team Sanwa",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Indonesian Grand Prix",
+      "date": "1996-04-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Masaki Tokudome",
+              "team": "Team Ditter Plastic",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Haruchika Aoki",
+              "team": "Rheos Arie Molenaar Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Peter Öttl",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Noboru Ueda",
+              "team": "Docshop Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT Europa",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Stefano Perugini",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Andrea Ballerini",
+              "team": "Team Italia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Valentino Rossi",
+              "team": "Scuderia AGV",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Lucio Cecchinello",
+              "team": "Honda Team GP3",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ivan Goi",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona-Aprilia",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Darren Barton",
+              "team": "Team Ditter Plastic",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jaroslav Huleš",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Paolo Tessari",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Josep Sarda",
+              "team": "Mobil 1-TNT-LB Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Petrus Canisius",
+              "team": "Yamaha Indonesia Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Ahmad Jayadi",
+              "team": "Yamaha Indonesia Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "1996-04-21",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Masaki Tokudome",
+              "team": "Team Ditter Plastic",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Haruchika Aoki",
+              "team": "Rheos Arie Molenaar Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Noboru Ueda",
+              "team": "Docshop Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT Europa",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Masao Azuma",
+              "team": "Team Fujiwara",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Lucio Cecchinello",
+              "team": "Honda Team GP3",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Darren Barton",
+              "team": "Team Ditter Plastic",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Shigeru Ibaraki",
+              "team": "Yamaha Racing Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Valentino Rossi",
+              "team": "Scuderia AGV",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Stefano Perugini",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Paolo Tessari",
+              "team": "Team Pileri",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jaroslav Huleš",
+              "team": "Team Pileri",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Shinichi Sugaya",
+              "team": "Alice Racing Project",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Josep Sarda",
+              "team": "Mobil 1-TNT-LB Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Andrea Ballerini",
+              "team": "Team Italia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Stefano Cruciani",
+              "team": "Team Krona-Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Ivan Goi",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Mokoto Ono",
+              "team": "Axo San Patrignano",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1996-05-12",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Haruchika Aoki",
+              "team": "Rheos Arie Molenaar Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Emilio Alzamora",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Noboru Ueda",
+              "team": "Docshop Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Valentino Rossi",
+              "team": "Scuderia AGV",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona-Aprilia",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Masaki Tokudome",
+              "team": "Team Ditter Plastic",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Stefano Perugini",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT Europa",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Yamaha Kurz",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Ivan Goi",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Peter Öttl",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Darren Barton",
+              "team": "Team Ditter Plastic",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jose Ramon Ramirez",
+              "team": "Team Yamaha Kurz",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Josep Sarda",
+              "team": "Mobil 1-TNT-LB Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Andrea Ballerini",
+              "team": "Team Italia",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Herri Torrontegui",
+              "team": "Axo San Patrignano",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Loek Bodelier",
+              "team": "Mobil 1-TNT-LB Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Jaroslav Huleš",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Gabriele Debbia",
+              "team": "Biesse Semprucci Debbia",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Italian Grand Prix",
+      "date": "1996-05-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Peter Öttl",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Haruchika Aoki",
+              "team": "Rheos Arie Molenaar Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona-Aprilia",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Valentino Rossi",
+              "team": "Scuderia AGV",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Lucio Cecchinello",
+              "team": "Honda Team GP3",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Emilio Alzamora",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ivan Goi",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT Europa",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Andrea Ballerini",
+              "team": "Team Italia",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Noboru Ueda",
+              "team": "Docshop Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Masaki Tokudome",
+              "team": "Team Ditter Plastic",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jaroslav Huleš",
+              "team": "Team Pileri",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Josep Sarda",
+              "team": "Mobil 1-TNT-LB Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Roberto Bellei",
+              "team": "Team Elit",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Garry McCoy",
+              "team": "Scuderia Alfa Bieffe",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Gabriele Debbia",
+              "team": "Biesse Semprucci Debbia",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Darren Barton",
+              "team": "Team Ditter Plastic",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Gino Borsoi",
+              "team": "Team Italia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "French Grand Prix",
+      "date": "1996-06-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Stefano Perugini",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT Europa",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Emilio Alzamora",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Noboru Ueda",
+              "team": "Docshop Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Yamaha Kurz",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Haruchika Aoki",
+              "team": "Rheos Arie Molenaar Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona-Aprilia",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Garry McCoy",
+              "team": "Scuderia Alfa Bieffe",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Ivan Goi",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Herri Torrontegui",
+              "team": "Axo San Patrignano",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Paolo Tessari",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Loek Bodelier",
+              "team": "Mobil 1-TNT-LB Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Gabriele Debbia",
+              "team": "Biesse Semprucci Debbia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Bertrand Stey",
+              "team": "Team Stei Motos",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Gregory Fouet",
+              "team": "Dom Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "date": "1996-06-29",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Emilio Alzamora",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Ivan Goi",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Haruchika Aoki",
+              "team": "Rheos Arie Molenaar Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Noboru Ueda",
+              "team": "Docshop Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT Europa",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona-Aprilia",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Herri Torrontegui",
+              "team": "Axo San Patrignano",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Loek Bodelier",
+              "team": "Mobil 1-TNT-LB Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Stefano Perugini",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Gabriele Debbia",
+              "team": "Biesse Semprucci Debbia",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Paolo Tessari",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Garry McCoy",
+              "team": "Scuderia Alfa Bieffe",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Benny Janssen",
+              "team": "JJ Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Gerard Rike",
+              "team": "Johan Jong Veekro Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Gilbert de Rover",
+              "team": "Rheos Arie Molenaar Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "German Grand Prix",
+      "date": "1996-07-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Masaki Tokudome",
+              "team": "Team Ditter Plastic",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Stefano Perugini",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Haruchika Aoki",
+              "team": "Rheos Arie Molenaar Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Emilio Alzamora",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Valentino Rossi",
+              "team": "Scuderia AGV",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Peter Öttl",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT Europa",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Ivan Goi",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona-Aprilia",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Noboru Ueda",
+              "team": "Docshop Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Josep Sarda",
+              "team": "Mobil 1-TNT-LB Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Lucio Cecchinello",
+              "team": "Honda Team GP3",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jaroslav Huleš",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Paolo Tessari",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Herri Torrontegui",
+              "team": "Axo San Patrignano",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Markus Ober",
+              "team": "Rallye Sport Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "British Grand Prix",
+      "date": "1996-07-21",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Stefano Perugini",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Masaki Tokudome",
+              "team": "Team Ditter Plastic",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT Europa",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona-Aprilia",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Noboru Ueda",
+              "team": "Docshop Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Yamaha Kurz",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Haruchika Aoki",
+              "team": "Rheos Arie Molenaar Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Lucio Cecchinello",
+              "team": "Honda Team GP3",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Peter Öttl",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Ivan Goi",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Darren Barton",
+              "team": "Team Ditter Plastic",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Garry McCoy",
+              "team": "Scuderia Alfa Bieffe",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Herri Torrontegui",
+              "team": "Axo San Patrignano",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Gabriele Debbia",
+              "team": "Biesse Semprucci Debbia",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Paolo Tessari",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jaroslav Huleš",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Andrea Ballerini",
+              "team": "Team Italia",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Chris Palmer",
+              "team": "Lee Rumney Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Robin Appleyard",
+              "team": "Colin Appleyard Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Pete Jennings",
+              "team": "Knotts Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Austrian Grand Prix",
+      "date": "1996-08-04",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ivan Goi",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Valentino Rossi",
+              "team": "Scuderia AGV",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Masaki Tokudome",
+              "team": "Team Ditter Plastic",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Peter Öttl",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT Europa",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona-Aprilia",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Noboru Ueda",
+              "team": "Docshop Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Herri Torrontegui",
+              "team": "Axo San Patrignano",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Josep Sarda",
+              "team": "Mobil 1-TNT-LB Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jaroslav Huleš",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Lucio Cecchinello",
+              "team": "Honda Team GP3",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Harald Danninger",
+              "team": "HRT-Schmidinger",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Loek Bodelier",
+              "team": "Mobil 1-TNT-LB Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Hofer Gerwin",
+              "team": "Team Hofer Gerwin",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Georg Scharl",
+              "team": "Isolith Racing Austria",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Czech Republic Grand Prix",
+      "date": "1996-08-18",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Valentino Rossi",
+              "team": "Scuderia AGV",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT Europa",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona-Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Emilio Alzamora",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Haruchika Aoki",
+              "team": "Rheos Arie Molenaar Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Peter Öttl",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Lucio Cecchinello",
+              "team": "Honda Team GP3",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Ivan Goi",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Garry McCoy",
+              "team": "Scuderia Alfa Bieffe",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Yamaha Kurz",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Masaki Tokudome",
+              "team": "Team Ditter Plastic",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Stefano Perugini",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jaroslav Huleš",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Herri Torrontegui",
+              "team": "Axo San Patrignano",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Paolo Tessari",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Gabriele Debbia",
+              "team": "Biesse Semprucci Debbia",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Loek Bodelier",
+              "team": "Mobil 1-TNT-LB Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "City of Imola Grand Prix",
+      "date": "1996-09-01",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Masaki Tokudome",
+              "team": "Team Ditter Plastic",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Emilio Alzamora",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Garry McCoy",
+              "team": "Scuderia Alfa Bieffe",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Valentino Rossi",
+              "team": "Scuderia AGV",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT Europa",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Ivan Goi",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Yamaha Kurz",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Noboru Ueda",
+              "team": "Docshop Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona-Aprilia",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jaroslav Huleš",
+              "team": "Team Pileri",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Herri Torrontegui",
+              "team": "Axo San Patrignano",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Paolo Tessari",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Darren Barton",
+              "team": "Team Ditter Plastic",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Andrea Ballerini",
+              "team": "Team Italia",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Gabriele Debbia",
+              "team": "Biesse Semprucci Debbia",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Andrea Zappa",
+              "team": "Team Italia",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Luigi Ancona",
+              "team": "Team Italia",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Ivan Cremonini",
+              "team": "BNT Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Maurizio Cucchiarini",
+              "team": "Team Elit",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Catalan Grand Prix",
+      "date": "1996-09-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT Europa",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Garry McCoy",
+              "team": "Scuderia Alfa Bieffe",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona-Aprilia",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Emilio Alzamora",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Haruchika Aoki",
+              "team": "Rheos Arie Molenaar Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Yamaha Kurz",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Ivan Goi",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Noboru Ueda",
+              "team": "Docshop Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Herri Torrontegui",
+              "team": "Axo San Patrignano",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jaroslav Huleš",
+              "team": "Team Pileri",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Mirko Giansanti",
+              "team": "Team Pileri",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Gabriele Debbia",
+              "team": "Biesse Semprucci Debbia",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Daniel Ribalta",
+              "team": "Ribalta Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "David García",
+              "team": "BP-TMR",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Rio de Janeiro Grand Prix",
+      "date": "1996-10-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Haruchika Aoki",
+              "team": "Rheos Arie Molenaar Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Emilio Alzamora",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Masaki Tokudome",
+              "team": "Team Ditter Plastic",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Garry McCoy",
+              "team": "Scuderia Alfa Bieffe",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Noboru Ueda",
+              "team": "Docshop Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Lucio Cecchinello",
+              "team": "Honda Team GP3",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Stefano Perugini",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona-Aprilia",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Yamaha Kurz",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Josep Sarda",
+              "team": "Mobil 1-TNT-LB Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Ivan Goi",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 1
+            },
+            {
+              "pos": 15,
+              "driver": "Jaroslav Huleš",
+              "team": "Team Pileri",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Luigi Ancona",
+              "team": "Team Italia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Gabriele Debbia",
+              "team": "Biesse Semprucci Debbia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Australian Grand Prix",
+      "date": "1996-10-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Garry McCoy",
+              "team": "Scuderia Alfa Bieffe",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Haruchika Aoki",
+              "team": "Rheos Arie Molenaar Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Masaki Tokudome",
+              "team": "Team Ditter Plastic",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Ivan Goi",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Lucio Cecchinello",
+              "team": "Honda Team GP3",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Yamaha Kurz",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Noboru Ueda",
+              "team": "Docshop Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT Europa",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Luigi Ancona",
+              "team": "Team Italia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Valentino Rossi",
+              "team": "Scuderia AGV",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Herri Torrontegui",
+              "team": "Axo San Patrignano",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Mirko Giansanti",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Gabriele Debbia",
+              "team": "Biesse Semprucci Debbia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Andrew Duke",
+              "team": "Team Ditter Plastic",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Andrew Willy",
+              "team": "HT Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Jason Van Vliet",
+              "team": "Van Vliet Racing",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Haruchika Aoki",
+              "team": "Rheos Arie Molenaar Racing",
+              "points": 220
+            },
+            {
+              "pos": 2,
+              "driver": "Masaki Tokudome",
+              "team": "Team Ditter Plastic",
+              "points": 193
+            },
+            {
+              "pos": 3,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT Europa",
+              "points": 167
+            },
+            {
+              "pos": 4,
+              "driver": "Emilio Alzamora",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 158
+            },
+            {
+              "pos": 5,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 131
+            },
+            {
+              "pos": 6,
+              "driver": "Stefano Perugini",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 128
+            },
+            {
+              "pos": 7,
+              "driver": "Noboru Ueda",
+              "team": "Docshop Racing",
+              "points": 126
+            },
+            {
+              "pos": 8,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona-Aprilia",
+              "points": 113
+            },
+            {
+              "pos": 9,
+              "driver": "Valentino Rossi",
+              "team": "Scuderia AGV",
+              "points": 111
+            },
+            {
+              "pos": 10,
+              "driver": "Ivan Goi",
+              "team": "Cepsa Effeuno Matteoni",
+              "points": 110
+            },
+            {
+              "pos": 11,
+              "driver": "Peter Öttl",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 97
+            },
+            {
+              "pos": 12,
+              "driver": "Garry McCoy",
+              "team": "Scuderia Alfa Bieffe",
+              "points": 87
+            },
+            {
+              "pos": 13,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 81
+            },
+            {
+              "pos": 14,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Yamaha Kurz",
+              "points": 61
+            },
+            {
+              "pos": 15,
+              "driver": "Lucio Cecchinello",
+              "team": "Honda Team GP3",
+              "points": 59
+            },
+            {
+              "pos": 16,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro-Aprilia-Eckl",
+              "points": 54
+            },
+            {
+              "pos": 17,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 43
+            },
+            {
+              "pos": 18,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 36
+            },
+            {
+              "pos": 19,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 28
+            },
+            {
+              "pos": 20,
+              "driver": "Herri Torrontegui",
+              "team": "Axo San Patrignano",
+              "points": 18
+            },
+            {
+              "pos": 21,
+              "driver": "Andrea Ballerini",
+              "team": "Team Italia",
+              "points": 14
+            },
+            {
+              "pos": 22,
+              "driver": "Darren Barton",
+              "team": "Team Ditter Plastic",
+              "points": 12
+            },
+            {
+              "pos": 23,
+              "driver": "Jaroslav Huleš",
+              "team": "Team Pileri",
+              "points": 12
+            },
+            {
+              "pos": 24,
+              "driver": "Masao Azuma",
+              "team": "Team Fujiwara",
+              "points": 10
+            },
+            {
+              "pos": 25,
+              "driver": "Josep Sarda",
+              "team": "Mobil 1-TNT-LB Racing",
+              "points": 8
+            },
+            {
+              "pos": 26,
+              "driver": "Shigeru Ibaraki",
+              "team": "Yamaha Racing Team",
+              "points": 6
+            },
+            {
+              "pos": 27,
+              "driver": "Loek Bodelier",
+              "team": "Mobil 1-TNT-LB Racing",
+              "points": 4
+            },
+            {
+              "pos": 28,
+              "driver": "Paolo Tessari",
+              "team": "Team Pileri",
+              "points": 4
+            },
+            {
+              "pos": 29,
+              "driver": "Luigi Ancona",
+              "team": "Team Italia",
+              "points": 3
+            },
+            {
+              "pos": 29,
+              "driver": "Luigi Ancona",
+              "team": "Team Italia",
+              "points": 3
+            },
+            {
+              "pos": 30,
+              "driver": "Mirko Giansanti",
+              "team": "Team Pileri",
+              "points": 2
+            },
+            {
+              "pos": 31,
+              "driver": "Gabriele Debbia",
+              "team": "Biesse Semprucci Debbia",
+              "points": 2
+            },
+            {
+              "pos": 32,
+              "driver": "Shinichi Sugaya",
+              "team": "Alice Racing Project",
+              "points": 1
+            },
+            {
+              "pos": 33,
+              "driver": "Jose Ramon Ramirez",
+              "team": "Team Yamaha Kurz",
+              "points": 1
+            },
+            {
+              "pos": 33,
+              "driver": "Jose Ramon Ramirez",
+              "team": "Team Yamaha Kurz",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "season": 1955,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1955_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1955-05-01",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Romolo Ferri",
+              "team": "Mondial"
+            },
+            {
+              "pos": 3,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Giuseppe Lattanzi",
+              "team": "Mondial"
+            },
+            {
+              "pos": 5,
+              "driver": "Angelo Copeta",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Marcelo Cama",
+              "team": "Montesa"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "French Grand Prix",
+      "date": "1955-05-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Giuseppe Lattanzi",
+              "team": "Mondial"
+            },
+            {
+              "pos": 4,
+              "driver": "Tarquinio Provini",
+              "team": "Mondial"
+            },
+            {
+              "pos": 5,
+              "driver": "Angelo Copeta",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Romolo Ferri",
+              "team": "Mondial"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Isle of Man TT",
+      "date": "1955-06-10",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Giuseppe Lattanzi",
+              "team": "Mondial"
+            },
+            {
+              "pos": 4,
+              "driver": "Bill Lomas",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Bill Webster",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Ross Porter",
+              "team": "MV Agusta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "German Grand Prix",
+      "date": "1955-06-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Remo Venturi",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Karl Lottes",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Bernhard Petruschke",
+              "team": "IFA"
+            },
+            {
+              "pos": 6,
+              "driver": "Erhard Krumpholz",
+              "team": "IFA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Dutch TT",
+      "date": "1955-07-16",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Remo Venturi",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Rudolf Grimas",
+              "team": "Mondial"
+            },
+            {
+              "pos": 4,
+              "driver": "Bill Webster",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Willi Scheidhauer",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Erich Wünsche",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": "NC",
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1955-09-04",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Remo Venturi",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Angelo Copeta",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "August Hobl",
+              "team": "DKW"
+            },
+            {
+              "pos": 5,
+              "driver": "Sigfried Wünsche",
+              "team": "DKW"
+            },
+            {
+              "pos": 6,
+              "driver": "Paolo Campanelli",
+              "team": "Mondial"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta",
+              "points": 32
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta",
+              "points": 26
+            },
+            {
+              "pos": 3,
+              "driver": "Remo Venturi",
+              "team": "MV Agusta",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Giuseppe Lattanzi",
+              "team": "Mondial",
+              "points": 11
+            },
+            {
+              "pos": 5,
+              "driver": "Angelo Copeta",
+              "team": "MV Agusta",
+              "points": 8
+            },
+            {
+              "pos": 6,
+              "driver": "Romolo Ferri",
+              "team": "Mondial",
+              "points": 7
+            },
+            {
+              "pos": 7,
+              "driver": "Bill Webster",
+              "team": "MV Agusta",
+              "points": 5
+            },
+            {
+              "pos": 8,
+              "driver": "Rudolf Grimas",
+              "team": "Mondial",
+              "points": 4
+            },
+            {
+              "pos": 9,
+              "driver": "Tarquinio Provini",
+              "team": "Mondial",
+              "points": 3
+            },
+            {
+              "pos": 9,
+              "driver": "Bill Lomas",
+              "team": "MV Agusta",
+              "points": 3
+            },
+            {
+              "pos": 9,
+              "driver": "Karl Lottes",
+              "team": "MV Agusta",
+              "points": 3
+            },
+            {
+              "pos": 9,
+              "driver": "August Hobl",
+              "team": "DKW",
+              "points": 3
+            },
+            {
+              "pos": 13,
+              "driver": "Bernhard Petruschke",
+              "team": "IFA",
+              "points": 2
+            },
+            {
+              "pos": 13,
+              "driver": "Willi Scheidhauer",
+              "team": "MV Agusta",
+              "points": 2
+            },
+            {
+              "pos": 13,
+              "driver": "Sigfried Wünsche",
+              "team": "DKW",
+              "points": 2
+            },
+            {
+              "pos": 16,
+              "driver": "Marcelo Cama",
+              "team": "Montesa",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ross Porter",
+              "team": "MV Agusta",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Erhard Krumpholz",
+              "team": "IFA",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Erich Wünsche",
+              "team": "MV Agusta",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Paolo Campanelli",
+              "team": "Mondial",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

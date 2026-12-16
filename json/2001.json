@@ -1,0 +1,615 @@
+{
+  "competition": "Moto3",
+  "season": 2001,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "country": "JP",
+      "official_name": "Grand Prix of Japan",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2001-04-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2001-04-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-04-08",
+          "time": null,
+          "result": {
+            "winner": "Masao Azuma",
+            "team": "Liégeois Compétition"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Masao Azuma",
+        "team": "Liégeois Compétition"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Phakisa Freeway",
+      "location": "Odendaalsrus",
+      "country": "ZA",
+      "official_name": "Gauloises Africa's Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2001-04-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2001-04-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-04-22",
+          "time": null,
+          "result": {
+            "winner": "Youichi Ui",
+            "team": "L&M Derbi Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Youichi Ui",
+        "team": "L&M Derbi Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Gran Premio Marlboro de España",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2001-05-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2001-05-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-05-06",
+          "time": null,
+          "result": {
+            "winner": "Masao Azuma",
+            "team": "Liégeois Compétition"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Masao Azuma",
+        "team": "Liégeois Compétition"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Bugatti Circuit",
+      "location": "Le Mans",
+      "country": "FR",
+      "official_name": "Grand Prix Polini de France",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2001-05-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2001-05-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-05-20",
+          "time": null,
+          "result": {
+            "winner": "Manuel Poggiali",
+            "team": "Gilera Racing Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Manuel Poggiali",
+        "team": "Gilera Racing Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Mugello Circuit",
+      "location": "Scarperia e San Piero",
+      "country": "IT",
+      "official_name": "Gran Premio Cinzano d'Italia",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2001-06-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2001-06-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-06-03",
+          "time": null,
+          "result": {
+            "winner": "Noboru Ueda",
+            "team": "F.C.C. - TSR"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Noboru Ueda",
+        "team": "F.C.C. - TSR"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Catalan Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "Gran Premi Marlboro de Catalunya",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2001-06-15",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2001-06-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-06-17",
+          "time": null,
+          "result": {
+            "winner": "Lucio Cecchinello",
+            "team": "MS Aprilia LCR"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Lucio Cecchinello",
+        "team": "MS Aprilia LCR"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Gauloises Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2001-06-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2001-06-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-06-30",
+          "time": null,
+          "result": {
+            "winner": "Toni Elías",
+            "team": "Telefónica MoviStar Jnr. Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Toni Elías",
+        "team": "Telefónica MoviStar Jnr. Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Donington Park",
+      "location": "Castle Donington",
+      "country": "GB",
+      "official_name": "Cinzano British Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2001-07-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2001-07-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-07-08",
+          "time": null,
+          "result": {
+            "winner": "Youichi Ui",
+            "team": "L&M Derbi Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Youichi Ui",
+        "team": "L&M Derbi Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Sachsenring",
+      "location": "Hohenstein-Ernstthal",
+      "country": "DE",
+      "official_name": "Cinzano Motorrad Grand Prix Deutschland",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2001-07-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2001-07-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-07-22",
+          "time": null,
+          "result": {
+            "winner": "Simone Sanna",
+            "team": "Safilo Oxydo Race"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Simone Sanna",
+        "team": "Safilo Oxydo Race"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Czech Republic Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CZ",
+      "official_name": "Gauloises Grand Prix České republiky",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2001-08-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2001-08-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-08-26",
+          "time": null,
+          "result": {
+            "winner": "Toni Elías",
+            "team": "Telefónica MoviStar Jnr. Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Toni Elías",
+        "team": "Telefónica MoviStar Jnr. Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Portuguese Grand Prix",
+      "circuit": "Autódromo do Estoril",
+      "location": "Alcabideche",
+      "country": "PT",
+      "official_name": "Grande Premio Marlboro de Portugal",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2001-09-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2001-09-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-09-09",
+          "time": null,
+          "result": {
+            "winner": "Manuel Poggiali",
+            "team": "Gilera Racing Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Manuel Poggiali",
+        "team": "Gilera Racing Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Valencian Community Grand Prix",
+      "circuit": "Circuit Ricardo Tormo",
+      "location": "Cheste",
+      "country": "ES",
+      "official_name": "Gran Premio Marlboro Comunitat Valenciana",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2001-09-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2001-09-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-09-23",
+          "time": null,
+          "result": {
+            "winner": "Manuel Poggiali",
+            "team": "Gilera Racing Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Manuel Poggiali",
+        "team": "Gilera Racing Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "Pacific Grand Prix",
+      "circuit": "Twin Ring Motegi",
+      "location": "Motegi",
+      "country": "JP",
+      "official_name": "Pacific Grand Prix of Motegi",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2001-10-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2001-10-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-10-07",
+          "time": null,
+          "result": {
+            "winner": "Youichi Ui",
+            "team": "L&M Derbi Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Youichi Ui",
+        "team": "L&M Derbi Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 14,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Phillip Island Grand Prix Circuit",
+      "location": "Ventnor",
+      "country": "AU",
+      "official_name": "Qantas Australian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2001-10-12",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2001-10-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-10-14",
+          "time": null,
+          "result": {
+            "winner": "Youichi Ui",
+            "team": "L&M Derbi Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Youichi Ui",
+        "team": "L&M Derbi Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 15,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Sepang",
+      "country": "MY",
+      "official_name": "Malaysian Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2001-10-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2001-10-20",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-10-21",
+          "time": null,
+          "result": {
+            "winner": "Youichi Ui",
+            "team": "L&M Derbi Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Youichi Ui",
+        "team": "L&M Derbi Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 16,
+      "grand_prix": "Rio de Janeiro Grand Prix",
+      "circuit": "Autódromo Internacional Nelson Piquet",
+      "location": "Rio de Janeiro",
+      "country": "BR",
+      "official_name": "Cinzano Rio Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2001-11-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2001-11-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-11-03",
+          "time": null,
+          "result": {
+            "winner": "Youichi Ui",
+            "team": "L&M Derbi Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Youichi Ui",
+        "team": "L&M Derbi Team"
+      },
+      "sprint_result": null
+    }
+  ]
+}

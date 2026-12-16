@@ -1,0 +1,121 @@
+{
+  "competition": "Moto3",
+  "season": 1949,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Swiss Grand Prix",
+      "circuit": "Circuit Bremgarten",
+      "location": "Bern",
+      "country": "CH",
+      "official_name": "Swiss Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1949-07-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1949-07-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1949-07-03",
+          "time": null,
+          "result": {
+            "winner": "Nello Pagani",
+            "team": "Mondial"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Nello Pagani",
+        "team": "Mondial"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1949-07-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1949-07-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1949-07-09",
+          "time": null,
+          "result": {
+            "winner": "Nello Pagani",
+            "team": "Mondial"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Nello Pagani",
+        "team": "Mondial"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Nations Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1949-09-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1949-09-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1949-09-04",
+          "time": null,
+          "result": {
+            "winner": "Gianni Leoni",
+            "team": "Mondial"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Gianni Leoni",
+        "team": "Mondial"
+      },
+      "sprint_result": null
+    }
+  ]
+}

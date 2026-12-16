@@ -1,0 +1,539 @@
+{
+  "competition": "Moto3",
+  "season": 1994,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Eastern Creek Raceway",
+      "location": "Eastern Creek",
+      "country": "AU",
+      "official_name": "Foster's Australian Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1994-03-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1994-03-26",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-03-27",
+          "time": null,
+          "result": {
+            "winner": "Kazuto Sakata",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kazuto Sakata",
+        "team": ""
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Shah Alam Circuit",
+      "location": "Shah Alam",
+      "country": "MY",
+      "official_name": "Malaysian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1994-04-08",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1994-04-09",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-04-10",
+          "time": null,
+          "result": {
+            "winner": "Noboru Ueda",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Noboru Ueda",
+        "team": ""
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "country": "JP",
+      "official_name": "Marlboro Grand Prix of Japan",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1994-04-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1994-04-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-04-24",
+          "time": null,
+          "result": {
+            "winner": "Takeshi Tsujimura",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Takeshi Tsujimura",
+        "team": ""
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Gran Premio de España",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1994-05-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1994-05-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-05-08",
+          "time": null,
+          "result": {
+            "winner": "Kazuto Sakata",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kazuto Sakata",
+        "team": ""
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Salzburgring",
+      "location": "Plainfeld",
+      "country": "AT",
+      "official_name": "Grand Prix Austria",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1994-05-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1994-05-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-05-22",
+          "time": null,
+          "result": {
+            "winner": "Dirk Raudies",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dirk Raudies",
+        "team": ""
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "country": "DE",
+      "official_name": "Grand Prix Deutschland",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1994-06-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1994-06-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-06-12",
+          "time": null,
+          "result": {
+            "winner": "Dirk Raudies",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dirk Raudies",
+        "team": ""
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Lucky Strike Dutch Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1994-06-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1994-06-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-06-25",
+          "time": null,
+          "result": {
+            "winner": "Takeshi Tsujimura",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Takeshi Tsujimura",
+        "team": ""
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Mugello Circuit",
+      "location": "Scarperia e San Piero",
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1994-07-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1994-07-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-07-03",
+          "time": null,
+          "result": {
+            "winner": "Noboru Ueda",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Noboru Ueda",
+        "team": ""
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Bugatti Circuit",
+      "location": "Le Mans",
+      "country": "FR",
+      "official_name": "Grand Prix de France Moto",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1994-07-15",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1994-07-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-07-17",
+          "time": null,
+          "result": {
+            "winner": "Noboru Ueda",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Noboru Ueda",
+        "team": ""
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Donington Park",
+      "location": "Castle Donington",
+      "country": "GB",
+      "official_name": "British Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1994-07-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1994-07-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-07-24",
+          "time": null,
+          "result": {
+            "winner": "Takeshi Tsujimura",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Takeshi Tsujimura",
+        "team": ""
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Czech Republic Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CZ",
+      "official_name": "Grand Prix České republiky",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1994-08-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1994-08-20",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-08-21",
+          "time": null,
+          "result": {
+            "winner": "Kazuto Sakata",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kazuto Sakata",
+        "team": ""
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "United States Grand Prix (motorcycle)",
+      "circuit": "Laguna Seca Raceway",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "United States Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1994-09-09",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1994-09-10",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-09-11",
+          "time": null,
+          "result": {
+            "winner": "Takeshi Tsujimura",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Takeshi Tsujimura",
+        "team": ""
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autódromo Oscar Alfredo Gálvez",
+      "location": "Buenos Aires",
+      "country": "AR",
+      "official_name": "Gran Prix Marlboro Argentina",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1994-09-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1994-09-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-09-25",
+          "time": null,
+          "result": {
+            "winner": "Jorge Martínez",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jorge Martínez",
+        "team": ""
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 14,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "Gran Premi Pepsi d'Europa",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1994-10-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1994-10-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-10-09",
+          "time": null,
+          "result": {
+            "winner": "Dirk Raudies",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dirk Raudies",
+        "team": ""
+      },
+      "sprint_result": null
+    }
+  ]
+}

@@ -1,0 +1,2389 @@
+{
+  "season": 1999,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1999_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Malaysian Grand Prix",
+      "date": "1999-04-18",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Emilio Alzamora",
+              "team": "Via Digital Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Gianluigi Scalvini",
+              "team": "Inoxmacel Fontana Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Arnaud Vincent",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Jerónimo Vidal",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Simone Sanna",
+              "team": "Polini",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Gino Borsoi",
+              "team": "Semprucci Biesse–Group",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ivan Goi",
+              "team": "Matteoni Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Mirko Giansanti",
+              "team": "Kappa Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Kazuto Sakata",
+              "team": "M.T.P. – Team Pileri",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Max Sabbatani",
+              "team": "Matteoni Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Manuel Poggiali",
+              "team": "Kappa Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Via Digital Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Steve Jenkner",
+              "team": "Marlboro Team ADAC",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Alessandro Brannetti",
+              "team": "Future Strategies",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Lucio Cecchinello",
+              "team": "Givi Honda LCR",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Roberto Locatelli",
+              "team": "Vasco Rossi Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Reinhard Stolz",
+              "team": "Polini",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Direk Archewong",
+              "team": "Honda–Castrol",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "1999-04-25",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Hideyuki Nakajo",
+              "team": "JHA Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Emilio Alzamora",
+              "team": "Via Digital Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Katsuji Uezu",
+              "team": "JT Racing Motul",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Lucio Cecchinello",
+              "team": "Givi Honda LCR",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Max Sabbatani",
+              "team": "Matteoni Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Kazuto Sakata",
+              "team": "M.T.P. – Team Pileri",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Kazuhiro Kubo",
+              "team": "Hitman RC Koshien Yamaha",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Minoru Nakamura",
+              "team": "C. Networks & Towns",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Via Digital Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Gianluigi Scalvini",
+              "team": "Inoxmacel Fontana Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Steve Jenkner",
+              "team": "Marlboro Team ADAC",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Ivan Goi",
+              "team": "Matteoni Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Mirko Giansanti",
+              "team": "Kappa Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Reinhard Stolz",
+              "team": "Polini",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Manuel Poggiali",
+              "team": "Kappa Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Frédéric Petit",
+              "team": "Racing Moto Sport",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Alessandro Brannetti",
+              "team": "Future Strategies",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1999-05-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Lucio Cecchinello",
+              "team": "Givi Honda LCR",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Emilio Alzamora",
+              "team": "Via Digital Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Gianluigi Scalvini",
+              "team": "Inoxmacel Fontana Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Roberto Locatelli",
+              "team": "Vasco Rossi Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Jerónimo Vidal",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Simone Sanna",
+              "team": "Polini",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Noboru Ueda",
+              "team": "Givi Honda LCR",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Manuel Poggiali",
+              "team": "Kappa Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Arnaud Vincent",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ivan Goi",
+              "team": "Matteoni Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Gino Borsoi",
+              "team": "Semprucci Biesse–Group",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Mirko Giansanti",
+              "team": "Kappa Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Alessandro Brannetti",
+              "team": "Future Strategies",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Kazuto Sakata",
+              "team": "M.T.P. – Team Pileri",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Via Digital Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Steve Jenkner",
+              "team": "Marlboro Team ADAC",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Reinhard Stolz",
+              "team": "Polini",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Bernhard Absmeier",
+              "team": "Mayer–Rubatto Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Emilio Delgado",
+              "team": "EDR Portotrans T.M.R. Competición",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Antonio Elías",
+              "team": "Polini",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "date": "1999-05-23",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Roberto Locatelli",
+              "team": "Vasco Rossi Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Arnaud Vincent",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Emilio Alzamora",
+              "team": "Via Digital Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Noboru Ueda",
+              "team": "Givi Honda LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Marco Melandri",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Gianluigi Scalvini",
+              "team": "Inoxmacel Fontana Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Steve Jenkner",
+              "team": "Marlboro Team ADAC",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Kazuto Sakata",
+              "team": "M.T.P. – Team Pileri",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Simone Sanna",
+              "team": "Polini",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Via Digital Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Mirko Giansanti",
+              "team": "Kappa Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jerónimo Vidal",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Frédéric Petit",
+              "team": "Racing Moto Sport",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Gino Borsoi",
+              "team": "Semprucci Biesse–Group",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Bernhard Absmeier",
+              "team": "Mayer–Rubatto Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Grégory Lefort",
+              "team": "Provence Moto Sport",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Eric Dubray",
+              "team": "S.M.D.",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Hervé Louiset",
+              "team": "Dom Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Mike Lougassi",
+              "team": "Team GMS",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Italian Grand Prix",
+      "date": "1999-06-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Roberto Locatelli",
+              "team": "Vasco Rossi Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Marco Melandri",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Noboru Ueda",
+              "team": "Givi Honda LCR",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Simone Sanna",
+              "team": "Polini",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Arnaud Vincent",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Emilio Alzamora",
+              "team": "Via Digital Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Kazuto Sakata",
+              "team": "M.T.P. – Team Pileri",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Lucio Cecchinello",
+              "team": "Givi Honda LCR",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Gino Borsoi",
+              "team": "Semprucci Biesse–Group",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Mirko Giansanti",
+              "team": "Kappa Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jerónimo Vidal",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Manuel Poggiali",
+              "team": "Kappa Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Steve Jenkner",
+              "team": "Marlboro Team ADAC",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Ivan Goi",
+              "team": "Matteoni Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Max Sabbatani",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Via Digital Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Frédéric Petit",
+              "team": "Racing Moto Sport",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Alessandro Brannetti",
+              "team": "Future Strategies",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Bernhard Absmeier",
+              "team": "Mayer–Rubatto Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Marco Petrini",
+              "team": "Team Italia",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Gaspare Caffiero",
+              "team": "Team Ciarom–Ducci",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Marco Tresoldi",
+              "team": "Bieffe Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Catalan Grand Prix",
+      "date": "1999-06-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Arnaud Vincent",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Emilio Alzamora",
+              "team": "Via Digital Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Melandri",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Noboru Ueda",
+              "team": "Givi Honda LCR",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Lucio Cecchinello",
+              "team": "Givi Honda LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Roberto Locatelli",
+              "team": "Vasco Rossi Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Kazuto Sakata",
+              "team": "M.T.P. – Team Pileri",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Simone Sanna",
+              "team": "Polini",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Gianluigi Scalvini",
+              "team": "Inoxmacel Fontana Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Alessandro Brannetti",
+              "team": "Future Strategies",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Gino Borsoi",
+              "team": "Semprucci Biesse–Group",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Frédéric Petit",
+              "team": "Racing Moto Sport",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Mirko Giansanti",
+              "team": "Kappa Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Ivan Goi",
+              "team": "Matteoni Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Reinhard Stolz",
+              "team": "Polini",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Adrián Araujo",
+              "team": "Fast Racing by Queroseno",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Luis Costa",
+              "team": "Metrakit RACC",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "date": "1999-06-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Noboru Ueda",
+              "team": "Givi Honda LCR",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Roberto Locatelli",
+              "team": "Vasco Rossi Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Emilio Alzamora",
+              "team": "Via Digital Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Gianluigi Scalvini",
+              "team": "Inoxmacel Fontana Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Arnaud Vincent",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Marco Melandri",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gino Borsoi",
+              "team": "Semprucci Biesse–Group",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Kazuto Sakata",
+              "team": "M.T.P. – Team Pileri",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ivan Goi",
+              "team": "Matteoni Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Mirko Giansanti",
+              "team": "Kappa Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Manuel Poggiali",
+              "team": "Kappa Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Simone Sanna",
+              "team": "Polini",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Frédéric Petit",
+              "team": "Racing Moto Sport",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jerónimo Vidal",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Patrick Lakerveld",
+              "team": "Roteg Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Hans Koopman",
+              "team": "Ep Bos Electro Elburg",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Ronnie Timmer",
+              "team": "RTD Doodermans Dakdekkers",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "date": "1999-07-04",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Noboru Ueda",
+              "team": "Givi Honda LCR",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Emilio Alzamora",
+              "team": "Via Digital Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Locatelli",
+              "team": "Vasco Rossi Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Marco Melandri",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Gianluigi Scalvini",
+              "team": "Inoxmacel Fontana Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gino Borsoi",
+              "team": "Semprucci Biesse–Group",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Arnaud Vincent",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Mirko Giansanti",
+              "team": "Kappa Racing Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ivan Goi",
+              "team": "Matteoni Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Kazuto Sakata",
+              "team": "M.T.P. – Team Pileri",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Reinhard Stolz",
+              "team": "Polini",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jerónimo Vidal",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Alessandro Brannetti",
+              "team": "Future Strategies",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Via Digital Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Max Sabbatani",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Leon Haslam",
+              "team": "Honda Britain",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Kenny Tibble",
+              "team": "Rheos Helmets / Honda Britain",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "German Grand Prix",
+      "date": "1999-07-18",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Melandri",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Emilio Alzamora",
+              "team": "Via Digital Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Lucio Cecchinello",
+              "team": "Givi Honda LCR",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Locatelli",
+              "team": "Vasco Rossi Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Noboru Ueda",
+              "team": "Givi Honda LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Gianluigi Scalvini",
+              "team": "Inoxmacel Fontana Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gino Borsoi",
+              "team": "Semprucci Biesse–Group",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Simone Sanna",
+              "team": "Polini",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Arnaud Vincent",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Manuel Poggiali",
+              "team": "Kappa Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Ivan Goi",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Mirko Giansanti",
+              "team": "Kappa Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Klaus Nöhles",
+              "team": "Speed Unit",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Jerónimo Vidal",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Steve Jenkner",
+              "team": "Marlboro Team ADAC",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Reinhard Stolz",
+              "team": "Polini",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Kazuto Sakata",
+              "team": "M.T.P. – Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Via Digital Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Maik Stief",
+              "team": "Motorrad BUS",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Philipp Hafeneger",
+              "team": "Grand IMT Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Dirk Reißmann",
+              "team": "Docshop Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Czech Republic Grand Prix",
+      "date": "1999-08-22",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Melandri",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Noboru Ueda",
+              "team": "Givi Honda LCR",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Lucio Cecchinello",
+              "team": "Givi Honda LCR",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Gianluigi Scalvini",
+              "team": "Inoxmacel Fontana Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Emilio Alzamora",
+              "team": "Via Digital Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Steve Jenkner",
+              "team": "Marlboro Team ADAC",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Simone Sanna",
+              "team": "Polini",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gino Borsoi",
+              "team": "Semprucci Biesse–Group",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Arnaud Vincent",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ivan Goi",
+              "team": "Matteoni Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Klaus Nöhles",
+              "team": "Speed Unit",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Reinhard Stolz",
+              "team": "Polini",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Mirko Giansanti",
+              "team": "Kappa Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Via Digital Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jerónimo Vidal",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Alessandro Brannetti",
+              "team": "Future Strategies",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Bernhard Absmeier",
+              "team": "Mayer–Rubatto Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Max Sabbatani",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar elit hanush",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Igor Kaláb",
+              "team": "AMK Ravena–Zs Brno",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "City of Imola Grand Prix",
+      "date": "1999-09-05",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Melandri",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Simone Sanna",
+              "team": "Polini",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Arnaud Vincent",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Emilio Alzamora",
+              "team": "Via Digital Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Noboru Ueda",
+              "team": "Givi Honda LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Ivan Goi",
+              "team": "Matteoni Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Steve Jenkner",
+              "team": "Marlboro Team ADAC",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Manuel Poggiali",
+              "team": "Kappa Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Roberto Locatelli",
+              "team": "Vasco Rossi Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "William de Angelis",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Mirko Giansanti",
+              "team": "Kappa Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Reinhard Stolz",
+              "team": "Polini",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Alessandro Brannetti",
+              "team": "Future Strategies",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Frédéric Petit",
+              "team": "Racing Moto Sport",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jerónimo Vidal",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Gianluigi Scalvini",
+              "team": "Inoxmacel Fontana Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Cristian Magnani",
+              "team": "Team Sandroni",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Valencian Community Grand Prix",
+      "date": "1999-09-19",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Gianluigi Scalvini",
+              "team": "Inoxmacel Fontana Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Emilio Alzamora",
+              "team": "Via Digital Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Noboru Ueda",
+              "team": "Givi Honda LCR",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Arnaud Vincent",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Steve Jenkner",
+              "team": "Marlboro Team ADAC",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Gino Borsoi",
+              "team": "Semprucci Biesse–Group",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Simone Sanna",
+              "team": "Polini",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Roberto Locatelli",
+              "team": "Vasco Rossi Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "David Micó",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Alessandro Brannetti",
+              "team": "Future Strategies",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Kazuto Sakata",
+              "team": "M.T.P. – Team Pileri",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Reinhard Stolz",
+              "team": "Polini",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Antonio Elías",
+              "team": "Polini",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Via Digital Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Bernhard Absmeier",
+              "team": "Mayer–Rubatto Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Emilio Delgado",
+              "team": "EDR Portotrans T.M.R. Competición",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Australian Grand Prix",
+      "date": "1999-10-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Melandri",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Lucio Cecchinello",
+              "team": "Givi Honda LCR",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Gianluigi Scalvini",
+              "team": "Inoxmacel Fontana Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Roberto Locatelli",
+              "team": "Vasco Rossi Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Jerónimo Vidal",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gino Borsoi",
+              "team": "Semprucci Biesse–Group",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Manuel Poggiali",
+              "team": "Kappa Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Steve Jenkner",
+              "team": "Marlboro Team ADAC",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Mirko Giansanti",
+              "team": "Kappa Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Simone Sanna",
+              "team": "Polini",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Kazuto Sakata",
+              "team": "M.T.P. – Team Pileri",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Ivan Goi",
+              "team": "Matteoni Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Emilio Alzamora",
+              "team": "Via Digital Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Alessandro Brannetti",
+              "team": "Future Strategies",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Via Digital Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Frédéric Petit",
+              "team": "Racing Moto Sport",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Reinhard Stolz",
+              "team": "Polini",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Robbin Harms",
+              "team": "Mayer–Rubatto Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Broc Parkes",
+              "team": "Scott Walker Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Dennis Charlett",
+              "team": "Chris Gordon Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "South African Grand Prix",
+      "date": "1999-10-10",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Gianluigi Scalvini",
+              "team": "Inoxmacel Fontana Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Arnaud Vincent",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Melandri",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Locatelli",
+              "team": "Vasco Rossi Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Gino Borsoi",
+              "team": "Semprucci Biesse–Group",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Simone Sanna",
+              "team": "Polini",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Lucio Cecchinello",
+              "team": "Givi Honda LCR",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alessandro Brannetti",
+              "team": "Future Strategies",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Jerónimo Vidal",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Steve Jenkner",
+              "team": "Marlboro Team ADAC",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Via Digital Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Kazuto Sakata",
+              "team": "M.T.P. – Team Pileri",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Max Sabbatani",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Reinhard Stolz",
+              "team": "Polini",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Frédéric Petit",
+              "team": "Racing Moto Sport",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Beaumont Levy",
+              "team": null,
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Rio de Janeiro Grand Prix",
+      "date": "1999-10-24",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Noboru Ueda",
+              "team": "Givi Honda LCR",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Marco Melandri",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Emilio Alzamora",
+              "team": "Via Digital Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mirko Giansanti",
+              "team": "Kappa Racing Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Gino Borsoi",
+              "team": "Semprucci Biesse–Group",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Manuel Poggiali",
+              "team": "Kappa Racing Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Roberto Locatelli",
+              "team": "Vasco Rossi Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Simone Sanna",
+              "team": "Polini",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ivan Goi",
+              "team": "Matteoni Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jerónimo Vidal",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Arnaud Vincent",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Max Sabbatani",
+              "team": "Matteoni Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Via Digital Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Steve Jenkner",
+              "team": "Marlboro Team ADAC",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Kazuto Sakata",
+              "team": "M.T.P. – Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Reinhard Stolz",
+              "team": "Polini",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Frédéric Petit",
+              "team": "Racing Moto Sport",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Lucio Cecchinello",
+              "team": "Givi Honda LCR",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Robbin Harms",
+              "team": "Mayer–Rubatto Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "César Barros",
+              "team": "Honda Revista Moto",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Cristiano Vieira",
+              "team": "Team Honda Brazil",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Jason DiSalvo",
+              "team": "/ Polini / Alien Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Renato Velludo",
+              "team": "Gota Daurada Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Argentine Grand Prix",
+      "date": "1999-10-31",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Melandri",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Emilio Alzamora",
+              "team": "Via Digital Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Roberto Locatelli",
+              "team": "Vasco Rossi Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Gino Borsoi",
+              "team": "Semprucci Biesse–Group",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Mirko Giansanti",
+              "team": "Kappa Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Simone Sanna",
+              "team": "Polini",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Gianluigi Scalvini",
+              "team": "Inoxmacel Fontana Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ivan Goi",
+              "team": "Matteoni Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Max Sabbatani",
+              "team": "Matteoni Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Frédéric Petit",
+              "team": "Racing Moto Sport",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Robbin Harms",
+              "team": "Mayer–Rubatto Racing",
+              "points": 3
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Emilio Alzamora",
+              "team": "Via Digital Team",
+              "points": 227
+            },
+            {
+              "pos": 2,
+              "driver": "Marco Melandri",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 226
+            },
+            {
+              "pos": 3,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Racing Team – Liegeois",
+              "points": 190
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Locatelli",
+              "team": "Vasco Rossi Racing",
+              "points": 173
+            },
+            {
+              "pos": 5,
+              "driver": "Noboru Ueda",
+              "team": "Givi Honda LCR",
+              "points": 171
+            },
+            {
+              "pos": 6,
+              "driver": "Gianluigi Scalvini",
+              "team": "Inoxmacel Fontana Racing",
+              "points": 163
+            },
+            {
+              "pos": 7,
+              "driver": "Arnaud Vincent",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 155
+            },
+            {
+              "pos": 8,
+              "driver": "Simone Sanna",
+              "team": "Polini",
+              "points": 123
+            },
+            {
+              "pos": 9,
+              "driver": "Lucio Cecchinello",
+              "team": "Givi Honda LCR",
+              "points": 108
+            },
+            {
+              "pos": 10,
+              "driver": "Gino Borsoi",
+              "team": "Semprucci Biesse–Group",
+              "points": 106
+            },
+            {
+              "pos": 11,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 84
+            },
+            {
+              "pos": 12,
+              "driver": "Mirko Giansanti",
+              "team": "Kappa Racing Team",
+              "points": 66
+            },
+            {
+              "pos": 13,
+              "driver": "Ivan Goi",
+              "team": "Matteoni Racing",
+              "points": 61
+            },
+            {
+              "pos": 14,
+              "driver": "Kazuto Sakata",
+              "team": "M.T.P. – Team Pileri",
+              "points": 56
+            },
+            {
+              "pos": 15,
+              "driver": "Steve Jenkner",
+              "team": "Marlboro Team ADAC",
+              "points": 52
+            },
+            {
+              "pos": 16,
+              "driver": "Jerónimo Vidal",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 47
+            },
+            {
+              "pos": 17,
+              "driver": "Manuel Poggiali",
+              "team": "Kappa Racing Team",
+              "points": 46
+            },
+            {
+              "pos": 18,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition",
+              "points": 26
+            },
+            {
+              "pos": 19,
+              "driver": "Max Sabbatani",
+              "team": "Matteoni Racing",
+              "points": 21
+            },
+            {
+              "pos": 20,
+              "driver": "Hideyuki Nakajo",
+              "team": "JHA Racing",
+              "points": 20
+            },
+            {
+              "pos": 21,
+              "driver": "Alessandro Brannetti",
+              "team": "Future Strategies",
+              "points": 20
+            },
+            {
+              "pos": 22,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Via Digital Team",
+              "points": 16
+            },
+            {
+              "pos": 23,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 15
+            },
+            {
+              "pos": 24,
+              "driver": "Katsuji Uezu",
+              "team": "JT Racing Motul",
+              "points": 11
+            },
+            {
+              "pos": 25,
+              "driver": "Frédéric Petit",
+              "team": "Racing Moto Sport",
+              "points": 9
+            },
+            {
+              "pos": 26,
+              "driver": "Reinhard Stolz",
+              "team": "Polini",
+              "points": 9
+            },
+            {
+              "pos": 27,
+              "driver": "Kazuhiro Kubo",
+              "team": "Hitman RC Koshien Yamaha",
+              "points": 7
+            },
+            {
+              "pos": 28,
+              "driver": "David Micó",
+              "team": "C.C. Valencia Valencia III Milenio",
+              "points": 7
+            },
+            {
+              "pos": 29,
+              "driver": "Minoru Nakamura",
+              "team": "C. Networks & Towns",
+              "points": 6
+            },
+            {
+              "pos": 30,
+              "driver": "Klaus Nöhles",
+              "team": "Speed Unit",
+              "points": 5
+            },
+            {
+              "pos": 31,
+              "driver": "William de Angelis",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 32,
+              "driver": "Robbin Harms",
+              "team": "Mayer–Rubatto Racing",
+              "points": 3
+            },
+            {
+              "pos": 33,
+              "driver": "Antonio Elías",
+              "team": "Polini",
+              "points": 2
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

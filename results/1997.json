@@ -1,0 +1,2066 @@
+{
+  "season": 1997,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1997_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Malaysian Grand Prix",
+      "date": "1997-04-13",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Valentino Rossi",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Kazuto Sakata",
+              "team": "UGT 3000",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Noboru Ueda",
+              "team": "Team Pileri",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Masaki Tokudome",
+              "team": "Docshop Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT 3000",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Semprucci Biesse",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Lucio Cecchinello",
+              "team": "Spidi Honda LCR",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Jaroslav Huleš",
+              "team": "L.B. Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Masao Azuma",
+              "team": "L.B. Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ivan Goi",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Dirk Raudies",
+              "team": "Finsco Chasis Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Josep Sardá",
+              "team": "Finsco Chasis Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Axo Inoxmacel",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Roberto Locatelli",
+              "team": "Team Axo Inoxmacel",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Manfred Geissler",
+              "team": "Team UGT 3000",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Steve Jenkner",
+              "team": "Team Aprilia - ADAC Sachse",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Gino Borsoi",
+              "team": "Team Semprucci Biesse",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "1997-04-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Noboru Ueda",
+              "team": "Team Pileri",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Kazuto Sakata",
+              "team": "UGT 3000",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Hideyuki Nakajoh",
+              "team": "JHA Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Masao Azuma",
+              "team": "L.B. Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Semprucci Biesse",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Garry McCoy",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Kazuhiro Takao",
+              "team": "Team Harc-Pro",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Axo Inoxmacel",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Roberto Locatelli",
+              "team": "Team Axo Inoxmacel",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT 3000",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Masaki Tokudome",
+              "team": "Docshop Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Ivan Goi",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Gino Borsoi",
+              "team": "Team Semprucci Biesse",
+              "points": 1
+            },
+            {
+              "pos": 18,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Josep Sardá",
+              "team": "Finsco Chasis Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Steve Jenkner",
+              "team": "Team Aprilia - ADAC Sachse",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Manfred Geissler",
+              "team": "Team UGT 3000",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Juan Enrique Maturana",
+              "team": "Team Yamaha Kurz",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1997-05-04",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Valentino Rossi",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Noboru Ueda",
+              "team": "Team Pileri",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Masaki Tokudome",
+              "team": "Docshop Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT 3000",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Peter Öttl",
+              "team": "UGT 3000",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Kazuto Sakata",
+              "team": "UGT 3000",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Roberto Locatelli",
+              "team": "Team Axo Inoxmacel",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Masao Azuma",
+              "team": "L.B. Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Semprucci Biesse",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ivan Goi",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jaroslav Huleš",
+              "team": "L.B. Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Lucio Cecchinello",
+              "team": "Spidi Honda LCR",
+              "points": 1
+            },
+            {
+              "pos": 17,
+              "driver": "Manfred Geissler",
+              "team": "Team UGT 3000",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Steve Jenkner",
+              "team": "Team Aprilia - ADAC Sachse",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Juan Enrique Maturana",
+              "team": "Team Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Dirk Raudies",
+              "team": "Finsco Chasis Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Axo Inoxmacel",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Gino Borsoi",
+              "team": "Team Semprucci Biesse",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Josep Sardá",
+              "team": "Finsco Chasis Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Italian Grand Prix",
+      "date": "1997-05-18",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Valentino Rossi",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Garry McCoy",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Noboru Ueda",
+              "team": "Team Pileri",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT 3000",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Kazuto Sakata",
+              "team": "UGT 3000",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Masaki Tokudome",
+              "team": "Docshop Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Lucio Cecchinello",
+              "team": "Spidi Honda LCR",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Masao Azuma",
+              "team": "L.B. Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Axo Inoxmacel",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ivan Goi",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Roberto Locatelli",
+              "team": "Team Axo Inoxmacel",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Semprucci Biesse",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Manfred Geissler",
+              "team": "Team UGT 3000",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Juan Enrique Maturana",
+              "team": "Team Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Josep Sardá",
+              "team": "Finsco Chasis Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Dirk Raudies",
+              "team": "Finsco Chasis Team",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Steve Jenkner",
+              "team": "Team Aprilia - ADAC Sachse",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Austrian Grand Prix",
+      "date": "1997-06-01",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Noboru Ueda",
+              "team": "Team Pileri",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Valentino Rossi",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT 3000",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Garry McCoy",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Masaki Tokudome",
+              "team": "Docshop Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Kazuto Sakata",
+              "team": "UGT 3000",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Roberto Locatelli",
+              "team": "Team Axo Inoxmacel",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Axo Inoxmacel",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Masao Azuma",
+              "team": "L.B. Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Ivan Goi",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Manfred Geissler",
+              "team": "Team UGT 3000",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Juan Enrique Maturana",
+              "team": "Team Yamaha Kurz",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Steve Jenkner",
+              "team": "Team Aprilia - ADAC Sachse",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "French Grand Prix",
+      "date": "1997-06-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Valentino Rossi",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT 3000",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Garry McCoy",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Semprucci Biesse",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Axo Inoxmacel",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Masao Azuma",
+              "team": "L.B. Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Dirk Raudies",
+              "team": "Finsco Chasis Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Juan Enrique Maturana",
+              "team": "Team Yamaha Kurz",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Gino Borsoi",
+              "team": "Team Semprucci Biesse",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Steve Jenkner",
+              "team": "Team Aprilia - ADAC Sachse",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Josep Sardá",
+              "team": "Finsco Chasis Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ivan Goi",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Benny Jerzenbeck",
+              "team": "Team UGT 3000",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "date": "1997-06-28",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Valentino Rossi",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT 3000",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Kazuto Sakata",
+              "team": "UGT 3000",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Noboru Ueda",
+              "team": "Team Pileri",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Masaki Tokudome",
+              "team": "Docshop Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Roberto Locatelli",
+              "team": "Team Axo Inoxmacel",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Masao Azuma",
+              "team": "L.B. Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Jaroslav Huleš",
+              "team": "L.B. Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Manfred Geissler",
+              "team": "Team UGT 3000",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Axo Inoxmacel",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Juan Enrique Maturana",
+              "team": "Team Yamaha Kurz",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Ivan Goi",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Steve Jenkner",
+              "team": "Team Aprilia - ADAC Sachse",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "City of Imola Grand Prix",
+      "date": "1997-07-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Valentino Rossi",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT 3000",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Kazuto Sakata",
+              "team": "UGT 3000",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Garry McCoy",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Noboru Ueda",
+              "team": "Team Pileri",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Roberto Locatelli",
+              "team": "Team Axo Inoxmacel",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Masao Azuma",
+              "team": "L.B. Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Axo Inoxmacel",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Semprucci Biesse",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jaroslav Huleš",
+              "team": "L.B. Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Peter Öttl",
+              "team": "UGT 3000",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Manfred Geissler",
+              "team": "Team UGT 3000",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Dirk Raudies",
+              "team": "Finsco Chasis Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Steve Jenkner",
+              "team": "Team Aprilia - ADAC Sachse",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "German Grand Prix",
+      "date": "1997-07-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Valentino Rossi",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Semprucci Biesse",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Manfred Geissler",
+              "team": "Team UGT 3000",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Lucio Cecchinello",
+              "team": "Spidi Honda LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gino Borsoi",
+              "team": "Team Semprucci Biesse",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Masaki Tokudome",
+              "team": "Docshop Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Juan Enrique Maturana",
+              "team": "Team Yamaha Kurz",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Axo Inoxmacel",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ivan Goi",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Alex Hofmann",
+              "team": "Castrol Kapitol Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Benny Jerzenbeck",
+              "team": "Team UGT 3000",
+              "points": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Rio de Janeiro Grand Prix",
+      "date": "1997-08-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Valentino Rossi",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Noboru Ueda",
+              "team": "Team Pileri",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT 3000",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Kazuto Sakata",
+              "team": "UGT 3000",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Lucio Cecchinello",
+              "team": "Spidi Honda LCR",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Masaki Tokudome",
+              "team": "Docshop Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Roberto Locatelli",
+              "team": "Team Axo Inoxmacel",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Steve Jenkner",
+              "team": "Team Aprilia - ADAC Sachse",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Garry McCoy",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Gino Borsoi",
+              "team": "Team Semprucci Biesse",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Juan Enrique Maturana",
+              "team": "Team Yamaha Kurz",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Semprucci Biesse",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Masao Azuma",
+              "team": "L.B. Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Ivan Goi",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Josep Sardá",
+              "team": "Finsco Chasis Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Dirk Raudies",
+              "team": "Finsco Chasis Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "British Grand Prix",
+      "date": "1997-08-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Valentino Rossi",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Masaki Tokudome",
+              "team": "Docshop Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Noboru Ueda",
+              "team": "Team Pileri",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Garry McCoy",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Roberto Locatelli",
+              "team": "Team Axo Inoxmacel",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Semprucci Biesse",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT 3000",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Lucio Cecchinello",
+              "team": "Spidi Honda LCR",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Axo Inoxmacel",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Manfred Geissler",
+              "team": "Team UGT 3000",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Masao Azuma",
+              "team": "L.B. Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Darren Barton",
+              "team": "RCD Motorsport",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Juan Enrique Maturana",
+              "team": "Team Yamaha Kurz",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Steve Jenkner",
+              "team": "Team Aprilia - ADAC Sachse",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Ivan Goi",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Czech Republic Grand Prix",
+      "date": "1997-08-31",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Noboru Ueda",
+              "team": "Team Pileri",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT 3000",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Valentino Rossi",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Locatelli",
+              "team": "Team Axo Inoxmacel",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Lucio Cecchinello",
+              "team": "Spidi Honda LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Axo Inoxmacel",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Steve Jenkner",
+              "team": "Team Aprilia - ADAC Sachse",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Masaki Tokudome",
+              "team": "Docshop Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Kazuto Sakata",
+              "team": "UGT 3000",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Garry McCoy",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Manfred Geissler",
+              "team": "Team UGT 3000",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jaroslav Huleš",
+              "team": "L.B. Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Juan Enrique Maturana",
+              "team": "Team Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Josep Sardá",
+              "team": "Finsco Chasis Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Dirk Raudies",
+              "team": "Finsco Chasis Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Catalan Grand Prix",
+      "date": "1997-09-14",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Valentino Rossi",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Kazuto Sakata",
+              "team": "UGT 3000",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Noboru Ueda",
+              "team": "Team Pileri",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT 3000",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Lucio Cecchinello",
+              "team": "Spidi Honda LCR",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Roberto Locatelli",
+              "team": "Team Axo Inoxmacel",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Axo Inoxmacel",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Garry McCoy",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Masaki Tokudome",
+              "team": "Docshop Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Semprucci Biesse",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Steve Jenkner",
+              "team": "Team Aprilia - ADAC Sachse",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Álvaro Molina",
+              "team": "Centro Comercial Neptuno",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Gino Borsoi",
+              "team": "Team Semprucci Biesse",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Dirk Raudies",
+              "team": "Finsco Chasis Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Indonesian Grand Prix",
+      "date": "1997-09-28",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Valentino Rossi",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Kazuto Sakata",
+              "team": "UGT 3000",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Noboru Ueda",
+              "team": "Team Pileri",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT 3000",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Masaki Tokudome",
+              "team": "Docshop Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Axo Inoxmacel",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Garry McCoy",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Roberto Locatelli",
+              "team": "Team Axo Inoxmacel",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Masao Azuma",
+              "team": "L.B. Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Gino Borsoi",
+              "team": "Team Semprucci Biesse",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Lucio Cecchinello",
+              "team": "Spidi Honda LCR",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Steve Jenkner",
+              "team": "Team Aprilia - ADAC Sachse",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Juan Enrique Maturana",
+              "team": "Team Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Josep Sardá",
+              "team": "Finsco Chasis Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Jaroslav Huleš",
+              "team": "L.B. Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Semprucci Biesse",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Australian Grand Prix",
+      "date": "1997-10-05",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Noboru Ueda",
+              "team": "Team Pileri",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Kazuto Sakata",
+              "team": "UGT 3000",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT 3000",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Locatelli",
+              "team": "Team Axo Inoxmacel",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Axo Inoxmacel",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Valentino Rossi",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Lucio Cecchinello",
+              "team": "Spidi Honda LCR",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Masaki Tokudome",
+              "team": "Docshop Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Garry McCoy",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Juan Enrique Maturana",
+              "team": "Team Yamaha Kurz",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Masao Azuma",
+              "team": "L.B. Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Semprucci Biesse",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Manfred Geissler",
+              "team": "Team UGT 3000",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Steve Jenkner",
+              "team": "Team Aprilia - ADAC Sachse",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Josep Sardá",
+              "team": "Finsco Chasis Team",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Valentino Rossi",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 321
+            },
+            {
+              "pos": 2,
+              "driver": "Noboru Ueda",
+              "team": "Team Pileri",
+              "points": 238
+            },
+            {
+              "pos": 3,
+              "driver": "Tomomi Manako",
+              "team": "Team UGT 3000",
+              "points": 190
+            },
+            {
+              "pos": 4,
+              "driver": "Kazuto Sakata",
+              "team": "UGT 3000",
+              "points": 179
+            },
+            {
+              "pos": 5,
+              "driver": "Masaki Tokudome",
+              "team": "Docshop Racing",
+              "points": 120
+            },
+            {
+              "pos": 6,
+              "driver": "Jorge Martínez",
+              "team": "Team Airtel-Aspar",
+              "points": 119
+            },
+            {
+              "pos": 7,
+              "driver": "Garry McCoy",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 109
+            },
+            {
+              "pos": 8,
+              "driver": "Roberto Locatelli",
+              "team": "Team Axo Inoxmacel",
+              "points": 97
+            },
+            {
+              "pos": 9,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 83
+            },
+            {
+              "pos": 10,
+              "driver": "Frédéric Petit",
+              "team": "Team RMS",
+              "points": 83
+            },
+            {
+              "pos": 11,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Axo Inoxmacel",
+              "points": 81
+            },
+            {
+              "pos": 12,
+              "driver": "Youichi Ui",
+              "team": "Team Yamaha Kurz",
+              "points": 77
+            },
+            {
+              "pos": 13,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Semprucci Biesse",
+              "points": 74
+            },
+            {
+              "pos": 14,
+              "driver": "Lucio Cecchinello",
+              "team": "Spidi Honda LCR",
+              "points": 73
+            },
+            {
+              "pos": 15,
+              "driver": "Masao Azuma",
+              "team": "L.B. Racing",
+              "points": 66
+            },
+            {
+              "pos": 16,
+              "driver": "Manfred Geissler",
+              "team": "Team UGT 3000",
+              "points": 31
+            },
+            {
+              "pos": 16,
+              "driver": "Manfred Geissler",
+              "team": "Team UGT 3000",
+              "points": 31
+            },
+            {
+              "pos": 17,
+              "driver": "Juan Enrique Maturana",
+              "team": "Team Yamaha Kurz",
+              "points": 22
+            },
+            {
+              "pos": 18,
+              "driver": "Ivan Goi",
+              "team": "Marlboro Team Alfa Bieffe",
+              "points": 21
+            },
+            {
+              "pos": 19,
+              "driver": "Steve Jenkner",
+              "team": "Team Aprilia - ADAC Sachse",
+              "points": 20
+            },
+            {
+              "pos": 20,
+              "driver": "Gino Borsoi",
+              "team": "Team Semprucci Biesse",
+              "points": 19
+            },
+            {
+              "pos": 21,
+              "driver": "Jaroslav Huleš",
+              "team": "L.B. Racing",
+              "points": 17
+            },
+            {
+              "pos": 22,
+              "driver": "Hideyuki Nakajoh",
+              "team": "JHA Racing",
+              "points": 16
+            },
+            {
+              "pos": 23,
+              "driver": "Peter Öttl",
+              "team": "UGT 3000",
+              "points": 11
+            },
+            {
+              "pos": 24,
+              "driver": "Kazuhiro Takao",
+              "team": "Team Harc-Pro",
+              "points": 8
+            },
+            {
+              "pos": 25,
+              "driver": "Dirk Raudies",
+              "team": "Finsco Chasis Team",
+              "points": 8
+            },
+            {
+              "pos": 26,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Team Airtel-Aspar",
+              "points": 8
+            },
+            {
+              "pos": 27,
+              "driver": "Josep Sardá",
+              "team": "Finsco Chasis Team",
+              "points": 3
+            },
+            {
+              "pos": 28,
+              "driver": "Alex Hofmann",
+              "team": "Castrol Kapitol Racing",
+              "points": 2
+            },
+            {
+              "pos": 29,
+              "driver": "Darren Barton",
+              "team": "RCD Motorsport",
+              "points": 2
+            },
+            {
+              "pos": 30,
+              "driver": "Benny Jerzenbeck",
+              "team": "Team UGT 3000",
+              "points": 1
+            },
+            {
+              "pos": 31,
+              "driver": "Álvaro Molina",
+              "team": "Centro Comercial Neptuno",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

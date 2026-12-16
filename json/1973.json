@@ -1,0 +1,463 @@
+{
+  "competition": "Moto3",
+  "season": 1973,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit Paul Ricard",
+      "location": "Le Castellet",
+      "country": "FR",
+      "official_name": "French Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1973-04-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1973-04-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1973-04-22",
+          "time": null,
+          "result": {
+            "winner": "Kent Andersson",
+            "team": "Yamaha TA125"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kent Andersson",
+        "team": "Yamaha TA125"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Salzburgring",
+      "location": "Koppl",
+      "country": "AT",
+      "official_name": "Austrian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1973-05-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1973-05-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1973-05-06",
+          "time": null,
+          "result": {
+            "winner": "Kent Andersson",
+            "team": "Yamaha TA125"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kent Andersson",
+        "team": "Yamaha TA125"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "West German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "country": "DE",
+      "official_name": "West German Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1973-05-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1973-05-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1973-05-13",
+          "time": null,
+          "result": {
+            "winner": "Kent Andersson",
+            "team": "Yamaha TA125"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kent Andersson",
+        "team": "Yamaha TA125"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Nations Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1973-05-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1973-05-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1973-05-20",
+          "time": null,
+          "result": {
+            "winner": "Kent Andersson",
+            "team": "Yamaha TA125"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kent Andersson",
+        "team": "Yamaha TA125"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Isle of Man TT",
+      "circuit": "Snaefell Mountain Course",
+      "location": "Douglas",
+      "country": "IM",
+      "official_name": "Isle of Man TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1973-06-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1973-06-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1973-06-08",
+          "time": null,
+          "result": {
+            "winner": "Tommy Robb",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Tommy Robb",
+        "team": ""
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Yugoslavian Grand Prix",
+      "circuit": "Opatija Circuit",
+      "location": "Opatija",
+      "country": "YU",
+      "official_name": "Yugoslavian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1973-06-15",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1973-06-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1973-06-17",
+          "time": null,
+          "result": {
+            "winner": "Kent Andersson",
+            "team": "Yamaha TA125"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kent Andersson",
+        "team": "Yamaha TA125"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1973-06-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1973-06-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1973-06-23",
+          "time": null,
+          "result": {
+            "winner": "Eugenio Lazzarini",
+            "team": "Maico"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Eugenio Lazzarini",
+        "team": "Maico"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Spa",
+      "country": "BE",
+      "official_name": "Belgian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1973-06-29",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1973-06-30",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1973-07-01",
+          "time": null,
+          "result": {
+            "winner": "Jos Schurgers",
+            "team": "Bridgestone"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jos Schurgers",
+        "team": "Bridgestone"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "Czechoslovak Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CS",
+      "official_name": "Czechoslovak Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1973-07-13",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1973-07-14",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1973-07-15",
+          "time": null,
+          "result": {
+            "winner": "Otello Buscherini",
+            "team": "Malanca"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Otello Buscherini",
+        "team": "Malanca"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Swedish Grand Prix",
+      "circuit": "Anderstorp",
+      "location": "Anderstorp",
+      "country": "SE",
+      "official_name": "Swedish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1973-07-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1973-07-20",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1973-07-21",
+          "time": null,
+          "result": {
+            "winner": "Börje Jansson",
+            "team": "Maico"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Börje Jansson",
+        "team": "Maico"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Finnish Grand Prix",
+      "circuit": "Imatra Circuit",
+      "location": "Imatra",
+      "country": "FI",
+      "official_name": "Finnish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1973-07-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1973-07-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1973-07-29",
+          "time": null,
+          "result": {
+            "winner": "Otello Buscherini",
+            "team": "Malanca"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Otello Buscherini",
+        "team": "Malanca"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito Permanente del Jarama",
+      "location": "San Sebastián de los Reyes",
+      "country": "ES",
+      "official_name": "Spanish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1973-09-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1973-09-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1973-09-23",
+          "time": null,
+          "result": {
+            "winner": "Chas Mortimer",
+            "team": "Yamaha TA125"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Chas Mortimer",
+        "team": "Yamaha TA125"
+      },
+      "sprint_result": null
+    }
+  ]
+}

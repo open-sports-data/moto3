@@ -1,0 +1,501 @@
+{
+  "competition": "Moto3",
+  "season": 1992,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "country": "JP",
+      "official_name": "Japanese Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1992-03-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1992-03-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1992-03-29",
+          "time": null,
+          "result": {
+            "winner": "Ralf Waldmann",
+            "team": "Zwafink Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ralf Waldmann",
+        "team": "Zwafink Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Eastern Creek Raceway",
+      "location": "Eastern Creek",
+      "country": "AU",
+      "official_name": "Foster's Australian Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1992-04-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1992-04-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1992-04-12",
+          "time": null,
+          "result": {
+            "winner": "Ralf Waldmann",
+            "team": "Zwafink Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ralf Waldmann",
+        "team": "Zwafink Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Shah Alam Circuit",
+      "location": "Shah Alam",
+      "country": "MY",
+      "official_name": "Malaysia Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1992-04-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1992-04-18",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1992-04-19",
+          "time": null,
+          "result": {
+            "winner": "Alessandro Gramigni",
+            "team": "Aprilia Unlimited Jeans"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Alessandro Gramigni",
+        "team": "Aprilia Unlimited Jeans"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Gran Premio Ducados de España",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1992-05-08",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1992-05-09",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1992-05-10",
+          "time": null,
+          "result": {
+            "winner": "Ralf Waldmann",
+            "team": "Zwafink Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ralf Waldmann",
+        "team": "Zwafink Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Mugello Circuit",
+      "location": "Scarperia e San Piero",
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1992-05-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1992-05-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1992-05-24",
+          "time": null,
+          "result": {
+            "winner": "Ezio Gianola",
+            "team": "Semprucci IDMSemprucci Pit Lane"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ezio Gianola",
+        "team": "Semprucci IDMSemprucci Pit Lane"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "Gran Premio Super Nintendo Entertainment System de Europa",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1992-05-29",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1992-05-30",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1992-05-31",
+          "time": null,
+          "result": {
+            "winner": "Ezio Gianola",
+            "team": "Semprucci IDMSemprucci Pit Lane"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ezio Gianola",
+        "team": "Semprucci IDMSemprucci Pit Lane"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "country": "DE",
+      "official_name": "Großer Preis von Deutschland Motorräder",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1992-06-12",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1992-06-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1992-06-14",
+          "time": null,
+          "result": {
+            "winner": "Bruno Casanova",
+            "team": "Scot Racing Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Bruno Casanova",
+        "team": "Scot Racing Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT Assen",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1992-06-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1992-06-26",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1992-06-27",
+          "time": null,
+          "result": {
+            "winner": "Ezio Gianola",
+            "team": "Semprucci IDMSemprucci Pit Lane"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ezio Gianola",
+        "team": "Semprucci IDMSemprucci Pit Lane"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "country": "HU",
+      "official_name": "HB Magyar Nagydíj",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1992-07-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1992-07-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1992-07-12",
+          "time": null,
+          "result": {
+            "winner": "Alessandro Gramigni",
+            "team": "Aprilia Unlimited Jeans"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Alessandro Gramigni",
+        "team": "Aprilia Unlimited Jeans"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit de Nevers Magny-Cours",
+      "location": "Magny-Cours",
+      "country": "FR",
+      "official_name": "Grand Prix de France",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1992-07-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1992-07-18",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1992-07-19",
+          "time": null,
+          "result": {
+            "winner": "Ezio Gianola",
+            "team": "Semprucci IDMSemprucci Pit Lane"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ezio Gianola",
+        "team": "Semprucci IDMSemprucci Pit Lane"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Donington Park",
+      "location": "Castle Donington",
+      "country": "GB",
+      "official_name": "Rothmans British Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1992-07-31",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1992-08-01",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1992-08-02",
+          "time": null,
+          "result": {
+            "winner": "Fausto Gresini",
+            "team": "Marlboro Team Pileri"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Fausto Gresini",
+        "team": "Marlboro Team Pileri"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autódromo José Carlos Pace",
+      "location": "São Paulo",
+      "country": "BR",
+      "official_name": "Brazilian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1992-08-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1992-08-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1992-08-23",
+          "time": null,
+          "result": {
+            "winner": "Dirk Raudies",
+            "team": "Team Europa Raudies"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dirk Raudies",
+        "team": "Team Europa Raudies"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Kyalami Grand Prix Circuit",
+      "location": "Midrand",
+      "country": "ZA",
+      "official_name": "Nashua South African Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1992-09-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1992-09-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1992-09-06",
+          "time": null,
+          "result": {
+            "winner": "Jorge Martínez",
+            "team": "Coronas Elf"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jorge Martínez",
+        "team": "Coronas Elf"
+      },
+      "sprint_result": null
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+# 2010 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Qatar motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Commercialbank Grand Prix of Qatar | Class: 125cc
+2010-04-09 TBD | Practice
+2010-04-10 TBD | Qualifying
+2010-04-11 TBD | Race | Winner: Nicolás Terol | Team: Aprilia
+
+Round 2 | Spanish motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio bwin de España | Class: 125cc
+2010-04-30 TBD | Practice
+2010-05-01 TBD | Qualifying
+2010-05-02 TBD | Race | Winner: Pol Espargaró | Team: Derbi
+
+Round 3 | French motorcycle Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Monster Energy Grand Prix de France | Class: 125cc
+2010-05-21 TBD | Practice
+2010-05-22 TBD | Qualifying
+2010-05-23 TBD | Race | Winner: Pol Espargaró | Team: Derbi
+
+Round 4 | Italian motorcycle Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio d'Italia TIM | Class: 125cc
+2010-06-04 TBD | Practice
+2010-06-05 TBD | Qualifying
+2010-06-06 TBD | Race | Winner: Marc Márquez | Team: Derbi
+
+Round 5 | British motorcycle Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: AirAsia British Grand Prix | Class: 125cc
+2010-06-18 TBD | Practice
+2010-06-19 TBD | Qualifying
+2010-06-20 TBD | Race | Winner: Marc Márquez | Team: Derbi
+
+Round 6 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: TIM TT Assen | Class: 125cc
+2010-06-24 TBD | Practice
+2010-06-25 TBD | Qualifying
+2010-06-26 TBD | Race | Winner: Marc Márquez | Team: Derbi
+
+Round 7 | Catalan motorcycle Grand Prix | Circuit de Catalunya | Montmeló | Country: ES | Official: Gran Premi Aperol de Catalunya | Class: 125cc
+2010-07-02 TBD | Practice
+2010-07-03 TBD | Qualifying
+2010-07-04 TBD | Race | Winner: Marc Márquez | Team: Derbi
+
+Round 8 | German motorcycle Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: eni Motorrad Grand Prix Deutschland | Class: 125cc
+2010-07-16 TBD | Practice
+2010-07-17 TBD | Qualifying
+2010-07-18 TBD | Race | Winner: Marc Márquez | Team: Derbi
+
+Round 9 | Czech Republic motorcycle Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Cardion ab Grand Prix České republiky | Class: 125cc
+2010-08-13 TBD | Practice
+2010-08-14 TBD | Qualifying
+2010-08-15 TBD | Race | Winner: Nicolás Terol | Team: Aprilia
+
+Round 10 | Indianapolis motorcycle Grand Prix | Indianapolis Motor Speedway | Speedway | Country: US | Official: Red Bull Indianapolis Grand Prix | Class: 125cc
+2010-08-27 TBD | Practice
+2010-08-28 TBD | Qualifying
+2010-08-29 TBD | Race | Winner: Nicolás Terol | Team: Aprilia
+
+Round 11 | San Marino and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio Aperol di San Marino e Della Riviera di Rimini | Class: 125cc
+2010-09-03 TBD | Practice
+2010-09-04 TBD | Qualifying
+2010-09-05 TBD | Race | Winner: Marc Márquez | Team: Derbi
+
+Round 12 | Aragon motorcycle Grand Prix | MotorLand Aragón | Alcañiz | Country: ES | Official: Gran Premio A-Style de Aragón | Class: 125cc
+2010-09-17 TBD | Practice
+2010-09-18 TBD | Qualifying
+2010-09-19 TBD | Race | Winner: Pol Espargaró | Team: Derbi
+
+Round 13 | Japanese motorcycle Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Grand Prix of Japan | Class: 125cc
+2010-10-01 TBD | Practice
+2010-10-02 TBD | Qualifying
+2010-10-03 TBD | Race | Winner: Marc Márquez | Team: Derbi
+
+Round 14 | Malaysian motorcycle Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Shell Advance Malaysian Motorcycle Grand Prix | Class: 125cc
+2010-10-08 TBD | Practice
+2010-10-09 TBD | Qualifying
+2010-10-10 TBD | Race | Winner: Marc Márquez | Team: Derbi
+
+Round 15 | Australian motorcycle Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: Iveco Australian Grand Prix | Class: 125cc
+2010-10-15 TBD | Practice
+2010-10-16 TBD | Qualifying
+2010-10-17 TBD | Race | Winner: Marc Márquez | Team: Derbi
+
+Round 16 | Portuguese motorcycle Grand Prix | Autódromo do Estoril | Alcabideche | Country: PT | Official: bwin Grande Prémio de Portugal | Class: 125cc
+2010-10-29 TBD | Practice
+2010-10-30 TBD | Qualifying
+2010-10-31 TBD | Race | Winner: Marc Márquez | Team: Derbi
+
+Round 17 | Valencian Community motorcycle Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Generali de la Comunitat Valenciana | Class: 125cc
+2010-11-05 TBD | Practice
+2010-11-06 TBD | Qualifying
+2010-11-07 TBD | Race | Winner: Bradley Smith | Team: Aprilia

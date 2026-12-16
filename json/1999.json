@@ -1,0 +1,615 @@
+{
+  "competition": "Moto3",
+  "season": 1999,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Sepang",
+      "country": "MY",
+      "official_name": "Marlboro Malaysian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1999-04-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1999-04-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-04-18",
+          "time": null,
+          "result": {
+            "winner": "Masao Azuma",
+            "team": "Benetton Playlife Racing Team – Liegeois"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Masao Azuma",
+        "team": "Benetton Playlife Racing Team – Liegeois"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Twin Ring Motegi",
+      "location": "Motegi",
+      "country": "JP",
+      "official_name": "Marlboro Japanese Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1999-04-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1999-04-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-04-25",
+          "time": null,
+          "result": {
+            "winner": "Masao Azuma",
+            "team": "Benetton Playlife Racing Team – Liegeois"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Masao Azuma",
+        "team": "Benetton Playlife Racing Team – Liegeois"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Gran Premio Marlboro de España",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1999-05-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1999-05-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-05-09",
+          "time": null,
+          "result": {
+            "winner": "Masao Azuma",
+            "team": "Benetton Playlife Racing Team – Liegeois"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Masao Azuma",
+        "team": "Benetton Playlife Racing Team – Liegeois"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit Paul Ricard",
+      "location": "Le Castellet",
+      "country": "FR",
+      "official_name": "Grand Prix de France",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1999-05-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1999-05-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-05-23",
+          "time": null,
+          "result": {
+            "winner": "Roberto Locatelli",
+            "team": "Vasco Rossi Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Roberto Locatelli",
+        "team": "Vasco Rossi Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Mugello Circuit",
+      "location": "Scarperia e San Piero",
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia IP",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1999-06-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1999-06-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-06-06",
+          "time": null,
+          "result": {
+            "winner": "Roberto Locatelli",
+            "team": "Vasco Rossi Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Roberto Locatelli",
+        "team": "Vasco Rossi Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Catalan Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "Gran Premi Marlboro de Catalunya",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1999-06-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1999-06-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-06-20",
+          "time": null,
+          "result": {
+            "winner": "Arnaud Vincent",
+            "team": "C.C. Valencia Valencia III Milenio"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Arnaud Vincent",
+        "team": "C.C. Valencia Valencia III Milenio"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Rizla Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1999-06-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1999-06-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-06-26",
+          "time": null,
+          "result": {
+            "winner": "Masao Azuma",
+            "team": "Benetton Playlife Racing Team – Liegeois"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Masao Azuma",
+        "team": "Benetton Playlife Racing Team – Liegeois"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Donington Park",
+      "location": "Castle Donington",
+      "country": "GB",
+      "official_name": "British Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1999-07-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1999-07-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-07-04",
+          "time": null,
+          "result": {
+            "winner": "Masao Azuma",
+            "team": "Benetton Playlife Racing Team – Liegeois"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Masao Azuma",
+        "team": "Benetton Playlife Racing Team – Liegeois"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Sachsenring",
+      "location": "Hohenstein-Ernstthal",
+      "country": "DE",
+      "official_name": "Polini Motorrad Grand Prix Deutschland",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1999-07-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1999-07-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-07-18",
+          "time": null,
+          "result": {
+            "winner": "Marco Melandri",
+            "team": "Benetton Playlife Racing Team – Liegeois"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Marco Melandri",
+        "team": "Benetton Playlife Racing Team – Liegeois"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Czech Republic Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CZ",
+      "official_name": "Grand Prix České Republiky",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1999-08-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1999-08-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-08-22",
+          "time": null,
+          "result": {
+            "winner": "Marco Melandri",
+            "team": "Benetton Playlife Racing Team – Liegeois"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Marco Melandri",
+        "team": "Benetton Playlife Racing Team – Liegeois"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "City of Imola Grand Prix",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "Imola",
+      "country": "IT",
+      "official_name": "Gran Premio Breil Città di Imola",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1999-09-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1999-09-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-09-05",
+          "time": null,
+          "result": {
+            "winner": "Marco Melandri",
+            "team": "Benetton Playlife Racing Team – Liegeois"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Marco Melandri",
+        "team": "Benetton Playlife Racing Team – Liegeois"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Valencian Community Grand Prix",
+      "circuit": "Circuit Ricardo Tormo",
+      "location": "Cheste",
+      "country": "ES",
+      "official_name": "Gran Premio Movistar de la Comunitat Valenciana",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1999-09-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1999-09-18",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-09-19",
+          "time": null,
+          "result": {
+            "winner": "Gianluigi Scalvini",
+            "team": "Inoxmacel Fontana Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Gianluigi Scalvini",
+        "team": "Inoxmacel Fontana Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Phillip Island Grand Prix Circuit",
+      "location": "Ventnor",
+      "country": "AU",
+      "official_name": "Qantas Australian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1999-10-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1999-10-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-10-03",
+          "time": null,
+          "result": {
+            "winner": "Marco Melandri",
+            "team": "Benetton Playlife Racing Team – Liegeois"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Marco Melandri",
+        "team": "Benetton Playlife Racing Team – Liegeois"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 14,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Phakisa Freeway",
+      "location": "Odendaalsrus",
+      "country": "ZA",
+      "official_name": "South African Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1999-10-08",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1999-10-09",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-10-10",
+          "time": null,
+          "result": {
+            "winner": "Gianluigi Scalvini",
+            "team": "Inoxmacel Fontana Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Gianluigi Scalvini",
+        "team": "Inoxmacel Fontana Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 15,
+      "grand_prix": "Rio de Janeiro Grand Prix",
+      "circuit": "Autódromo Internacional Nelson Piquet",
+      "location": "Rio de Janeiro",
+      "country": "BR",
+      "official_name": "Telefônica Celular Rio Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1999-10-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1999-10-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-10-24",
+          "time": null,
+          "result": {
+            "winner": "Noboru Ueda",
+            "team": "Givi Honda LCR"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Noboru Ueda",
+        "team": "Givi Honda LCR"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 16,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autódromo Oscar Alfredo Gálvez",
+      "location": "Buenos Aires",
+      "country": "AR",
+      "official_name": "Gran Premio Marlboro de Argentina",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1999-10-29",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1999-10-30",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-10-31",
+          "time": null,
+          "result": {
+            "winner": "Marco Melandri",
+            "team": "Benetton Playlife Racing Team – Liegeois"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Marco Melandri",
+        "team": "Benetton Playlife Racing Team – Liegeois"
+      },
+      "sprint_result": null
+    }
+  ]
+}

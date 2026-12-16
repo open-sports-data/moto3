@@ -1,0 +1,59 @@
+# 1988 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Spanish Grand Prix | Circuito Permanente del Jarama | San Sebastián de los Reyes | Country: ES | Official: Gran Premio Marlboro de España | Class: 125cc
+1988-04-22 TBD | Practice
+1988-04-23 TBD | Qualifying
+1988-04-24 TBD | Race | Winner: Jorge Martínez | Team: Derbi
+
+Round 2 | Italian Grand Prix | Imola | Imola | Country: IT | Official: Nations Grand Prix | Class: 125cc
+1988-05-20 TBD | Practice
+1988-05-21 TBD | Qualifying
+1988-05-22 TBD | Race | Winner: Jorge Martínez | Team: Derbi
+
+Round 3 | German Grand Prix | Nürburgring | Nürburg | Country: DE | Official: Grosser Preis von Deutschland | Class: 125cc
+1988-05-27 TBD | Practice
+1988-05-28 TBD | Qualifying
+1988-05-29 TBD | Race | Winner: Ezio Gianola | Team: Honda
+
+Round 4 | Austrian Grand Prix | Salzburgring | Koppl | Country: AT | Official: Großer Preis von Österreich | Class: 125cc
+1988-06-10 TBD | Practice
+1988-06-11 TBD | Qualifying
+1988-06-12 TBD | Race | Winner: Jorge Martínez | Team: Derbi
+
+Round 5 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch-TT | Class: 125cc
+1988-06-23 TBD | Practice
+1988-06-24 TBD | Qualifying
+1988-06-25 TBD | Race | Winner: Jorge Martínez | Team: Derbi
+
+Round 6 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Spa | Country: BE | Official: G.P. of Belgium Gauloises Blondes | Class: 125cc
+1988-07-01 TBD | Practice
+1988-07-02 TBD | Qualifying
+1988-07-03 TBD | Race | Winner: Jorge Martínez | Team: Derbi
+
+Round 7 | Yugoslavian Grand Prix | Automotodrom Rijeka | Rijeka | Country: YU | Official: Yu Grand Prix | Class: 125cc
+1988-07-15 TBD | Practice
+1988-07-16 TBD | Qualifying
+1988-07-17 TBD | Race | Winner: Jorge Martínez | Team: Derbi
+
+Round 8 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Country: FR | Official: Grand Prix de France | Class: 125cc
+1988-07-22 TBD | Practice
+1988-07-23 TBD | Qualifying
+1988-07-24 TBD | Race | Winner: Jorge Martínez | Team: Derbi
+
+Round 9 | British Grand Prix | Donington Park | Castle Donington | Country: GB | Official: Shell Oils British Motorcycle Grand Prix | Class: 125cc
+1988-08-05 TBD | Practice
+1988-08-06 TBD | Qualifying
+1988-08-07 TBD | Race | Winner: Ezio Gianola | Team: Honda
+
+Round 10 | Swedish Grand Prix | Anderstorp | Anderstorp | Country: SE | Official: Swedish TT | Class: 125cc
+1988-08-12 TBD | Practice
+1988-08-13 TBD | Qualifying
+1988-08-14 TBD | Race | Winner: Jorge Martínez | Team: Derbi
+
+Round 11 | Czechoslovak Grand Prix | Brno Circuit | Brno | Country: CS | Official: Grand Prix CSSR-Brno | Class: 125cc
+1988-08-26 TBD | Practice
+1988-08-27 TBD | Qualifying
+1988-08-28 TBD | Race | Winner: Jorge Martínez | Team: Derbi

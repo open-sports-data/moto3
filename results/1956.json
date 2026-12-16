@@ -1,0 +1,383 @@
+{
+  "season": 1956,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1956_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Isle of Man TT",
+      "date": "1956-06-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Marcelo Cama",
+              "team": "Montesa"
+            },
+            {
+              "pos": 3,
+              "driver": "Francisco Gonzalez",
+              "team": "Montesa"
+            },
+            {
+              "pos": 4,
+              "driver": "Enrico Sirera",
+              "team": "Montesa"
+            },
+            {
+              "pos": 5,
+              "driver": "Dave Chadwick",
+              "team": "LEF"
+            },
+            {
+              "pos": 6,
+              "driver": "Vaclav Parus",
+              "team": "ČZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Dutch TT",
+      "date": "1956-06-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "August Hobl",
+              "team": "DKW"
+            },
+            {
+              "pos": 4,
+              "driver": "Cecil Sandford",
+              "team": "Mondial"
+            },
+            {
+              "pos": 5,
+              "driver": "Karl Hofmann",
+              "team": "DKW"
+            },
+            {
+              "pos": 6,
+              "driver": "František Bartoš",
+              "team": "ČZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Belgian Grand Prix",
+      "date": "1956-07-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Fortunato Libanori",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Pierre Monneret",
+              "team": "Gilera"
+            },
+            {
+              "pos": 4,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Karl Hofmann",
+              "team": "DKW"
+            },
+            {
+              "pos": 6,
+              "driver": "Johnny Grace",
+              "team": "Montesa"
+            },
+            {
+              "pos": "NC",
+              "driver": "Romolo Ferri",
+              "team": "Gilera"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "German Grand Prix",
+      "date": "1956-07-22",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Romolo Ferri",
+              "team": "Gilera"
+            },
+            {
+              "pos": 2,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Tarquinio Provini",
+              "team": "Mondial"
+            },
+            {
+              "pos": 4,
+              "driver": "Fortunato Libanori",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "August Hobl",
+              "team": "DKW"
+            },
+            {
+              "pos": 6,
+              "driver": "Cecil Sandford",
+              "team": "Mondial"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Ulster Grand Prix",
+      "date": "1956-08-11",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Romolo Ferri",
+              "team": "Gilera"
+            },
+            {
+              "pos": 3,
+              "driver": "Bill Webster",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Bill Maddrick",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Frank Cope",
+              "team": "MV Agusta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1956-09-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Tarquinio Provini",
+              "team": "Mondial"
+            },
+            {
+              "pos": 3,
+              "driver": "Renato Sartori",
+              "team": "Mondial"
+            },
+            {
+              "pos": 4,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Sandro Artusi",
+              "team": "Ducati"
+            },
+            {
+              "pos": 6,
+              "driver": "Karl Hofmann",
+              "team": "DKW"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta",
+              "points": 32
+            },
+            {
+              "pos": 2,
+              "driver": "Romolo Ferri",
+              "team": "Gilera",
+              "points": 14
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta",
+              "points": 12
+            },
+            {
+              "pos": 4,
+              "driver": "Tarquinio Provini",
+              "team": "Mondial",
+              "points": 10
+            },
+            {
+              "pos": 5,
+              "driver": "Fortunato Libanori",
+              "team": "MV Agusta",
+              "points": 9
+            },
+            {
+              "pos": 6,
+              "driver": "Marcelo Cama",
+              "team": "Montesa",
+              "points": 6
+            },
+            {
+              "pos": 7,
+              "driver": "August Hobl",
+              "team": "DKW",
+              "points": 6
+            },
+            {
+              "pos": 8,
+              "driver": "Karl Hofmann",
+              "team": "DKW",
+              "points": 5
+            },
+            {
+              "pos": 9,
+              "driver": "Francisco Gonzalez",
+              "team": "Montesa",
+              "points": 4
+            },
+            {
+              "pos": 9,
+              "driver": "Pierre Monneret",
+              "team": "Gilera",
+              "points": 4
+            },
+            {
+              "pos": 9,
+              "driver": "Bill Webster",
+              "team": "MV Agusta",
+              "points": 4
+            },
+            {
+              "pos": 9,
+              "driver": "Renato Sartori",
+              "team": "Mondial",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Cecil Sandford",
+              "team": "Mondial",
+              "points": 4
+            },
+            {
+              "pos": 14,
+              "driver": "Enrico Sirera",
+              "team": "Montesa",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Bill Maddrick",
+              "team": "MV Agusta",
+              "points": 3
+            },
+            {
+              "pos": 16,
+              "driver": "Dave Chadwick",
+              "team": "LEF",
+              "points": 2
+            },
+            {
+              "pos": 16,
+              "driver": "Frank Cope",
+              "team": "MV Agusta",
+              "points": 2
+            },
+            {
+              "pos": 16,
+              "driver": "Sandro Artusi",
+              "team": "Ducati",
+              "points": 2
+            },
+            {
+              "pos": 19,
+              "driver": "Vaclav Parus",
+              "team": "ČZ",
+              "points": 1
+            },
+            {
+              "pos": 19,
+              "driver": "František Bartoš",
+              "team": "ČZ",
+              "points": 1
+            },
+            {
+              "pos": 19,
+              "driver": "Johnny Grace",
+              "team": "Montesa",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

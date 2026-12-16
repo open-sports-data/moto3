@@ -1,0 +1,59 @@
+# 1961 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Spanish Grand Prix | Montjuïc Circuit | Barcelona | Country: ES | Official: Spanish Grand Prix | Class: 125cc
+1961-04-21 TBD | Practice
+1961-04-22 TBD | Qualifying
+1961-04-23 TBD | Race | Winner: Tom Phillis | Team: Honda
+
+Round 2 | West German Grand Prix | Hockenheimring | Hockenheim | Country: DE | Official: West German Grand Prix | Class: 125cc
+1961-05-12 TBD | Practice
+1961-05-13 TBD | Qualifying
+1961-05-14 TBD | Race | Winner: Ernst Degner | Team: MZ
+
+Round 3 | French Grand Prix | Circuit de Charade | Saint-Genès-Champanelle | Country: FR | Official: French Grand Prix | Class: 125cc
+1961-05-19 TBD | Practice
+1961-05-20 TBD | Qualifying
+1961-05-21 TBD | Race | Winner: Tom Phillis | Team: Honda
+
+Round 4 | Isle of Man TT | Snaefell Mountain Course | Douglas | Country: IM | Official: Isle of Man TT | Class: 125cc
+1961-06-10 TBD | Practice
+1961-06-11 TBD | Qualifying
+1961-06-12 TBD | Race | Winner: Mike Hailwood | Team: EMC
+
+Round 5 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT | Class: 125cc
+1961-06-22 TBD | Practice
+1961-06-23 TBD | Qualifying
+1961-06-24 TBD | Race | Winner: Tom Phillis | Team: Honda
+
+Round 6 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Country: BE | Official: Belgian Grand Prix | Class: 125cc
+1961-06-30 TBD | Practice
+1961-07-01 TBD | Qualifying
+1961-07-02 TBD | Race | Winner: Luigi Taveri | Team: Honda
+
+Round 7 | East German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: East German Grand Prix | Class: 125cc
+1961-07-28 TBD | Practice
+1961-07-29 TBD | Qualifying
+1961-07-30 TBD | Race | Winner: Ernst Degner | Team: MZ
+
+Round 8 | Ulster Grand Prix | Dundrod Circuit | Lisburn | Country: GB | Official: Ulster Grand Prix | Class: 125cc
+1961-08-10 TBD | Practice
+1961-08-11 TBD | Qualifying
+1961-08-12 TBD | Race | Winner: Kunimitsu Takahashi | Team: Honda
+
+Round 9 | Nations Grand Prix | Autodromo Nazionale di Monza | Monza | Country: IT | Official: Nations Grand Prix | Class: 125cc
+1961-09-01 TBD | Practice
+1961-09-02 TBD | Qualifying
+1961-09-03 TBD | Race | Winner: Ernst Degner | Team: MZ
+
+Round 10 | Swedish Grand Prix | Råbelövsbanan | Kristianstad | Country: SE | Official: Swedish Grand Prix | Class: 125cc
+1961-09-15 TBD | Practice
+1961-09-16 TBD | Qualifying
+1961-09-17 TBD | Race | Winner: Luigi Taveri | Team: Honda
+
+Round 11 | Argentine Grand Prix | Autódromo de Buenos Aires | Buenos Aires | Country: AR | Official: Argentine Grand Prix | Class: 125cc
+1961-10-13 TBD | Practice
+1961-10-14 TBD | Qualifying
+1961-10-15 TBD | Race | Winner: Tom Phillis | Team: Honda

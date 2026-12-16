@@ -1,0 +1,388 @@
+{
+  "season": 1958,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1958_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Isle of Man TT",
+      "date": "1958-06-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Romolo Ferri",
+              "team": "Ducati"
+            },
+            {
+              "pos": 3,
+              "driver": "Dave Chadwick",
+              "team": "Ducati"
+            },
+            {
+              "pos": 4,
+              "driver": "Sammy Miller",
+              "team": "Ducati"
+            },
+            {
+              "pos": 5,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Horst Fügner",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Dutch TT",
+      "date": "1958-06-28",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Ducati"
+            },
+            {
+              "pos": 3,
+              "driver": "Tarquinio Provini",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Alberto Gandossi",
+              "team": "Ducati"
+            },
+            {
+              "pos": 5,
+              "driver": "Dave Chadwick",
+              "team": "Ducati"
+            },
+            {
+              "pos": 6,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Belgian Grand Prix",
+      "date": "1958-07-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Alberto Gandossi",
+              "team": "Ducati"
+            },
+            {
+              "pos": 2,
+              "driver": "Romolo Ferri",
+              "team": "Ducati"
+            },
+            {
+              "pos": 3,
+              "driver": "Tarquinio Provini",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Dave Chadwick",
+              "team": "Ducati"
+            },
+            {
+              "pos": 5,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Luigi Taveri",
+              "team": "Ducati"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "German Grand Prix",
+      "date": "1958-07-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Tarquinio Provini",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Horst Fügner",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Walter Brehme",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Werner Musiol",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Swedish Grand Prix",
+      "date": "1958-07-27",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Alberto Gandossi",
+              "team": "Ducati"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Ducati"
+            },
+            {
+              "pos": 3,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Tarquinio Provini",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Horst Fügner",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Ulster Grand Prix",
+      "date": "1958-08-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Ducati"
+            },
+            {
+              "pos": 3,
+              "driver": "Dave Chadwick",
+              "team": "Ducati"
+            },
+            {
+              "pos": 4,
+              "driver": "Alberto Gandossi",
+              "team": "Ducati"
+            },
+            {
+              "pos": 5,
+              "driver": "Horst Fügner",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Arthur Wheeler",
+              "team": "Mondial"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1958-09-14",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bruno Spaggiari",
+              "team": "Ducati"
+            },
+            {
+              "pos": 2,
+              "driver": "Alberto Gandossi",
+              "team": "Ducati"
+            },
+            {
+              "pos": 3,
+              "driver": "Francesco Villa",
+              "team": "Ducati"
+            },
+            {
+              "pos": 4,
+              "driver": "Dave Chadwick",
+              "team": "Ducati"
+            },
+            {
+              "pos": 5,
+              "driver": "Luigi Taveri",
+              "team": "Ducati"
+            },
+            {
+              "pos": 6,
+              "driver": "Enzo Vezzalini",
+              "team": "MV Agusta"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta",
+              "points": 32
+            },
+            {
+              "pos": 2,
+              "driver": "Alberto Gandossi",
+              "team": "Ducati",
+              "points": 25
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Taveri",
+              "team": "Ducati",
+              "points": 20
+            },
+            {
+              "pos": 4,
+              "driver": "Tarquinio Provini",
+              "team": "MV Agusta",
+              "points": 17
+            },
+            {
+              "pos": 5,
+              "driver": "Dave Chadwick",
+              "team": "Ducati",
+              "points": 14
+            },
+            {
+              "pos": 6,
+              "driver": "Romolo Ferri",
+              "team": "Ducati",
+              "points": 12
+            },
+            {
+              "pos": 7,
+              "driver": "Ernst Degner",
+              "team": "MZ",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Bruno Spaggiari",
+              "team": "Ducati",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Horst Fügner",
+              "team": "MZ",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Francesco Villa",
+              "team": "Ducati",
+              "points": 4
+            },
+            {
+              "pos": 11,
+              "driver": "Sammy Miller",
+              "team": "Ducati",
+              "points": 3
+            },
+            {
+              "pos": 12,
+              "driver": "Walter Brehme",
+              "team": "MZ",
+              "points": 2
+            },
+            {
+              "pos": 13,
+              "driver": "Werner Musiol",
+              "team": "MZ",
+              "points": 1
+            },
+            {
+              "pos": 13,
+              "driver": "Arthur Wheeler",
+              "team": "Mondial",
+              "points": 1
+            },
+            {
+              "pos": 13,
+              "driver": "Enzo Vezzalini",
+              "team": "MV Agusta",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

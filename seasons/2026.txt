@@ -1,0 +1,180 @@
+# 2026 Moto3 World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Thailand Grand Prix | Buriram International Circuit | Buriram | Country: TH | Official: PT Grand Prix of Thailand | Class: Moto3
+2026-02-27 02:00 UTC | Free Practice 1
+2026-02-27 06:15 UTC | Practice
+2026-02-28 01:40 UTC | Free Practice 2
+2026-02-28 05:45 UTC | Qualifying 1
+2026-02-28 06:10 UTC | Qualifying 2
+2026-03-01 05:00 UTC | Race | Winner: David Almansa | Team: Liqui Moly Dynavolt Intact GP
+
+Round 2 | Brazilian Grand Prix | Autódromo Internacional Ayrton Senna | Goiânia | Country: BR | Official: Estrella Galicia 0,0 Grand Prix of Brazil | Class: Moto3
+2026-03-20 13:00 UTC | Free Practice 1
+2026-03-20 17:15 UTC | Practice
+2026-03-21 11:40 UTC | Free Practice 2
+2026-03-21 20:10 UTC | Qualifying 1
+2026-03-21 20:35 UTC | Qualifying 2
+2026-03-22 15:30 UTC | Race | Winner: Máximo Quiles | Team: CFMoto Gaviota Aspar Team
+
+Round 3 | United States Grand Prix | Circuit of the Americas | Austin | Country: US | Official: Red Bull Grand Prix of the United States | Class: Moto3
+2026-03-27 14:00 UTC | Free Practice 1
+2026-03-27 18:15 UTC | Practice
+2026-03-28 13:40 UTC | Free Practice 2
+2026-03-28 17:45 UTC | Qualifying 1
+2026-03-28 18:10 UTC | Qualifying 2
+2026-03-29 17:00 UTC | Race | Winner: Guido Pini | Team: Leopard Racing
+
+Round 4 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Estrella Galicia 0,0 Grand Prix of Spain | Class: Moto3
+2026-04-24 07:00 UTC | Free Practice 1
+2026-04-24 11:15 UTC | Practice
+2026-04-25 06:40 UTC | Free Practice 2
+2026-04-25 10:45 UTC | Qualifying 1
+2026-04-25 11:10 UTC | Qualifying 2
+2026-04-26 09:00 UTC | Race | Winner: Máximo Quiles | Team: CFMoto Gaviota Aspar Team
+
+Round 5 | French Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Michelin Grand Prix of France | Class: Moto3
+2026-05-08 07:00 UTC | Free Practice 1
+2026-05-08 11:15 UTC | Practice
+2026-05-09 06:40 UTC | Free Practice 2
+2026-05-09 10:45 UTC | Qualifying 1
+2026-05-09 11:10 UTC | Qualifying 2
+2026-05-10 09:05 UTC | Race | Winner: Máximo Quiles | Team: CFMoto Gaviota Aspar Team
+
+Round 6 | Catalan Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Monster Energy Grand Prix of Catalunya | Class: Moto3
+2026-05-15 07:00 UTC | Free Practice 1
+2026-05-15 11:15 UTC | Practice
+2026-05-16 06:40 UTC | Free Practice 2
+2026-05-16 10:45 UTC | Qualifying 1
+2026-05-16 11:10 UTC | Qualifying 2
+2026-05-17 09:00 UTC | Race | Winner: Máximo Quiles | Team: CFMoto Gaviota Aspar Team
+
+Round 7 | Italian Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Brembo Grand Prix of Italy | Class: Moto3
+2026-05-29 07:00 UTC | Free Practice 1
+2026-05-29 11:15 UTC | Practice
+2026-05-30 06:40 UTC | Free Practice 2
+2026-05-30 10:45 UTC | Qualifying 1
+2026-05-30 11:10 UTC | Qualifying 2
+2026-05-31 09:00 UTC | Race | Winner: Brian Uriarte | Team: Red Bull KTM Ajo
+
+Round 8 | Hungarian Grand Prix | Balaton Park Circuit | Balatonfőkajár | Country: HU | Official: Grand Prix of Hungary | Class: Moto3
+2026-06-05 07:00 UTC | Free Practice 1
+2026-06-05 11:15 UTC | Practice
+2026-06-06 06:40 UTC | Free Practice 2
+2026-06-06 10:45 UTC | Qualifying 1
+2026-06-06 11:10 UTC | Qualifying 2
+2026-06-07 09:00 UTC | Race | Winner: Máximo Quiles | Team: CFMoto Gaviota Aspar Team
+
+Round 9 | Czech Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Monster Energy Grand Prix of Czechia | Class: Moto3
+2026-06-19 07:00 UTC | Free Practice 1
+2026-06-19 11:15 UTC | Practice
+2026-06-20 06:40 UTC | Free Practice 2
+2026-06-20 10:45 UTC | Qualifying 1
+2026-06-20 11:10 UTC | Qualifying 2
+2026-06-21 09:00 UTC | Race | Winner: Hakim Danish | Team: Aeon Credit – MT Helmets – MSi
+
+Round 10 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Tissot Grand Prix of the Netherlands | Class: Moto3
+2026-06-26 07:00 UTC | Free Practice 1
+2026-06-26 11:20 UTC | Practice
+2026-06-27 06:40 UTC | Free Practice 2
+2026-06-27 10:45 UTC | Qualifying 1
+2026-06-27 11:10 UTC | Qualifying 2
+2026-06-28 09:00 UTC | Race | Winner: Máximo Quiles | Team: CFMoto Gaviota Aspar Team
+
+Round 11 | German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: Liqui Moly Grand Prix of Germany | Class: Moto3
+2026-07-10 07:00 UTC | Free Practice 1
+2026-07-10 11:15 UTC | Practice
+2026-07-11 06:40 UTC | Free Practice 2
+2026-07-11 10:45 UTC | Qualifying 1
+2026-07-11 11:10 UTC | Qualifying 2
+2026-07-12 09:00 UTC | Race | Winner: Brian Uriarte | Team: Red Bull KTM Ajo
+
+Round 12 | British Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: Qatar Airways Grand Prix of Great Britain | Class: Moto3
+2026-08-07 09:00 UTC | Free Practice 1
+2026-08-07 13:15 UTC | Practice
+2026-08-08 08:40 UTC | Free Practice 2
+2026-08-08 12:45 UTC | Qualifying 1
+2026-08-08 13:10 UTC | Qualifying 2
+2026-08-09 13:30 UTC | Race | Winner: David Almansa | Team: Liqui Moly Dynavolt Intact GP
+
+Round 13 | Aragon Grand Prix | MotorLand Aragón | Alcañiz | Country: None | Official: Michelin Grand Prix of Aragon | Class: Moto3
+2026-08-28 07:00 UTC | Free Practice 1
+2026-08-28 11:15 UTC | Practice
+2026-08-29 06:40 UTC | Free Practice 2
+2026-08-29 10:45 UTC | Qualifying 1
+2026-08-29 11:10 UTC | Qualifying 2
+2026-08-30 09:00 UTC | Race | Winner: Máximo Quiles | Team: CFMoto Viel Aspar Team
+
+Round 14 | San Marino and Rimini Riviera Grand Prix | Misano World Circuit | Misano Adriatico | Country: SM | Official: Red Bull Grand Prix of San Marino and the Rimini Riviera | Class: Moto3
+2026-09-11 07:00 UTC | Free Practice 1
+2026-09-11 11:15 UTC | Practice
+2026-09-12 06:40 UTC | Free Practice 2
+2026-09-12 10:45 UTC | Qualifying 1
+2026-09-12 11:10 UTC | Qualifying 2
+2026-09-13 09:00 UTC | Race | Winner: Máximo Quiles | Team: CFMoto Gaviota Aspar Team
+
+Round 15 | Austrian Grand Prix | Red Bull Ring | Spielberg | Country: AT | Official: Qatar Airways Grand Prix of Austria | Class: Moto3
+2026-09-18 07:00 UTC | Free Practice 1
+2026-09-18 11:15 UTC | Practice
+2026-09-19 06:40 UTC | Free Practice 2
+2026-09-19 10:45 UTC | Qualifying 1
+2026-09-19 11:10 UTC | Qualifying 2
+2026-09-20 09:00 UTC | Race | Winner: Máximo Quiles | Team: CFMoto Gaviota Aspar Team
+
+Round 16 | Japanese Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Motul Grand Prix of Japan | Class: Moto3
+2026-10-02 00:00 UTC | Free Practice 1
+2026-10-02 04:15 UTC | Practice
+2026-10-02 23:40 UTC | Free Practice 2
+2026-10-03 03:45 UTC | Qualifying 1
+2026-10-03 04:10 UTC | Qualifying 2
+2026-10-04 02:00 UTC | Race | Winner: David Almansa | Team: Liqui Moly Dynavolt Intact GP
+
+Round 17 | Indonesian Grand Prix | Mandalika International Street Circuit | Mandalika | Country: ID | Official: Pertamina Grand Prix of Indonesia | Class: Moto3
+2026-10-09 01:00 UTC | Free Practice 1
+2026-10-09 05:15 UTC | Practice
+2026-10-10 00:40 UTC | Free Practice 2
+2026-10-10 04:45 UTC | Qualifying 1
+2026-10-10 05:10 UTC | Qualifying 2
+2026-10-11 04:00 UTC | Race | Winner: Máximo Quiles | Team: CFMoto Gaviota Aspar Team
+
+Round 18 | Australian Grand Prix | Phillip Island Grand Prix Circuit | Phillip Island | Country: AU | Official: Red Bull Grand Prix of Australia | Class: Moto3
+2026-10-22 22:00 UTC | Free Practice 1
+2026-10-23 02:15 UTC | Practice
+2026-10-23 21:40 UTC | Free Practice 2
+2026-10-24 01:45 UTC | Qualifying 1
+2026-10-24 02:10 UTC | Qualifying 2
+2026-10-25 00:00 UTC | Race
+
+Round 19 | Malaysian Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Petronas Grand Prix of Malaysia | Class: Moto3
+2026-10-30 01:00 UTC | Free Practice 1
+2026-10-30 05:15 UTC | Practice
+2026-10-31 00:40 UTC | Free Practice 2
+2026-10-31 04:45 UTC | Qualifying 1
+2026-10-31 05:10 UTC | Qualifying 2
+2026-11-01 04:00 UTC | Race | Winner: Máximo Quiles | Team: CFMoto Gaviota Aspar Team
+
+Round 20 | Qatar Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Qatar Airways Grand Prix of Qatar | Class: Moto3
+2026-11-06 10:00 UTC | Free Practice 1
+2026-11-06 14:15 UTC | Practice
+2026-11-07 09:30 UTC | Free Practice 2
+2026-11-07 13:50 UTC | Qualifying 1
+2026-11-07 14:15 UTC | Qualifying 2
+2026-11-08 13:00 UTC | Race | Winner: David Almansa | Team: Liqui Moly Dynavolt Intact GP
+
+Round 21 | Portuguese Grand Prix | Autódromo Internacional do Algarve | Portimão | Country: PT | Official: Repsol Grand Prix of Portugal | Class: Moto3
+2026-11-20 09:00 UTC | Free Practice 1
+2026-11-20 13:15 UTC | Practice
+2026-11-21 08:40 UTC | Free Practice 2
+2026-11-21 12:15 UTC | Qualifying 1
+2026-11-21 12:40 UTC | Qualifying 2
+2026-11-22 10:05 UTC | Race | Winner: Máximo Quiles | Team: CFMoto Gaviota Aspar Team
+
+Round 22 | Valencian Grand Prix | Circuit Ricardo Tormo | Valencia | Country: ES | Official: Motul Grand Prix of Valencia | Class: Moto3
+2026-11-27 08:00 UTC | Free Practice 1
+2026-11-27 12:15 UTC | Practice
+2026-11-28 07:40 UTC | Free Practice 2
+2026-11-28 11:45 UTC | Qualifying 1
+2026-11-28 12:10 UTC | Qualifying 2
+2026-11-29 10:00 UTC | Race | Winner: David Almansa | Team: Liqui Moly Dynavolt Intact GP

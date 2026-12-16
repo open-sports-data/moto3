@@ -1,0 +1,501 @@
+{
+  "competition": "Moto3",
+  "season": 1979,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Venezuelan Grand Prix",
+      "circuit": "San Carlos",
+      "location": "San Carlos",
+      "country": "VE",
+      "official_name": "Venezuelan Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1979-03-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1979-03-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-03-18",
+          "time": null,
+          "result": {
+            "winner": "Angel Nieto",
+            "team": "Minarelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Angel Nieto",
+        "team": "Minarelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Salzburgring",
+      "location": "Koppl",
+      "country": "AT",
+      "official_name": "Austrian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1979-04-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1979-04-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-04-29",
+          "time": null,
+          "result": {
+            "winner": "Angel Nieto",
+            "team": "Minarelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Angel Nieto",
+        "team": "Minarelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "country": "DE",
+      "official_name": "German Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1979-05-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1979-05-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-05-06",
+          "time": null,
+          "result": {
+            "winner": "Angel Nieto",
+            "team": "Minarelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Angel Nieto",
+        "team": "Minarelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Nations Grand Prix",
+      "circuit": "Imola",
+      "location": "Imola",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1979-05-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1979-05-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-05-13",
+          "time": null,
+          "result": {
+            "winner": "Angel Nieto",
+            "team": "Minarelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Angel Nieto",
+        "team": "Minarelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito Permanente del Jarama",
+      "location": "San Sebastián de los Reyes",
+      "country": "ES",
+      "official_name": "Spanish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1979-05-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1979-05-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-05-20",
+          "time": null,
+          "result": {
+            "winner": "Angel Nieto",
+            "team": "Minarelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Angel Nieto",
+        "team": "Minarelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Yugoslavian Grand Prix",
+      "circuit": "Automotodrom Rijeka",
+      "location": "Rijeka",
+      "country": "YU",
+      "official_name": "Yugoslavian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1979-06-08",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1979-06-09",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-06-10",
+          "time": null,
+          "result": {
+            "winner": "Angel Nieto",
+            "team": "Minarelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Angel Nieto",
+        "team": "Minarelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1979-06-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1979-06-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-06-23",
+          "time": null,
+          "result": {
+            "winner": "Angel Nieto",
+            "team": "Minarelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Angel Nieto",
+        "team": "Minarelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Spa",
+      "country": "BE",
+      "official_name": "Belgian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1979-06-29",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1979-06-30",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-07-01",
+          "time": null,
+          "result": {
+            "winner": "Barry Smith",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Barry Smith",
+        "team": ""
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "Swedish Grand Prix",
+      "circuit": "Karlskoga",
+      "location": "Karlskoga",
+      "country": "SE",
+      "official_name": "Swedish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1979-07-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1979-07-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-07-22",
+          "time": null,
+          "result": {
+            "winner": "Pier Paolo Bianchi",
+            "team": "Minarelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Pier Paolo Bianchi",
+        "team": "Minarelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Finnish Grand Prix",
+      "circuit": "Imatra Circuit",
+      "location": "Imatra",
+      "country": "FI",
+      "official_name": "Finnish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1979-07-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1979-07-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-07-29",
+          "time": null,
+          "result": {
+            "winner": "Ricardo Tormo",
+            "team": "Bultaco"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ricardo Tormo",
+        "team": "Bultaco"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "country": "GB",
+      "official_name": "British Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1979-08-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1979-08-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-08-12",
+          "time": null,
+          "result": {
+            "winner": "Angel Nieto",
+            "team": "Minarelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Angel Nieto",
+        "team": "Minarelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Czechoslovak Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CS",
+      "official_name": "Czechoslovak Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1979-08-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1979-08-18",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-08-19",
+          "time": null,
+          "result": {
+            "winner": "Guy Bertin",
+            "team": "Motobécane"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Guy Bertin",
+        "team": "Motobécane"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Le Mans Bugatti",
+      "location": "Le Mans",
+      "country": "FR",
+      "official_name": "French Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1979-08-31",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1979-09-01",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-09-02",
+          "time": null,
+          "result": {
+            "winner": "Guy Bertin",
+            "team": "Motobécane"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Guy Bertin",
+        "team": "Motobécane"
+      },
+      "sprint_result": null
+    }
+  ]
+}

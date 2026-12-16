@@ -1,0 +1,2857 @@
+{
+  "season": 2003,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2003_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "2003-04-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Stefano Perugini",
+              "team": "Abruzzo Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Steve Jenkner",
+              "team": "Exalt Cycle Red Devil",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Lucio Cecchinello",
+              "team": "Safilo Oxydo - LCR",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Andrea Dovizioso",
+              "team": "Team Scot",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Youichi Ui",
+              "team": "Sterilgarda Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Pablo Nieto",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Gino Borsoi",
+              "team": "Globet.com Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Simone Corsi",
+              "team": "Team Scot",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Max Sabbatani",
+              "team": "Abruzzo Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Gábor Talmácsi",
+              "team": "Exalt Cycle Red Devil",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Gioele Pellino",
+              "team": "Sterilgarda Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Fabrizio Lai",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Masao Azuma",
+              "team": "Ajo Motorsport",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Julián Simón",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Toshika Kuzuhara",
+              "team": "S-Way & Revive",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Marco Simoncelli",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Mike Di Meglio",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Roberto Locatelli",
+              "team": "Red Bull KTM",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team Hungary",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Christopher Martin",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Leon Camier",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Akio Tanaka",
+              "team": "Team Life HatadaTeam Life",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "South African Grand Prix",
+      "date": "2003-04-27",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Andrea Dovizioso",
+              "team": "Team Scot",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Steve Jenkner",
+              "team": "Exalt Cycle Red Devil",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Youichi Ui",
+              "team": "Sterilgarda Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Pablo Nieto",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Alex de Angelis",
+              "team": "Globet.com Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Lucio Cecchinello",
+              "team": "Safilo Oxydo - LCR",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Masao Azuma",
+              "team": "Ajo Motorsport",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo - LCR",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Gino Borsoi",
+              "team": "Globet.com Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Arnaud Vincent",
+              "team": "Red Bull KTM",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Héctor Barberá",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Simone Corsi",
+              "team": "Team Scot",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Gioele Pellino",
+              "team": "Sterilgarda Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Fabrizio Lai",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Marco Simoncelli",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Stefano Bianco",
+              "team": "Metis Gilera Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Mike Di Meglio",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Emilio Alzamora",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Jorge Lorenzo",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Christopher Martin",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Julián Simón",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Roberto Locatelli",
+              "team": "Red Bull KTM",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Péter Lénárt",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "2003-05-11",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Lucio Cecchinello",
+              "team": "Safilo Oxydo - LCR",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Steve Jenkner",
+              "team": "Exalt Cycle Red Devil",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Alex de Angelis",
+              "team": "Globet.com Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Stefano Perugini",
+              "team": "Abruzzo Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo - LCR",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Héctor Barberá",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Youichi Ui",
+              "team": "Sterilgarda Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Andrea Dovizioso",
+              "team": "Team Scot",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Masao Azuma",
+              "team": "Ajo Motorsport",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Gino Borsoi",
+              "team": "Globet.com Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Marco Simoncelli",
+              "team": "Matteoni Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jorge Lorenzo",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Emilio Alzamora",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Gábor Talmácsi",
+              "team": "Exalt Cycle Red Devil",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Gioele Pellino",
+              "team": "Sterilgarda Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Simone Corsi",
+              "team": "Team Scot",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Arnaud Vincent",
+              "team": "Red Bull KTM",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Fabrizio Lai",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Max Sabbatani",
+              "team": "Abruzzo Racing",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Sergio Gadea",
+              "team": "Racing Team Gadea",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team Hungary",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Ismael Ortega",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Mike Di Meglio",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Rubén Catalán",
+              "team": "Mir Racing",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Leon Camier",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "date": "2003-05-25",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Lucio Cecchinello",
+              "team": "Safilo Oxydo - LCR",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Andrea Dovizioso",
+              "team": "Team Scot",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo - LCR",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Pablo Nieto",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Youichi Ui",
+              "team": "Sterilgarda Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Stefano Perugini",
+              "team": "Abruzzo Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Steve Jenkner",
+              "team": "Exalt Cycle Red Devil",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Masao Azuma",
+              "team": "Ajo Motorsport",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Héctor Barberá",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Gino Borsoi",
+              "team": "Globet.com Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Simone Corsi",
+              "team": "Team Scot",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Roberto Locatelli",
+              "team": "Red Bull KTM",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Gábor Talmácsi",
+              "team": "Exalt Cycle Red Devil",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Mike Di Meglio",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Max Sabbatani",
+              "team": "Abruzzo Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Emilio Alzamora",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Julián Simón",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Christopher Martin",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Péter Lénárt",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team Hungary",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Leon Camier",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Jimmy Petit",
+              "team": "Racing Moto Sport",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Italian Grand Prix",
+      "date": "2003-06-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Lucio Cecchinello",
+              "team": "Safilo Oxydo - LCR",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Pablo Nieto",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Andrea Dovizioso",
+              "team": "Team Scot",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Alex de Angelis",
+              "team": "Globet.com Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Youichi Ui",
+              "team": "Sterilgarda Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Stefano Perugini",
+              "team": "Abruzzo Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gino Borsoi",
+              "team": "Globet.com Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Héctor Barberá",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Gioele Pellino",
+              "team": "Sterilgarda Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Simone Corsi",
+              "team": "Team Scot",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Masao Azuma",
+              "team": "Ajo Motorsport",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Gábor Talmácsi",
+              "team": "Exalt Cycle Red Devil",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Marco Simoncelli",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo - LCR",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Andrea Ballerini",
+              "team": "Ajo Motorsport",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Roberto Locatelli",
+              "team": "Red Bull KTM",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Arnaud Vincent",
+              "team": "Red Bull KTM",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Michele Conti",
+              "team": "BNT Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Max Sabbatani",
+              "team": "Abruzzo Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Mattia Angeloni",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Robbin Harms",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Alessio Aldrovandi",
+              "team": "Engines Engineering",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team Hungary",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Michele Pirro",
+              "team": "RCGM",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Leon Camier",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Péter Lénárt",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Catalan Grand Prix",
+      "date": "2003-06-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Alex de Angelis",
+              "team": "Globet.com Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Steve Jenkner",
+              "team": "Exalt Cycle Red Devil",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Stefano Perugini",
+              "team": "Abruzzo Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Jorge Lorenzo",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gino Borsoi",
+              "team": "Globet.com Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gábor Talmácsi",
+              "team": "Exalt Cycle Red Devil",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Roberto Locatelli",
+              "team": "Red Bull KTM",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Gioele Pellino",
+              "team": "Sterilgarda Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Mike Di Meglio",
+              "team": "MetaSystem Racing Service",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Arnaud Vincent",
+              "team": "Red Bull KTM",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Simone Corsi",
+              "team": "Team Scot",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Marco Simoncelli",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Pablo Nieto",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Andrea Ballerini",
+              "team": "Ajo Motorsport",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Fabrizio Lai",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team Hungary",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Max Sabbatani",
+              "team": "Abruzzo Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Masao Azuma",
+              "team": "Ajo Motorsport",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Sergio Gadea",
+              "team": "Racing Team Gadea",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Julián Simón",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Jordi Carchano",
+              "team": "TMR Competició",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Péter Lénárt",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Leon Camier",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "date": "2003-06-28",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Steve Jenkner",
+              "team": "Exalt Cycle Red Devil",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Pablo Nieto",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Héctor Barberá",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Youichi Ui",
+              "team": "Sterilgarda Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Stefano Perugini",
+              "team": "Abruzzo Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Alex de Angelis",
+              "team": "Globet.com Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gábor Talmácsi",
+              "team": "Exalt Cycle Red Devil",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Andrea Dovizioso",
+              "team": "Team Scot",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Simone Corsi",
+              "team": "Team Scot",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Gino Borsoi",
+              "team": "Globet.com Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Fabrizio Lai",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Lucio Cecchinello",
+              "team": "Safilo Oxydo - LCR",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Julián Simón",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Adri den Bekker",
+              "team": "DB Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Mike Di Meglio",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Marco Simoncelli",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Emilio Alzamora",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Max Sabbatani",
+              "team": "Abruzzo Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team Hungary",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Jarno van der Marel",
+              "team": "Tennen Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "date": "2003-07-13",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Héctor Barberá",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Andrea Dovizioso",
+              "team": "Team Scot",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Stefano Perugini",
+              "team": "Abruzzo Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Alex de Angelis",
+              "team": "Globet.com Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo - LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Pablo Nieto",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Arnaud Vincent",
+              "team": "Red Bull KTM",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gábor Talmácsi",
+              "team": "Exalt Cycle Red Devil",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Lucio Cecchinello",
+              "team": "Safilo Oxydo - LCR",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Gioele Pellino",
+              "team": "Sterilgarda Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Masao Azuma",
+              "team": "Ajo Motorsport",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Mike Di Meglio",
+              "team": "MetaSystem Racing Service",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Marco Simoncelli",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team Hungary",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Julián Simón",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Gino Borsoi",
+              "team": "Globet.com Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Péter Lénárt",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Ismael Ortega",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Paul Veazey",
+              "team": "Banks Racing/GR Motorsport",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Midge Smart",
+              "team": "Red Bull Rookies",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Lee Longden",
+              "team": "Macadam Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Chester Lusk",
+              "team": "SP125Racing.com",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "German Grand Prix",
+      "date": "2003-07-27",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Stefano Perugini",
+              "team": "Abruzzo Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo - LCR",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Alex de Angelis",
+              "team": "Globet.com Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Pablo Nieto",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Gábor Talmácsi",
+              "team": "Exalt Cycle Red Devil",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Andrea Dovizioso",
+              "team": "Team Scot",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Lucio Cecchinello",
+              "team": "Safilo Oxydo - LCR",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Simone Corsi",
+              "team": "Team Scot",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Marco Simoncelli",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Gioele Pellino",
+              "team": "Sterilgarda Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Héctor Barberá",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Fabrizio Lai",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Robbin Harms",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Gino Borsoi",
+              "team": "Globet.com Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Roberto Locatelli",
+              "team": "Red Bull KTM",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Dario Giuseppetti",
+              "team": "ADAC Berlin",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Julián Simón",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Jorge Lorenzo",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Péter Lénárt",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Leon Camier",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Czech Republic Grand Prix",
+      "date": "2003-08-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Stefano Perugini",
+              "team": "Abruzzo Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Alex de Angelis",
+              "team": "Globet.com Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Héctor Barberá",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Andrea Dovizioso",
+              "team": "Team Scot",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gino Borsoi",
+              "team": "Globet.com Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Youichi Ui",
+              "team": "Sterilgarda Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Gioele Pellino",
+              "team": "Sterilgarda Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Gábor Talmácsi",
+              "team": "Exalt Cycle Red Devil",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jorge Lorenzo",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Masao Azuma",
+              "team": "Ajo Motorsport",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Marco Simoncelli",
+              "team": "Matteoni Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Mike Di Meglio",
+              "team": "MetaSystem Racing Service",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Roberto Locatelli",
+              "team": "Red Bull KTM",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Fabrizio Lai",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Robbin Harms",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Stefano Bianco",
+              "team": "Metis Gilera Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Emilio Alzamora",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Julián Simón",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team Hungary",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Igor Kaláb",
+              "team": "OMV Team Hanusch",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Markéta Janáková",
+              "team": "Elcom-IPC Heron Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Luka Nedog",
+              "team": "Lines Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Portuguese Grand Prix",
+      "date": "2003-09-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Pablo Nieto",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Héctor Barberá",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Alex de Angelis",
+              "team": "Globet.com Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Arnaud Vincent",
+              "team": "Red Bull KTM",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Jorge Lorenzo",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Gábor Talmácsi",
+              "team": "Exalt Cycle Red Devil",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Andrea Dovizioso",
+              "team": "Team Scot",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Simone Corsi",
+              "team": "Team Scot",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Roberto Locatelli",
+              "team": "Red Bull KTM",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Fabrizio Lai",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Masao Azuma",
+              "team": "Ajo Motorsport",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Stefano Bianco",
+              "team": "Metis Gilera Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Mattia Angeloni",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Manuel Manna",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Sergio Gadea",
+              "team": "Racing Team Gadea",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Emilio Alzamora",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Ismael Ortega",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Max Sabbatani",
+              "team": "Abruzzo Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Rio de Janeiro Grand Prix",
+      "date": "2003-09-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Jorge Lorenzo",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo - LCR",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Alex de Angelis",
+              "team": "Globet.com Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Pablo Nieto",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Andrea Dovizioso",
+              "team": "Team Scot",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Stefano Perugini",
+              "team": "Abruzzo Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gábor Talmácsi",
+              "team": "Exalt Cycle Red Devil",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Héctor Barberá",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Steve Jenkner",
+              "team": "Exalt Cycle Red Devil",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Marco Simoncelli",
+              "team": "Matteoni Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Gino Borsoi",
+              "team": "Globet.com Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Arnaud Vincent",
+              "team": "Red Bull KTM",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Roberto Locatelli",
+              "team": "Red Bull KTM",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Lucio Cecchinello",
+              "team": "Safilo Oxydo - LCR",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Stefano Bianco",
+              "team": "Metis Gilera Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Youichi Ui",
+              "team": "Sterilgarda Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Simone Corsi",
+              "team": "Team Scot",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Robbin Harms",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Fabrizio Lai",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Julián Simón",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Gioele Pellino",
+              "team": "Sterilgarda Racing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Michele Danese",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Pacific Grand Prix",
+      "date": "2003-10-05",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Héctor Barberá",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo - LCR",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Andrea Dovizioso",
+              "team": "Team Scot",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Stefano Perugini",
+              "team": "Abruzzo Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Steve Jenkner",
+              "team": "Exalt Cycle Red Devil",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Pablo Nieto",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alex de Angelis",
+              "team": "Globet.com Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Masao Azuma",
+              "team": "Ajo Motorsport",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Gábor Talmácsi",
+              "team": "Exalt Cycle Red Devil",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Simone Corsi",
+              "team": "Team Scot",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Stefano Bianco",
+              "team": "Metis Gilera Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Youichi Ui",
+              "team": "Sterilgarda Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Fabrizio Lai",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Arnaud Vincent",
+              "team": "Red Bull KTM",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Andrea Ballerini",
+              "team": "Ajo Motorsport",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Shuhei Aoyama",
+              "team": "Team Harc Pro",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Robbin Harms",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Hiroaki Kuzuhara",
+              "team": "Honda Hamamatsu Escargot",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Julián Simón",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Sadahito Suma",
+              "team": "Team Life HatadaTeam Life",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team Hungary",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Malaysian Grand Prix",
+      "date": "2003-10-12",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Jorge Lorenzo",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Masao Azuma",
+              "team": "Ajo Motorsport",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Alex de Angelis",
+              "team": "Globet.com Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Héctor Barberá",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Pablo Nieto",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Roberto Locatelli",
+              "team": "Red Bull KTM",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Marco Simoncelli",
+              "team": "Matteoni Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Stefano Bianco",
+              "team": "Metis Gilera Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Andrea Dovizioso",
+              "team": "Team Scot",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Gábor Talmácsi",
+              "team": "Exalt Cycle Red Devil",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Arnaud Vincent",
+              "team": "Red Bull KTM",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Fabrizio Lai",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Youichi Ui",
+              "team": "Sterilgarda Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Andrea Ballerini",
+              "team": "Ajo Motorsport",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Gino Borsoi",
+              "team": "Globet.com Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Robbin Harms",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Mike Di Meglio",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Emilio Alzamora",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team Hungary",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Julián Simón",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Michele Danese",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Australian Grand Prix",
+      "date": "2003-10-19",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Andrea Ballerini",
+              "team": "Ajo Motorsport",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Masao Azuma",
+              "team": "Ajo Motorsport",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Steve Jenkner",
+              "team": "Exalt Cycle Red Devil",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Arnaud Vincent",
+              "team": "Red Bull KTM",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Héctor Barberá",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Alex de Angelis",
+              "team": "Globet.com Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jorge Lorenzo",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gábor Talmácsi",
+              "team": "Exalt Cycle Red Devil",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Robbin Harms",
+              "team": "Seedorf Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Youichi Ui",
+              "team": "Sterilgarda Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Julián Simón",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Fabrizio Lai",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Emilio Alzamora",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Stefano Bianco",
+              "team": "Metis Gilera Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Michele Danese",
+              "team": "MetaSystem Racing Service",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Valencian Community Grand Prix",
+      "date": "2003-11-02",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo - LCR",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Steve Jenkner",
+              "team": "Exalt Cycle Red Devil",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Héctor Barberá",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Marco Simoncelli",
+              "team": "Matteoni Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Pablo Nieto",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Andrea Dovizioso",
+              "team": "Team Scot",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Lucio Cecchinello",
+              "team": "Safilo Oxydo - LCR",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Gino Borsoi",
+              "team": "Globet.com Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Jorge Lorenzo",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Gábor Talmácsi",
+              "team": "Exalt Cycle Red Devil",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Stefano Perugini",
+              "team": "Abruzzo Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Robbin Harms",
+              "team": "Seedorf Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Masao Azuma",
+              "team": "Ajo Motorsport",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Max Sabbatani",
+              "team": "Abruzzo Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Roberto Locatelli",
+              "team": "Red Bull KTM",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Fabrizio Lai",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Julián Simón",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Sergio Gadea",
+              "team": "Racing Team Gadea",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Stefano Bianco",
+              "team": "Metis Gilera Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team Hungary",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Ismael Ortega",
+              "team": "Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Emilio Alzamora",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 223
+            },
+            {
+              "pos": 2,
+              "driver": "Alex de Angelis",
+              "team": "Globet.com Racing",
+              "points": 166
+            },
+            {
+              "pos": 3,
+              "driver": "Héctor Barberá",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 164
+            },
+            {
+              "pos": 4,
+              "driver": "Stefano Perugini",
+              "team": "Abruzzo Racing",
+              "points": 162
+            },
+            {
+              "pos": 5,
+              "driver": "Andrea Dovizioso",
+              "team": "Team Scot",
+              "points": 157
+            },
+            {
+              "pos": 6,
+              "driver": "Steve Jenkner",
+              "team": "Exalt Cycle Red Devil",
+              "points": 151
+            },
+            {
+              "pos": 7,
+              "driver": "Pablo Nieto",
+              "team": "Master - Mx Onda - Aspar",
+              "points": 148
+            },
+            {
+              "pos": 8,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo - LCR",
+              "points": 125
+            },
+            {
+              "pos": 9,
+              "driver": "Lucio Cecchinello",
+              "team": "Safilo Oxydo - LCR",
+              "points": 112
+            },
+            {
+              "pos": 10,
+              "driver": "Mirko Giansanti",
+              "team": "Matteoni Racing",
+              "points": 93
+            },
+            {
+              "pos": 11,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM",
+              "points": 88
+            },
+            {
+              "pos": 11,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM",
+              "points": 88
+            },
+            {
+              "pos": 12,
+              "driver": "Jorge Lorenzo",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 79
+            },
+            {
+              "pos": 13,
+              "driver": "Youichi Ui",
+              "team": "Sterilgarda Racing",
+              "points": 76
+            },
+            {
+              "pos": 13,
+              "driver": "Youichi Ui",
+              "team": "Sterilgarda Racing",
+              "points": 76
+            },
+            {
+              "pos": 14,
+              "driver": "Gábor Talmácsi",
+              "team": "Exalt Cycle Red Devil",
+              "points": 70
+            },
+            {
+              "pos": 15,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 68
+            },
+            {
+              "pos": 16,
+              "driver": "Masao Azuma",
+              "team": "Ajo Motorsport",
+              "points": 64
+            },
+            {
+              "pos": 17,
+              "driver": "Gino Borsoi",
+              "team": "Globet.com Racing",
+              "points": 54
+            },
+            {
+              "pos": 18,
+              "driver": "Arnaud Vincent",
+              "team": "Red Bull KTM",
+              "points": 39
+            },
+            {
+              "pos": 18,
+              "driver": "Arnaud Vincent",
+              "team": "Red Bull KTM",
+              "points": 39
+            },
+            {
+              "pos": 19,
+              "driver": "Simone Corsi",
+              "team": "Team Scot",
+              "points": 32
+            },
+            {
+              "pos": 20,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf Racing",
+              "points": 31
+            },
+            {
+              "pos": 21,
+              "driver": "Marco Simoncelli",
+              "team": "Matteoni Racing",
+              "points": 31
+            },
+            {
+              "pos": 22,
+              "driver": "Andrea Ballerini",
+              "team": "Ajo Motorsport",
+              "points": 25
+            },
+            {
+              "pos": 22,
+              "driver": "Andrea Ballerini",
+              "team": "Ajo Motorsport",
+              "points": 25
+            },
+            {
+              "pos": 23,
+              "driver": "Gioele Pellino",
+              "team": "Sterilgarda Racing",
+              "points": 25
+            },
+            {
+              "pos": 24,
+              "driver": "Roberto Locatelli",
+              "team": "Red Bull KTM",
+              "points": 18
+            },
+            {
+              "pos": 25,
+              "driver": "Fabrizio Lai",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 10
+            },
+            {
+              "pos": 26,
+              "driver": "Robbin Harms",
+              "team": "Seedorf Racing",
+              "points": 8
+            },
+            {
+              "pos": 27,
+              "driver": "Stefano Bianco",
+              "team": "Metis Gilera Racing",
+              "points": 7
+            },
+            {
+              "pos": 28,
+              "driver": "Mike Di Meglio",
+              "team": "MetaSystem Racing Service",
+              "points": 5
+            },
+            {
+              "pos": 28,
+              "driver": "Mike Di Meglio",
+              "team": "MetaSystem Racing Service",
+              "points": 5
+            },
+            {
+              "pos": 29,
+              "driver": "Julián Simón",
+              "team": "Semprucci - Angaia Malaguti",
+              "points": 4
+            },
+            {
+              "pos": 30,
+              "driver": "Max Sabbatani",
+              "team": "Abruzzo Racing",
+              "points": 3
+            },
+            {
+              "pos": 31,
+              "driver": "Emilio Alzamora",
+              "team": "Caja Madrid Derbi Racing",
+              "points": 2
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

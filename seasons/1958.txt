@@ -1,0 +1,39 @@
+# 1958 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Isle of Man TT | Snaefell Mountain Course | Douglas | Country: IM | Official: Isle of Man TT | Class: 125cc
+1958-06-04 TBD | Practice
+1958-06-05 TBD | Qualifying
+1958-06-06 TBD | Race | Winner: Carlo Ubbiali | Team: MV Agusta
+
+Round 2 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT | Class: 125cc
+1958-06-26 TBD | Practice
+1958-06-27 TBD | Qualifying
+1958-06-28 TBD | Race | Winner: Carlo Ubbiali | Team: MV Agusta
+
+Round 3 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Country: BE | Official: Belgian Grand Prix | Class: 125cc
+1958-07-04 TBD | Practice
+1958-07-05 TBD | Qualifying
+1958-07-06 TBD | Race | Winner: Alberto Gandossi | Team: Ducati
+
+Round 4 | German Grand Prix | Nürburgring Nordschleife | Nürburg | Country: DE | Official: German Grand Prix | Class: 125cc
+1958-07-18 TBD | Practice
+1958-07-19 TBD | Qualifying
+1958-07-20 TBD | Race | Winner: Carlo Ubbiali | Team: MV Agusta
+
+Round 5 | Swedish Grand Prix | Hedemora Circuit | Hedemora | Country: SE | Official: Swedish Grand Prix | Class: 125cc
+1958-07-25 TBD | Practice
+1958-07-26 TBD | Qualifying
+1958-07-27 TBD | Race | Winner: Alberto Gandossi | Team: Ducati
+
+Round 6 | Ulster Grand Prix | Dundrod Circuit | Lisburn | Country: GB | Official: Ulster Grand Prix | Class: 125cc
+1958-08-07 TBD | Practice
+1958-08-08 TBD | Qualifying
+1958-08-09 TBD | Race | Winner: Carlo Ubbiali | Team: MV Agusta
+
+Round 7 | Nations Grand Prix | Autodromo Nazionale di Monza | Monza | Country: IT | Official: Nations Grand Prix | Class: 125cc
+1958-09-12 TBD | Practice
+1958-09-13 TBD | Qualifying
+1958-09-14 TBD | Race | Winner: Bruno Spaggiari | Team: Ducati

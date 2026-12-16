@@ -1,0 +1,34 @@
+# 1955 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Spanish Grand Prix | Montjuïc Circuit | Barcelona | Country: ES | Official: Spanish Grand Prix | Class: 125cc
+1955-04-29 TBD | Practice
+1955-04-30 TBD | Qualifying
+1955-05-01 TBD | Race | Winner: Luigi Taveri | Team: MV Agusta
+
+Round 2 | French Grand Prix | Reims-Gueux | Gueux | Country: FR | Official: French Grand Prix | Class: 125cc
+1955-05-13 TBD | Practice
+1955-05-14 TBD | Qualifying
+1955-05-15 TBD | Race | Winner: Carlo Ubbiali | Team: MV Agusta
+
+Round 3 | Isle of Man TT | Snaefell Mountain Course | Douglas | Country: IM | Official: Isle of Man TT | Class: 125cc
+1955-06-08 TBD | Practice
+1955-06-09 TBD | Qualifying
+1955-06-10 TBD | Race | Winner: Carlo Ubbiali | Team: MV Agusta
+
+Round 4 | German Grand Prix | Nürburgring Nordschleife | Nürburg | Country: DE | Official: German Grand Prix | Class: 125cc
+1955-06-24 TBD | Practice
+1955-06-25 TBD | Qualifying
+1955-06-26 TBD | Race | Winner: Carlo Ubbiali | Team: MV Agusta
+
+Round 5 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT | Class: 125cc
+1955-07-14 TBD | Practice
+1955-07-15 TBD | Qualifying
+1955-07-16 TBD | Race | Winner: Carlo Ubbiali | Team: MV Agusta
+
+Round 6 | Nations Grand Prix | Autodromo Nazionale di Monza | Monza | Country: IT | Official: Nations Grand Prix | Class: 125cc
+1955-09-02 TBD | Practice
+1955-09-03 TBD | Qualifying
+1955-09-04 TBD | Race | Winner: Carlo Ubbiali | Team: MV Agusta

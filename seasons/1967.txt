@@ -1,0 +1,64 @@
+# 1967 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Spanish Grand Prix | Montjuïc Circuit | Barcelona | Country: ES | Official: Spanish Grand Prix | Class: 125cc
+1967-04-28 TBD | Practice
+1967-04-29 TBD | Qualifying
+1967-04-30 TBD | Race | Winner: Bill Ivy | Team: Yamaha
+
+Round 2 | West German Grand Prix | Hockenheimring | Hockenheim | Country: DE | Official: West German Grand Prix | Class: 125cc
+1967-05-05 TBD | Practice
+1967-05-06 TBD | Qualifying
+1967-05-07 TBD | Race | Winner: Yoshimi Katayama | Team: Suzuki
+
+Round 3 | French Grand Prix | Circuit de Charade | Saint-Genès-Champanelle | Country: FR | Official: French Grand Prix | Class: 125cc
+1967-05-19 TBD | Practice
+1967-05-20 TBD | Qualifying
+1967-05-21 TBD | Race | Winner: Bill Ivy | Team: Yamaha
+
+Round 4 | Isle of Man TT | Snaefell Mountain Course | Douglas | Country: IM | Official: Isle of Man TT | Class: 125cc
+1967-06-14 TBD | Practice
+1967-06-15 TBD | Qualifying
+1967-06-16 TBD | Race | Winner: Phil Read | Team: Yamaha
+
+Round 5 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT | Class: 125cc
+1967-06-22 TBD | Practice
+1967-06-23 TBD | Qualifying
+1967-06-24 TBD | Race | Winner: Phil Read | Team: Yamaha
+
+Round 6 | East German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: East German Grand Prix | Class: 125cc
+1967-07-14 TBD | Practice
+1967-07-15 TBD | Qualifying
+1967-07-16 TBD | Race | Winner: Bill Ivy | Team: Yamaha
+
+Round 7 | Czechoslovak Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Czechoslovak Grand Prix | Class: 125cc
+1967-07-21 TBD | Practice
+1967-07-22 TBD | Qualifying
+1967-07-23 TBD | Race | Winner: Bill Ivy | Team: Yamaha
+
+Round 8 | Finnish Grand Prix | Imatra Circuit | Imatra | Country: FI | Official: Finnish Grand Prix | Class: 125cc
+1967-08-04 TBD | Practice
+1967-08-05 TBD | Qualifying
+1967-08-06 TBD | Race | Winner: Stuart Graham | Team: Suzuki
+
+Round 9 | Ulster Grand Prix | Dundrod Circuit | Lisburn | Country: GB | Official: Ulster Grand Prix | Class: 125cc
+1967-08-17 TBD | Practice
+1967-08-18 TBD | Qualifying
+1967-08-19 TBD | Race | Winner: Bill Ivy | Team: Yamaha
+
+Round 10 | Nations Grand Prix | Autodromo Nazionale di Monza | Monza | Country: IT | Official: Nations Grand Prix | Class: 125cc
+1967-09-01 TBD | Practice
+1967-09-02 TBD | Qualifying
+1967-09-03 TBD | Race | Winner: Bill Ivy | Team: Yamaha
+
+Round 11 | Canadian Grand Prix | Mosport Park | Clarington | Country: CA | Official: Canadian Grand Prix | Class: 125cc
+1967-09-28 TBD | Practice
+1967-09-29 TBD | Qualifying
+1967-09-30 TBD | Race | Winner: Bill Ivy | Team: Yamaha
+
+Round 12 | Japanese Grand Prix | Fuji Speedway | Oyama | Country: JP | Official: Japanese Grand Prix | Class: 125cc
+1967-10-13 TBD | Practice
+1967-10-14 TBD | Qualifying
+1967-10-15 TBD | Race | Winner: Bill Ivy | Team: Yamaha

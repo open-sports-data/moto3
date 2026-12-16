@@ -1,0 +1,235 @@
+{
+  "competition": "Moto3",
+  "season": 1953,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Isle of Man TT",
+      "circuit": "Snaefell Mountain Course",
+      "location": "Douglas",
+      "country": "IM",
+      "official_name": "Isle of Man TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1953-06-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1953-06-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1953-06-12",
+          "time": null,
+          "result": {
+            "winner": "Leslie Graham",
+            "team": "MV Agusta"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Leslie Graham",
+        "team": "MV Agusta"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1953-06-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1953-06-26",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1953-06-27",
+          "time": null,
+          "result": {
+            "winner": "Werner Haas",
+            "team": "NSU"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Werner Haas",
+        "team": "NSU"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Schottenring",
+      "location": "Schotten",
+      "country": "DE",
+      "official_name": "German Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1953-07-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1953-07-18",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1953-07-19",
+          "time": null,
+          "result": {
+            "winner": "Carlo Ubbiali",
+            "team": "MV Agusta"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Carlo Ubbiali",
+        "team": "MV Agusta"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Ulster Grand Prix",
+      "circuit": "Dundrod Circuit",
+      "location": "Lisburn",
+      "country": "GB",
+      "official_name": "Ulster Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1953-08-13",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1953-08-14",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1953-08-15",
+          "time": null,
+          "result": {
+            "winner": "Werner Haas",
+            "team": "NSU"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Werner Haas",
+        "team": "NSU"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Nations Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1953-09-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1953-09-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1953-09-06",
+          "time": null,
+          "result": {
+            "winner": "Werner Haas",
+            "team": "NSU"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Werner Haas",
+        "team": "NSU"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Montjuïc Circuit",
+      "location": "Barcelona",
+      "country": "ES",
+      "official_name": "Spanish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1953-10-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1953-10-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1953-10-04",
+          "time": null,
+          "result": {
+            "winner": "Angelo Copeta",
+            "team": "MV Agusta"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Angelo Copeta",
+        "team": "MV Agusta"
+      },
+      "sprint_result": null
+    }
+  ]
+}

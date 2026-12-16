@@ -1,0 +1,3109 @@
+{
+  "season": 2005,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2005_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "2005-04-10",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Simoncelli",
+              "team": "Nocable.it Race",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP125",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Fabrizio Lai",
+              "team": "Kopron Racing World",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mattia Pasini",
+              "team": "Totti Top Sport – NGS",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Gábor Talmácsi",
+              "team": "Red Bull KTM GP125",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Manuel Poggiali",
+              "team": "Metis Racing Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Héctor Faubel",
+              "team": "Master Aspar",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Joan Olivé",
+              "team": "Nocable.it Race",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP125",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Manuel Hernández",
+              "team": "Angaia Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Mike Di Meglio",
+              "team": "Kopron Racing World",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Pablo Nieto",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jordi Carchano",
+              "team": "MVA Aspar",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Aleix Espargaró",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Nicolás Terol",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Mateo Túnez",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Federico Sandi",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Julián Miralles",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Sandro Cortese",
+              "team": "Kiefer-Bos-Castrol Honda",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Andrea Iannone",
+              "team": "Abruzzo Racing TeamAbruzzo Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Karel Abraham",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Raymond Schouten",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Sascha Hommel",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Vincent Braillard",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Portuguese Grand Prix",
+      "date": "2005-04-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP125",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Héctor Faubel",
+              "team": "Master Aspar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Fabrizio Lai",
+              "team": "Kopron Racing World",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Manuel Poggiali",
+              "team": "Metis Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Ajo Motorsport",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Mattia Pasini",
+              "team": "Totti Top Sport – NGS",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP125",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Marco Simoncelli",
+              "team": "Nocable.it Race",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Mike Di Meglio",
+              "team": "Kopron Racing World",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Pablo Nieto",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Alexis Masbou",
+              "team": "Ajo Motorsport",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Toshihisa Kuzuhara",
+              "team": "Angaia Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Manuel Hernández",
+              "team": "Angaia Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Aleix Espargaró",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jordi Carchano",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Joan Olivé",
+              "team": "Nocable.it Race",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Michele Pirro",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Sergio Gadea",
+              "team": "Master Aspar",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Ángel Rodríguez",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Nicolás Terol",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Raffaele De Rosa",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Sandro Cortese",
+              "team": "Kiefer-Bos-Castrol Honda",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Andrea Iannone",
+              "team": "Abruzzo Racing TeamAbruzzo Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Federico Sandi",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Julián Miralles",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Dario Giuseppetti",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Raymond Schouten",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Vincent Braillard",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 32,
+              "driver": "Patrik Vostárek",
+              "team": "OMV Team HanuschHanusch Motopromotion",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Chinese Grand Prix",
+      "date": "2005-05-01",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mattia Pasini",
+              "team": "Totti Top Sport – NGS",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Fabrizio Lai",
+              "team": "Kopron Racing World",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Gábor Talmácsi",
+              "team": "Red Bull KTM GP125",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Ajo Motorsport",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Marco Simoncelli",
+              "team": "Nocable.it Race",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Aleix Espargaró",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Pablo Nieto",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Lukáš Pešek",
+              "team": "Metis Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP125",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP125",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Manuel Poggiali",
+              "team": "Metis Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Michele Pirro",
+              "team": "Malaguti Reparto Corse",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Joan Olivé",
+              "team": "Nocable.it Race",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Héctor Faubel",
+              "team": "Master Aspar",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Toshihisa Kuzuhara",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Andrea Iannone",
+              "team": "Abruzzo Racing TeamAbruzzo Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Raymond Schouten",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Mike Di Meglio",
+              "team": "Kopron Racing World",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Alexis Masbou",
+              "team": "Ajo Motorsport",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Jordi Carchano",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Julián Miralles",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Cheung Wai On",
+              "team": "Ajo Motorsport",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Federico Sandi",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Nicolás Terol",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Karel Abraham",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Raffaele De Rosa",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Sergio Gadea",
+              "team": "Master Aspar",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Chow Ho-Wan",
+              "team": "Zongshen Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "date": "2005-05-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Sergio Gadea",
+              "team": "Master Aspar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP125",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mike Di Meglio",
+              "team": "Kopron Racing World",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Marco Simoncelli",
+              "team": "Nocable.it Race",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Gábor Talmácsi",
+              "team": "Red Bull KTM GP125",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Pablo Nieto",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP125",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Manuel Poggiali",
+              "team": "Metis Racing Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Aleix Espargaró",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Dario Giuseppetti",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Manuel Hernández",
+              "team": "Angaia Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Sandro Cortese",
+              "team": "Kiefer-Bos-Castrol Honda",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Julián Miralles",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Gioele Pellino",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Matthieu Lussiana",
+              "team": "Equipe de France Espoire",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Federico Sandi",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Raffaele De Rosa",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Karel Abraham",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Nicolás Terol",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Andrea Iannone",
+              "team": "Abruzzo Racing TeamAbruzzo Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Raymond Schouten",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Italian Grand Prix",
+      "date": "2005-06-05",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Gábor Talmácsi",
+              "team": "Red Bull KTM GP125",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Joan Olivé",
+              "team": "Nocable.it Race",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mattia Pasini",
+              "team": "Totti Top Sport – NGS",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Ajo Motorsport",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Manuel Poggiali",
+              "team": "Metis Racing Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP125",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Fabrizio Lai",
+              "team": "Kopron Racing World",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Toshihisa Kuzuhara",
+              "team": "Angaia Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Alexis Masbou",
+              "team": "Ajo Motorsport",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Michele Conti",
+              "team": "Kuja Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Manuel Hernández",
+              "team": "Angaia Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Raffaele De Rosa",
+              "team": "Matteoni Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Andrea Iannone",
+              "team": "Abruzzo Racing TeamAbruzzo Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Aleix Espargaró",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Dario Giuseppetti",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Michele Pirro",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Gioele Pellino",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Nicolás Terol",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Pablo Nieto",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Jordi Carchano",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Lorenzo Baroni",
+              "team": "RCGM Team FMI",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Raymond Schouten",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Karel Abraham",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Vincent Braillard",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Luca Verdini",
+              "team": "RCGM Team FMI",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Catalan Grand Prix",
+      "date": "2005-06-12",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mattia Pasini",
+              "team": "Totti Top Sport – NGS",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Marco Simoncelli",
+              "team": "Nocable.it Race",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP125",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Gábor Talmácsi",
+              "team": "Red Bull KTM GP125",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Ajo Motorsport",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Manuel Poggiali",
+              "team": "Metis Racing Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP125",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Fabrizio Lai",
+              "team": "Kopron Racing World",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Andrea Iannone",
+              "team": "Abruzzo Racing TeamAbruzzo Junior Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Michael Ranseder",
+              "team": "Red Bull ADAC KTM Juniors",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Sergio Gadea",
+              "team": "Master Aspar",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Aleix Espargaró",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Mike Di Meglio",
+              "team": "Kopron Racing World",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Dario Giuseppetti",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Federico Sandi",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Mateo Túnez",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Ángel Rodríguez",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Toshihisa Kuzuhara",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Raffaele De Rosa",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Sandro Cortese",
+              "team": "Kiefer-Bos-Castrol Honda",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Daniel Sáez",
+              "team": "Totti Top Sport – NGS",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Raymond Schouten",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Manuel Hernández",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Jordi Carchano",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Gioele Pellino",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Hugo van den Berg",
+              "team": "Varenhof Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "date": "2005-06-25",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Gábor Talmácsi",
+              "team": "Red Bull KTM GP125",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Héctor Faubel",
+              "team": "Master Aspar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Mattia Pasini",
+              "team": "Totti Top Sport – NGS",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Alexis Masbou",
+              "team": "Ajo Motorsport",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP125",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Ajo Motorsport",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Manuel Poggiali",
+              "team": "Metis Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Sergio Gadea",
+              "team": "Master Aspar",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Pablo Nieto",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Michael Ranseder",
+              "team": "Red Bull ADAC KTM Juniors",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Joan Olivé",
+              "team": "Nocable.it Race",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Mike Di Meglio",
+              "team": "Kopron Racing World",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Lukáš Pešek",
+              "team": "Metis Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Nicolás Terol",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Manuel Hernández",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Fabrizio Lai",
+              "team": "Kopron Racing World",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Marco Simoncelli",
+              "team": "Nocable.it Race",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Gioele Pellino",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Ángel Rodríguez",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Dario Giuseppetti",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Sandro Cortese",
+              "team": "Kiefer-Bos-Castrol Honda",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Andrea Iannone",
+              "team": "Abruzzo Racing TeamAbruzzo Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Vincent Braillard",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Jordi Carchano",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Gert-Jan Kok",
+              "team": "Jan Bakker Auto's Elburg",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Joey Litjens",
+              "team": "Litjens Racing",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Hugo van den Berg",
+              "team": "Varenhof Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "date": "2005-07-24",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP125",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mike Di Meglio",
+              "team": "Kopron Racing World",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Fabrizio Lai",
+              "team": "Kopron Racing World",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Marco Simoncelli",
+              "team": "Nocable.it Race",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Pablo Nieto",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP125",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Joan Olivé",
+              "team": "Nocable.it Race",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Dan Linfoot",
+              "team": "KRP/teamlinfootracing.comKRP/sunnybeachvillas.com",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Toshihisa Kuzuhara",
+              "team": "Angaia Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Sergio Gadea",
+              "team": "Master Aspar",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Christian Elkin",
+              "team": "E3 Motorsport",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jordi Carchano",
+              "team": "MVA Aspar",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Sandro Cortese",
+              "team": "Kiefer-Bos-Castrol Honda",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Raymond Schouten",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Karel Abraham",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Gioele Pellino",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Federico Sandi",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Raffaele De Rosa",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Nicolás Terol",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "James Westmoreland",
+              "team": "KRP/teamlinfootracing.comKRP/sunnybeachvillas.com",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Vincent Braillard",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Mateo Túnez",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Manuel Poggiali",
+              "team": "Metis Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "German Grand Prix",
+      "date": "2005-07-31",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP125",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Simoncelli",
+              "team": "Nocable.it Race",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Gábor Talmácsi",
+              "team": "Red Bull KTM GP125",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP125",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Lukáš Pešek",
+              "team": "Metis Racing Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Fabrizio Lai",
+              "team": "Kopron Racing World",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Joan Olivé",
+              "team": "Nocable.it Race",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Aleix Espargaró",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Pablo Nieto",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Manuel Poggiali",
+              "team": "Metis Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Michael Ranseder",
+              "team": "Red Bull ADAC KTM Juniors",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Sandro Cortese",
+              "team": "Kiefer-Bos-Castrol Honda",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Raffaele De Rosa",
+              "team": "Matteoni Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Stefan Bradl",
+              "team": "Red Bull ADAC KTM Juniors",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Karel Abraham",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Dario Giuseppetti",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Mateo Túnez",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Patrick Unger",
+              "team": "Motorrad Unger Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Vincent Braillard",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Manuel Hernández",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Manuel Mickan",
+              "team": "ADAC Sachsen Juniors",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Hugo van den Berg",
+              "team": "Varenhof Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Jordi Carchano",
+              "team": "MVA Aspar",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Czech Republic Grand Prix",
+      "date": "2005-08-28",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP125",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Simoncelli",
+              "team": "Nocable.it Race",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Sergio Gadea",
+              "team": "Master Aspar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Fabrizio Lai",
+              "team": "Kopron Racing World",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mike Di Meglio",
+              "team": "Kopron Racing World",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Manuel Poggiali",
+              "team": "Metis Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gábor Talmácsi",
+              "team": "Red Bull KTM GP125",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP125",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Andrea Iannone",
+              "team": "Abruzzo Racing TeamAbruzzo Junior Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Aleix Espargaró",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Sandro Cortese",
+              "team": "Kiefer-Bos-Castrol Honda",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Stefan Bradl",
+              "team": "Red Bull ADAC KTM Juniors",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Pablo Nieto",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Raffaele De Rosa",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Nicolás Terol",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Manuel Hernández",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Vincent Braillard",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Joan Olivé",
+              "team": "Nocable.it Race",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Sascha Hommel",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Thomas Mayer",
+              "team": "Mayer Racing Passau",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Julián Miralles",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "David Bonache",
+              "team": "LG Mobile Galicia Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "2005-09-18",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP125",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Héctor Faubel",
+              "team": "Master Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Ajo Motorsport",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Mattia Pasini",
+              "team": "Totti Top Sport – NGS",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Manuel Poggiali",
+              "team": "Metis Racing Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Sergio Gadea",
+              "team": "Master Aspar",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Pablo Nieto",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Fabrizio Lai",
+              "team": "Kopron Racing World",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Mike Di Meglio",
+              "team": "Kopron Racing World",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Aleix Espargaró",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Andrea Iannone",
+              "team": "Abruzzo Racing TeamAbruzzo Junior Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Toshihisa Kuzuhara",
+              "team": "Angaia Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Enrique Jerez",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Raffaele De Rosa",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Joan Olivé",
+              "team": "Nocable.it Race",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Manuel Hernández",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Alexis Masbou",
+              "team": "Ajo Motorsport",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Hiroaki Kuzuhara",
+              "team": "Jha Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Federico Sandi",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Yuki Hamamoto",
+              "team": "Hamamoto Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Takumi Takahashi",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Arata Mori",
+              "team": "Team Harc-Pro",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Vincent Braillard",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Karel Abraham",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Kazuki Hanafusa",
+              "team": "Team Harc-Pro",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Jordi Carchano",
+              "team": "MVA Aspar",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Malaysian Grand Prix",
+      "date": "2005-09-25",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP125",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Mattia Pasini",
+              "team": "Totti Top Sport – NGS",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Héctor Faubel",
+              "team": "Master Aspar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Gábor Talmácsi",
+              "team": "Red Bull KTM GP125",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP125",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Fabrizio Lai",
+              "team": "Kopron Racing World",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Manuel Poggiali",
+              "team": "Metis Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Marco Simoncelli",
+              "team": "Nocable.it Race",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Ajo Motorsport",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Mike Di Meglio",
+              "team": "Kopron Racing World",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Lukáš Pešek",
+              "team": "Metis Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Pablo Nieto",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Alexis Masbou",
+              "team": "Ajo Motorsport",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Aleix Espargaró",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Sergio Gadea",
+              "team": "Master Aspar",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Joan Olivé",
+              "team": "Nocable.it Race",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Andrea Iannone",
+              "team": "Abruzzo Racing TeamAbruzzo Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Enrique Jerez",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Sandro Cortese",
+              "team": "Kiefer-Bos-Castrol Honda",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Dario Giuseppetti",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Manuel Hernández",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Mateo Túnez",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "David Bonache",
+              "team": "LG Mobile Galicia Team",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Jordi Carchano",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Cheung Wai On",
+              "team": "Ajo Motorsport",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Sascha Hommel",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Indonesia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Qatar Grand Prix",
+      "date": "2005-10-01",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Gábor Talmácsi",
+              "team": "Red Bull KTM GP125",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP125",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Simoncelli",
+              "team": "Nocable.it Race",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mike Di Meglio",
+              "team": "Kopron Racing World",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Héctor Faubel",
+              "team": "Master Aspar",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Manuel Poggiali",
+              "team": "Metis Racing Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP125",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Mattia Pasini",
+              "team": "Totti Top Sport – NGS",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Fabrizio Lai",
+              "team": "Kopron Racing World",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Joan Olivé",
+              "team": "Nocable.it Race",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Sergio Gadea",
+              "team": "Master Aspar",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Raffaele De Rosa",
+              "team": "Matteoni Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Ajo Motorsport",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Enrique Jerez",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Sandro Cortese",
+              "team": "Kiefer-Bos-Castrol Honda",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Aleix Espargaró",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Andrea Iannone",
+              "team": "Abruzzo Racing TeamAbruzzo Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Alexis Masbou",
+              "team": "Ajo Motorsport",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Dario Giuseppetti",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Gioele Pellino",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Mateo Túnez",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Jordi Carchano",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Federico Sandi",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Toshihisa Kuzuhara",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Karel Abraham",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Australian Grand Prix",
+      "date": "2005-10-16",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Ajo Motorsport",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Simoncelli",
+              "team": "Nocable.it Race",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mattia Pasini",
+              "team": "Totti Top Sport – NGS",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP125",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Héctor Faubel",
+              "team": "Master Aspar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Gábor Talmácsi",
+              "team": "Red Bull KTM GP125",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ángel Rodríguez",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Sergio Gadea",
+              "team": "Master Aspar",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Alexis Masbou",
+              "team": "Ajo Motorsport",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Raffaele De Rosa",
+              "team": "Matteoni Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Fabrizio Lai",
+              "team": "Kopron Racing World",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Manuel Poggiali",
+              "team": "Metis Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Mike Di Meglio",
+              "team": "Kopron Racing World",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Joan Olivé",
+              "team": "Nocable.it Race",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Aleix Espargaró",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Pablo Nieto",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Sandro Cortese",
+              "team": "Kiefer-Bos-Castrol Honda",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Toshihisa Kuzuhara",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Manuel Hernández",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Mateo Túnez",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Gioele Pellino",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Jordi Carchano",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Dario Giuseppetti",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "David Bonache",
+              "team": "LG Mobile Galicia Team",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Blake Leigh-Smith",
+              "team": "Leigh-Smith Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Turkish Grand Prix",
+      "date": "2005-10-23",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mike Di Meglio",
+              "team": "Kopron Racing World",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mattia Pasini",
+              "team": "Totti Top Sport – NGS",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Ajo Motorsport",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Gábor Talmácsi",
+              "team": "Red Bull KTM GP125",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Marco Simoncelli",
+              "team": "Nocable.it Race",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Fabrizio Lai",
+              "team": "Kopron Racing World",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ángel Rodríguez",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Joan Olivé",
+              "team": "Nocable.it Race",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Andrea Iannone",
+              "team": "Abruzzo Racing TeamAbruzzo Junior Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Manuel Poggiali",
+              "team": "Metis Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Lukáš Pešek",
+              "team": "Metis Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Sandro Cortese",
+              "team": "Kiefer-Bos-Castrol Honda",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Dario Giuseppetti",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Nicolás Terol",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Aleix Espargaró",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Karel Abraham",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jordi Carchano",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Pablo Nieto",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Mateo Túnez",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Jules Cluzel",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Gioele Pellino",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Manuel Hernández",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Sascha Hommel",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Valencian Community Grand Prix",
+      "date": "2005-11-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP125",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Gábor Talmácsi",
+              "team": "Red Bull KTM GP125",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Mattia Pasini",
+              "team": "Totti Top Sport – NGS",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Héctor Faubel",
+              "team": "Master Aspar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Marco Simoncelli",
+              "team": "Nocable.it Race",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Ajo Motorsport",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Fabrizio Lai",
+              "team": "Kopron Racing World",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP125",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Pablo Nieto",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Aleix Espargaró",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Raffaele De Rosa",
+              "team": "Matteoni Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Joan Olivé",
+              "team": "Nocable.it Race",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Andrea Iannone",
+              "team": "Abruzzo Racing TeamAbruzzo Junior Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Nicolás Terol",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jordi Carchano",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Enrique Jerez",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Manuel Hernández",
+              "team": "Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Mateo Túnez",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Gioele Pellino",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Vincent Braillard",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Esteve Rabat",
+              "team": "Würth Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Julián Miralles",
+              "team": "MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Sascha Hommel",
+              "team": "Malaguti Reparto Corse",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Thomas Lüthi",
+              "team": "Elit Grand Prix",
+              "points": 242
+            },
+            {
+              "pos": 2,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP125",
+              "points": 237
+            },
+            {
+              "pos": 3,
+              "driver": "Gábor Talmácsi",
+              "team": "Red Bull KTM GP125",
+              "points": 198
+            },
+            {
+              "pos": 4,
+              "driver": "Mattia Pasini",
+              "team": "Totti Top Sport – NGS",
+              "points": 183
+            },
+            {
+              "pos": 5,
+              "driver": "Marco Simoncelli",
+              "team": "Nocable.it Race",
+              "points": 177
+            },
+            {
+              "pos": 6,
+              "driver": "Fabrizio Lai",
+              "team": "Kopron Racing World",
+              "points": 141
+            },
+            {
+              "pos": 7,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP125",
+              "points": 123
+            },
+            {
+              "pos": 8,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Ajo Motorsport",
+              "points": 119
+            },
+            {
+              "pos": 9,
+              "driver": "Héctor Faubel",
+              "team": "Master Aspar",
+              "points": 113
+            },
+            {
+              "pos": 10,
+              "driver": "Manuel Poggiali",
+              "team": "Metis Racing Team",
+              "points": 107
+            },
+            {
+              "pos": 11,
+              "driver": "Mike Di Meglio",
+              "team": "Kopron Racing World",
+              "points": 104
+            },
+            {
+              "pos": 12,
+              "driver": "Sergio Gadea",
+              "team": "Master Aspar",
+              "points": 68
+            },
+            {
+              "pos": 13,
+              "driver": "Pablo Nieto",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 64
+            },
+            {
+              "pos": 14,
+              "driver": "Joan Olivé",
+              "team": "Nocable.it Race",
+              "points": 60
+            },
+            {
+              "pos": 15,
+              "driver": "Álvaro Bautista",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 47
+            },
+            {
+              "pos": 16,
+              "driver": "Aleix Espargaró",
+              "team": "Seedorf RC3 – Tiempo Holidays",
+              "points": 36
+            },
+            {
+              "pos": 17,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 30
+            },
+            {
+              "pos": 18,
+              "driver": "Alexis Masbou",
+              "team": "Ajo Motorsport",
+              "points": 28
+            },
+            {
+              "pos": 19,
+              "driver": "Lukáš Pešek",
+              "team": "Metis Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 20,
+              "driver": "Andrea Iannone",
+              "team": "Abruzzo Racing TeamAbruzzo Junior Team",
+              "points": 20
+            },
+            {
+              "pos": 21,
+              "driver": "Toshihisa Kuzuhara",
+              "team": "Angaia Racing",
+              "points": 17
+            },
+            {
+              "pos": 22,
+              "driver": "Ángel Rodríguez",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 16
+            },
+            {
+              "pos": 22,
+              "driver": "Ángel Rodríguez",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 16
+            },
+            {
+              "pos": 23,
+              "driver": "Raffaele De Rosa",
+              "team": "Matteoni Racing",
+              "points": 13
+            },
+            {
+              "pos": 24,
+              "driver": "Manuel Hernández",
+              "team": "Angaia Racing",
+              "points": 12
+            },
+            {
+              "pos": 24,
+              "driver": "Manuel Hernández",
+              "team": "Angaia Racing",
+              "points": 12
+            },
+            {
+              "pos": 25,
+              "driver": "Michael Ranseder",
+              "team": "Red Bull ADAC KTM Juniors",
+              "points": 12
+            },
+            {
+              "pos": 26,
+              "driver": "Sandro Cortese",
+              "team": "Kiefer-Bos-Castrol Honda",
+              "points": 8
+            },
+            {
+              "pos": 27,
+              "driver": "Imre Tóth",
+              "team": "Road Racing Team HungaryTeam Toth",
+              "points": 7
+            },
+            {
+              "pos": 28,
+              "driver": "Dan Linfoot",
+              "team": "KRP/teamlinfootracing.comKRP/sunnybeachvillas.com",
+              "points": 7
+            },
+            {
+              "pos": 29,
+              "driver": "Jordi Carchano",
+              "team": "MVA Aspar",
+              "points": 6
+            },
+            {
+              "pos": 30,
+              "driver": "Michele Conti",
+              "team": "Kuja Racing",
+              "points": 5
+            },
+            {
+              "pos": 31,
+              "driver": "Christian Elkin",
+              "team": "E3 Motorsport",
+              "points": 4
+            },
+            {
+              "pos": 32,
+              "driver": "Dario Giuseppetti",
+              "team": "Semprucci Cardion BlauerAB Cardion Blauer USA",
+              "points": 4
+            },
+            {
+              "pos": 33,
+              "driver": "Michele Pirro",
+              "team": "Malaguti Reparto Corse",
+              "points": 3
+            },
+            {
+              "pos": 34,
+              "driver": "Enrique Jerez",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 2
+            },
+            {
+              "pos": 35,
+              "driver": "Nicolás Terol",
+              "team": "Caja Madrid – Derbi Racing",
+              "points": 1
+            },
+            {
+              "pos": 36,
+              "driver": "Stefan Bradl",
+              "team": "Red Bull ADAC KTM Juniors",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+# 2014 Moto3 World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Qatar motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Commercial Bank Grand Prix of Qatar | Class: Moto3
+2014-03-21 TBD | Free Practice 1
+2014-03-21 TBD | Free Practice 2
+2014-03-22 TBD | Free Practice 3
+2014-03-22 TBD | Qualifying
+2014-03-23 TBD | Warm Up
+2014-03-23 TBD | Race | Winner: Jack Miller | Team: KTM
+
+Round 2 | Motorcycle Grand Prix of the Americas | Circuit of the Americas | Austin | Country: US | Official: Red Bull Grand Prix of the Americas | Class: Moto3
+2014-04-11 TBD | Free Practice 1
+2014-04-11 TBD | Free Practice 2
+2014-04-12 TBD | Free Practice 3
+2014-04-12 TBD | Qualifying
+2014-04-13 TBD | Warm Up
+2014-04-13 TBD | Race | Winner: Jack Miller | Team: KTM
+
+Round 3 | Argentine Republic motorcycle Grand Prix | Autódromo Termas de Río Hondo | Termas de Río Hondo | Country: AR | Official: Gran Premio Red Bull de la República Argentina | Class: Moto3
+2014-04-25 TBD | Free Practice 1
+2014-04-25 TBD | Free Practice 2
+2014-04-26 TBD | Free Practice 3
+2014-04-26 TBD | Qualifying
+2014-04-27 TBD | Warm Up
+2014-04-27 TBD | Race | Winner: Romano Fenati | Team: KTM
+
+Round 4 | Spanish motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio bwin de España | Class: Moto3
+2014-05-02 TBD | Free Practice 1
+2014-05-02 TBD | Free Practice 2
+2014-05-03 TBD | Free Practice 3
+2014-05-03 TBD | Qualifying
+2014-05-04 TBD | Warm Up
+2014-05-04 TBD | Race | Winner: Romano Fenati | Team: KTM
+
+Round 5 | French motorcycle Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Monster Energy Grand Prix de France | Class: Moto3
+2014-05-16 TBD | Free Practice 1
+2014-05-16 TBD | Free Practice 2
+2014-05-17 TBD | Free Practice 3
+2014-05-17 TBD | Qualifying
+2014-05-18 TBD | Warm Up
+2014-05-18 TBD | Race | Winner: Jack Miller | Team: KTM
+
+Round 6 | Italian motorcycle Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio d'Italia TIM | Class: Moto3
+2014-05-30 TBD | Free Practice 1
+2014-05-30 TBD | Free Practice 2
+2014-05-31 TBD | Free Practice 3
+2014-05-31 TBD | Qualifying
+2014-06-01 TBD | Warm Up
+2014-06-01 TBD | Race | Winner: Romano Fenati | Team: KTM
+
+Round 7 | Catalan motorcycle Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Gran Premi Monster Energy de Catalunya | Class: Moto3
+2014-06-13 TBD | Free Practice 1
+2014-06-13 TBD | Free Practice 2
+2014-06-14 TBD | Free Practice 3
+2014-06-14 TBD | Qualifying
+2014-06-15 TBD | Warm Up
+2014-06-15 TBD | Race | Winner: Álex Márquez | Team: Honda
+
+Round 8 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Iveco Daily TT Assen | Class: Moto3
+2014-06-26 TBD | Free Practice 1
+2014-06-26 TBD | Free Practice 2
+2014-06-27 TBD | Free Practice 3
+2014-06-27 TBD | Qualifying
+2014-06-28 TBD | Warm Up
+2014-06-28 TBD | Race | Winner: Álex Márquez | Team: Honda
+
+Round 9 | German motorcycle Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: eni Motorrad Grand Prix Deutschland | Class: Moto3
+2014-07-11 TBD | Free Practice 1
+2014-07-11 TBD | Free Practice 2
+2014-07-12 TBD | Free Practice 3
+2014-07-12 TBD | Qualifying
+2014-07-13 TBD | Warm Up
+2014-07-13 TBD | Race | Winner: Jack Miller | Team: KTM
+
+Round 10 | Indianapolis motorcycle Grand Prix | Indianapolis Motor Speedway | Speedway | Country: US | Official: Red Bull Indianapolis Grand Prix | Class: Moto3
+2014-08-08 TBD | Free Practice 1
+2014-08-08 TBD | Free Practice 2
+2014-08-09 TBD | Free Practice 3
+2014-08-09 TBD | Qualifying
+2014-08-10 TBD | Warm Up
+2014-08-10 TBD | Race | Winner: Efrén Vázquez | Team: Honda
+
+Round 11 | Czech Republic motorcycle Grand Prix | Brno Circuit | Brno | Country: CZ | Official: bwin Grand Prix České republiky | Class: Moto3
+2014-08-15 TBD | Free Practice 1
+2014-08-15 TBD | Free Practice 2
+2014-08-16 TBD | Free Practice 3
+2014-08-16 TBD | Qualifying
+2014-08-17 TBD | Warm Up
+2014-08-17 TBD | Race | Winner: Alexis Masbou | Team: Honda
+
+Round 12 | British motorcycle Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: Hertz British Grand Prix | Class: Moto3
+2014-08-29 TBD | Free Practice 1
+2014-08-29 TBD | Free Practice 2
+2014-08-30 TBD | Free Practice 3
+2014-08-30 TBD | Qualifying
+2014-08-31 TBD | Warm Up
+2014-08-31 TBD | Race | Winner: Álex Rins | Team: Honda
+
+Round 13 | San Marino and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio TIM di San Marino e Della Riviera di Rimini | Class: Moto3
+2014-09-12 TBD | Free Practice 1
+2014-09-12 TBD | Free Practice 2
+2014-09-13 TBD | Free Practice 3
+2014-09-13 TBD | Qualifying
+2014-09-14 TBD | Warm Up
+2014-09-14 TBD | Race | Winner: Álex Rins | Team: Honda
+
+Round 14 | Aragon motorcycle Grand Prix | MotorLand Aragón | Alcañiz | Country: ES | Official: Gran Premio Movistar de Aragón | Class: Moto3
+2014-09-26 TBD | Free Practice 1
+2014-09-26 TBD | Free Practice 2
+2014-09-27 TBD | Free Practice 3
+2014-09-27 TBD | Qualifying
+2014-09-28 TBD | Warm Up
+2014-09-28 TBD | Race | Winner: Romano Fenati | Team: KTM
+
+Round 15 | Japanese motorcycle Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Motul Grand Prix of Japan | Class: Moto3
+2014-10-10 TBD | Free Practice 1
+2014-10-10 TBD | Free Practice 2
+2014-10-11 TBD | Free Practice 3
+2014-10-11 TBD | Qualifying
+2014-10-12 TBD | Warm Up
+2014-10-12 TBD | Race | Winner: Álex Márquez | Team: Honda
+
+Round 16 | Australian motorcycle Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: Tissot Australian Grand Prix | Class: Moto3
+2014-10-17 TBD | Free Practice 1
+2014-10-17 TBD | Free Practice 2
+2014-10-18 TBD | Free Practice 3
+2014-10-18 TBD | Qualifying
+2014-10-19 TBD | Warm Up
+2014-10-19 TBD | Race | Winner: Jack Miller | Team: KTM
+
+Round 17 | Malaysian motorcycle Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Shell Advance Malaysian Motorcycle Grand Prix | Class: Moto3
+2014-10-24 TBD | Free Practice 1
+2014-10-24 TBD | Free Practice 2
+2014-10-25 TBD | Free Practice 3
+2014-10-25 TBD | Qualifying
+2014-10-26 TBD | Warm Up
+2014-10-26 TBD | Race | Winner: Efrén Vázquez | Team: Honda
+
+Round 18 | Valencian Community motorcycle Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Generali de la Comunitat Valenciana | Class: Moto3
+2014-11-07 TBD | Free Practice 1
+2014-11-07 TBD | Free Practice 2
+2014-11-08 TBD | Free Practice 3
+2014-11-08 TBD | Qualifying
+2014-11-09 TBD | Warm Up
+2014-11-09 TBD | Race | Winner: Jack Miller | Team: KTM

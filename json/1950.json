@@ -1,0 +1,121 @@
+{
+  "competition": "Moto3",
+  "season": 1950,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1950-07-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1950-07-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1950-07-08",
+          "time": null,
+          "result": {
+            "winner": "Bruno Ruffo",
+            "team": "Mondial"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Bruno Ruffo",
+        "team": "Mondial"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Ulster Grand Prix",
+      "circuit": "Clady",
+      "location": "Clady",
+      "country": "GB",
+      "official_name": "Ulster Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1950-08-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1950-08-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1950-08-18",
+          "time": null,
+          "result": {
+            "winner": "Carlo Ubbiali",
+            "team": "Mondial"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Carlo Ubbiali",
+        "team": "Mondial"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Nations Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1950-09-08",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1950-09-09",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1950-09-10",
+          "time": null,
+          "result": {
+            "winner": "Gianni Leoni",
+            "team": "Mondial"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Gianni Leoni",
+        "team": "Mondial"
+      },
+      "sprint_result": null
+    }
+  ]
+}

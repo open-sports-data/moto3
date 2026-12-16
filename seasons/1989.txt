@@ -1,0 +1,64 @@
+# 1989 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Country: JP | Official: Grand Prix of Japan | Class: 125cc
+1989-03-24 TBD | Practice
+1989-03-25 TBD | Qualifying
+1989-03-26 TBD | Race | Winner: Ezio Gianola | Team: Honda
+
+Round 2 | Australian Grand Prix | Phillip Island Grand Prix Circuit | Cowes | Country: AU | Official: Swan Premium Australian Motorcycle Grand Prix | Class: 125cc
+1989-04-07 TBD | Practice
+1989-04-08 TBD | Qualifying
+1989-04-09 TBD | Race | Winner: Àlex Crivillé | Team: JJ Cobas
+
+Round 3 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Marlboro Gran Premio de España de Motociclismo | Class: 125cc
+1989-04-28 TBD | Practice
+1989-04-29 TBD | Qualifying
+1989-04-30 TBD | Race | Winner: Àlex Crivillé | Team: JJ Cobas
+
+Round 4 | Nations Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: G.P. Delle Nazioni | Class: 125cc
+1989-05-12 TBD | Practice
+1989-05-13 TBD | Qualifying
+1989-05-14 TBD | Race | Winner: Ezio Gianola | Team: Honda
+
+Round 5 | German Grand Prix | Hockenheimring | Hockenheim | Country: DE | Official: Großer Preis von Deutschland für Motorräder | Class: 125cc
+1989-05-26 TBD | Practice
+1989-05-27 TBD | Qualifying
+1989-05-28 TBD | Race | Winner: Àlex Crivillé | Team: JJ Cobas
+
+Round 6 | Austrian Grand Prix | Salzburgring | Koppl | Country: AT | Official: Großer Preis von Österreich | Class: 125cc
+1989-06-02 TBD | Practice
+1989-06-03 TBD | Qualifying
+1989-06-04 TBD | Race | Winner: Hans Spaan | Team: Honda
+
+Round 7 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT | Class: 125cc
+1989-06-22 TBD | Practice
+1989-06-23 TBD | Qualifying
+1989-06-24 TBD | Race | Winner: Hans Spaan | Team: Honda
+
+Round 8 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Spa | Country: BE | Official: Belgium Motorcycle Grand Prix | Class: 125cc
+1989-06-30 TBD | Practice
+1989-07-01 TBD | Qualifying
+1989-07-02 TBD | Race | Winner: Hans Spaan | Team: Honda
+
+Round 9 | French Grand Prix | Le Mans Bugatti | Le Mans | Country: FR | Official: Grand Prix de France | Class: 125cc
+1989-07-14 TBD | Practice
+1989-07-15 TBD | Qualifying
+1989-07-16 TBD | Race | Winner: Jorge Martínez | Team: Derbi
+
+Round 10 | British Grand Prix | Donington Park | Castle Donington | Country: GB | Official: Shell British Motorcycle Grand Prix | Class: 125cc
+1989-08-04 TBD | Practice
+1989-08-05 TBD | Qualifying
+1989-08-06 TBD | Race | Winner: Hans Spaan | Team: Honda
+
+Round 11 | Swedish Grand Prix | Anderstorp | Anderstorp | Country: SE | Official: Swedish TT | Class: 125cc
+1989-08-11 TBD | Practice
+1989-08-12 TBD | Qualifying
+1989-08-13 TBD | Race | Winner: Àlex Crivillé | Team: JJ Cobas
+
+Round 12 | Czechoslovak Grand Prix | Brno Circuit | Brno | Country: CS | Official: Grand Prix CSSR-Brno | Class: 125cc
+1989-08-25 TBD | Practice
+1989-08-26 TBD | Qualifying
+1989-08-27 TBD | Race | Winner: Àlex Crivillé | Team: JJ Cobas

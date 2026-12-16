@@ -1,0 +1,294 @@
+{
+  "season": 1960,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1960_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Isle of Man TT",
+      "date": "1960-06-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Gary Hocking",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "John Hempleman",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Bob Anderson",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Naomi Taniguchi",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Dutch TT",
+      "date": "1960-06-25",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Gary Hocking",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Alberto Gandossi",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Giichi Suzuki",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Belgian Grand Prix",
+      "date": "1960-07-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            },
+            {
+              "pos": 2,
+              "driver": "John Hempleman",
+              "team": "MZ"
+            },
+            {
+              "pos": 3,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Bruno Spaggiari",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Gary Hocking",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Mike Hailwood",
+              "team": "Ducati"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Ulster Grand Prix",
+      "date": "1960-08-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Gary Hocking",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Bruno Spaggiari",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "John Hempleman",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1960-09-11",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Bruno Spaggiari",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Gary Hocking",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta",
+              "points": 24
+            },
+            {
+              "pos": 2,
+              "driver": "Gary Hocking",
+              "team": "MV Agusta",
+              "points": 18
+            },
+            {
+              "pos": 3,
+              "driver": "Ernst Degner",
+              "team": "MZ",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Bruno Spaggiari",
+              "team": "MV Agusta",
+              "points": 12
+            },
+            {
+              "pos": 5,
+              "driver": "John Hempleman",
+              "team": "MZ",
+              "points": 10
+            },
+            {
+              "pos": 6,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta",
+              "points": 6
+            },
+            {
+              "pos": 7,
+              "driver": "Jim Redman",
+              "team": "Honda",
+              "points": 6
+            },
+            {
+              "pos": 8,
+              "driver": "Alberto Gandossi",
+              "team": "MZ",
+              "points": 4
+            },
+            {
+              "pos": 9,
+              "driver": "Bob Anderson",
+              "team": "MZ",
+              "points": 2
+            },
+            {
+              "pos": 10,
+              "driver": "Naomi Taniguchi",
+              "team": "Honda",
+              "points": 1
+            },
+            {
+              "pos": 10,
+              "driver": "Giichi Suzuki",
+              "team": "Honda",
+              "points": 1
+            },
+            {
+              "pos": 10,
+              "driver": "Mike Hailwood",
+              "team": "Ducati",
+              "points": 1
+            },
+            {
+              "pos": 10,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

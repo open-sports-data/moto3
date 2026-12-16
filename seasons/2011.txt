@@ -1,0 +1,89 @@
+# 2011 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | File:Flag of Qatar.svg | Lusail International Circuit | Lusail | Country: QA | Official: 23x15px|border |alt=Qatar|link=Qatar | Class: 125cc
+2011-03-18 TBD | Practice
+2011-03-19 TBD | Qualifying
+2011-03-20 TBD | Race | Winner: Nicolás Terol | Team: Aprilia
+
+Round 2 | File:Flag of Spain.svg | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: 23x15px|border |alt=Spain|link=Spain | Class: 125cc
+2011-04-01 TBD | Practice
+2011-04-02 TBD | Qualifying
+2011-04-03 TBD | Race | Winner: Nicolás Terol | Team: Aprilia
+
+Round 3 | File:Flag of Portugal.svg | Autódromo do Estoril | Alcabideche | Country: PT | Official: 23x15px|border |alt=Portugal|link=Portugal | Class: 125cc
+2011-04-29 TBD | Practice
+2011-04-30 TBD | Qualifying
+2011-05-01 TBD | Race | Winner: Nicolás Terol | Team: Aprilia
+
+Round 4 | File:Flag of France.svg | Bugatti Circuit | Le Mans | Country: FR | Official: 23x15px|border |alt=France|link=France | Class: 125cc
+2011-05-13 TBD | Practice
+2011-05-14 TBD | Qualifying
+2011-05-15 TBD | Race | Winner: Maverick Viñales | Team: Aprilia
+
+Round 5 | File:Flag of Catalonia.svg | Circuit de Catalunya | Montmeló | Country: ES | Official: 23x15px|border |alt=Catalonia|link=Catalonia | Class: 125cc
+2011-06-03 TBD | Practice
+2011-06-04 TBD | Qualifying
+2011-06-05 TBD | Race | Winner: Nicolás Terol | Team: Aprilia
+
+Round 6 | File:Flag of the United Kingdom.svg | Silverstone Circuit | Silverstone | Country: GB | Official: 23x15px|border |alt=United Kingdom|link=United Kingdom | Class: 125cc
+2011-06-10 TBD | Practice
+2011-06-11 TBD | Qualifying
+2011-06-12 TBD | Race | Winner: Jonas Folger | Team: Aprilia
+
+Round 7 | File:Flag of the Netherlands.svg | TT Circuit Assen | Assen | Country: NL | Official: 23x15px|border |alt=Netherlands|link=Netherlands | Class: 125cc
+2011-06-23 TBD | Practice
+2011-06-24 TBD | Qualifying
+2011-06-25 TBD | Race | Winner: Maverick Viñales | Team: Aprilia
+
+Round 8 | File:Flag of Italy.svg | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: 23x15px|border |alt=Italy|link=Italy | Class: 125cc
+2011-07-01 TBD | Practice
+2011-07-02 TBD | Qualifying
+2011-07-03 TBD | Race | Winner: Nicolás Terol | Team: Aprilia
+
+Round 9 | File:Flag of Germany.svg | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: 23x15px|border |alt=Germany|link=Germany | Class: 125cc
+2011-07-15 TBD | Practice
+2011-07-16 TBD | Qualifying
+2011-07-17 TBD | Race | Winner: Héctor Faubel | Team: Aprilia
+
+Round 10 | File:Flag of the Czech Republic.svg | Brno Circuit | Brno | Country: CZ | Official: 23x15px|border |alt=Czech Republic|link=Czech Republic | Class: 125cc
+2011-08-12 TBD | Practice
+2011-08-13 TBD | Qualifying
+2011-08-14 TBD | Race | Winner: Sandro Cortese | Team: Aprilia
+
+Round 11 | File:Flag of Indianapolis.svg | Indianapolis Motor Speedway | Speedway | Country: US | Official: 23x15px|border |alt=Indianapolis|link=Indianapolis | Class: 125cc
+2011-08-26 TBD | Practice
+2011-08-27 TBD | Qualifying
+2011-08-28 TBD | Race | Winner: Nicolás Terol | Team: Aprilia
+
+Round 12 | File:Flag of San Marino.svg | Misano World Circuit | Misano Adriatico | Country: IT | Official: 23x15px|border |alt=San Marino|link=San Marino | Class: 125cc
+2011-09-02 TBD | Practice
+2011-09-03 TBD | Qualifying
+2011-09-04 TBD | Race | Winner: Nicolás Terol | Team: Aprilia
+
+Round 13 | File:Flag of Aragon.svg | MotorLand Aragón | Alcañiz | Country: ES | Official: 23x15px|border |alt=Aragon|link=Aragon | Class: 125cc
+2011-09-16 TBD | Practice
+2011-09-17 TBD | Qualifying
+2011-09-18 TBD | Race | Winner: Nicolás Terol | Team: Aprilia
+
+Round 14 | File:Flag of Japan.svg | Twin Ring Motegi | Motegi | Country: JP | Official: 23x15px|border |alt=Japan|link=Japan | Class: 125cc
+2011-09-30 TBD | Practice
+2011-10-01 TBD | Qualifying
+2011-10-02 TBD | Race | Winner: Johann Zarco | Team: Derbi
+
+Round 15 | File:Flag of Australia (converted).svg | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: 23x15px|border |alt=Australia|link=Australia | Class: 125cc
+2011-10-14 TBD | Practice
+2011-10-15 TBD | Qualifying
+2011-10-16 TBD | Race | Winner: Sandro Cortese | Team: Aprilia
+
+Round 16 | File:Flag of Malaysia.svg | Sepang International Circuit | Sepang | Country: MY | Official: 23x15px|border |alt=Malaysia|link=Malaysia | Class: 125cc
+2011-10-21 TBD | Practice
+2011-10-22 TBD | Qualifying
+2011-10-23 TBD | Race | Winner: Maverick Viñales | Team: Aprilia
+
+Round 17 | File:Bandera de la Comunidad Valenciana (2x3).svg | Circuit Ricardo Tormo | Cheste | Country: ES | Official: 23x15px|border |alt=Valencian Community|link=Valencian Community | Class: 125cc
+2011-11-04 TBD | Practice
+2011-11-05 TBD | Qualifying
+2011-11-06 TBD | Race | Winner: Maverick Viñales | Team: Aprilia

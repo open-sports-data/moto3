@@ -1,0 +1,49 @@
+# 1976 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Austrian Grand Prix | Salzburgring | Koppl | Country: AT | Official: Austrian Grand Prix | Class: 125cc
+1976-04-30 TBD | Practice
+1976-05-01 TBD | Qualifying
+1976-05-02 TBD | Race | Winner: Pier Paolo Bianchi | Team: Morbidelli
+
+Round 2 | Nations Grand Prix | Mugello Circuit | Scarperia | Country: IT | Official: Nations Grand Prix | Class: 125cc
+1976-05-14 TBD | Practice
+1976-05-15 TBD | Qualifying
+1976-05-16 TBD | Race | Winner: Pier Paolo Bianchi | Team: Morbidelli
+
+Round 3 | Yugoslavian Grand Prix | Opatija Circuit | Opatija | Country: YU | Official: Yugoslavian Grand Prix | Class: 125cc
+1976-05-21 TBD | Practice
+1976-05-22 TBD | Qualifying
+1976-05-23 TBD | Race | Winner: Pier Paolo Bianchi | Team: Morbidelli
+
+Round 4 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT | Class: 125cc
+1976-06-24 TBD | Practice
+1976-06-25 TBD | Qualifying
+1976-06-26 TBD | Race | Winner: Pier Paolo Bianchi | Team: Morbidelli
+
+Round 5 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Spa | Country: BE | Official: Belgian Grand Prix | Class: 125cc
+1976-07-02 TBD | Practice
+1976-07-03 TBD | Qualifying
+1976-07-04 TBD | Race | Winner: Angel Nieto | Team: Bultaco
+
+Round 6 | Swedish Grand Prix | Anderstorp | Anderstorp | Country: SE | Official: Swedish Grand Prix | Class: 125cc
+1976-07-23 TBD | Practice
+1976-07-24 TBD | Qualifying
+1976-07-25 TBD | Race | Winner: Pier Paolo Bianchi | Team: Morbidelli
+
+Round 7 | Finnish Grand Prix | Imatra Circuit | Imatra | Country: FI | Official: Finnish Grand Prix | Class: 125cc
+1976-07-30 TBD | Practice
+1976-07-31 TBD | Qualifying
+1976-08-01 TBD | Race | Winner: Pier Paolo Bianchi | Team: Morbidelli
+
+Round 8 | German Grand Prix | Nürburgring Nordschleife | Nürburg | Country: DE | Official: German Grand Prix | Class: 125cc
+1976-08-27 TBD | Practice
+1976-08-28 TBD | Qualifying
+1976-08-29 TBD | Race | Winner: Anton Mang | Team: Morbidelli
+
+Round 9 | Spanish Grand Prix | Montjuïc Circuit | Barcelona | Country: ES | Official: Spanish Grand Prix | Class: 125cc
+1976-09-17 TBD | Practice
+1976-09-18 TBD | Qualifying
+1976-09-19 TBD | Race | Winner: Pier Paolo Bianchi | Team: Morbidelli

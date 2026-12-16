@@ -1,0 +1,180 @@
+# 2027 Moto3 World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Thailand Grand Prix | Buriram International Circuit | Buriram | Country: TH | Official: Grand Prix of Thailand | Class: Moto3
+2027-03-05 TBD | Free Practice 1
+2027-03-05 TBD | Practice
+2027-03-06 TBD | Free Practice 2
+2027-03-06 TBD | Qualifying 1
+2027-03-06 TBD | Qualifying 2
+2027-03-07 05:00 UTC | Race
+
+Round 2 | Qatar Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Grand Prix of Qatar | Class: Moto3
+2027-03-12 TBD | Free Practice 1
+2027-03-12 TBD | Practice
+2027-03-13 TBD | Free Practice 2
+2027-03-13 TBD | Qualifying 1
+2027-03-13 TBD | Qualifying 2
+2027-03-14 TBD | Race
+
+Round 3 | Brazilian Grand Prix | Autódromo Internacional Ayrton Senna | Goiânia | Country: BR | Official: Grand Prix of Brazil | Class: Moto3
+2027-04-02 TBD | Free Practice 1
+2027-04-02 TBD | Practice
+2027-04-03 TBD | Free Practice 2
+2027-04-03 TBD | Qualifying 1
+2027-04-03 TBD | Qualifying 2
+2027-04-04 TBD | Race
+
+Round 4 | Argentine Grand Prix | Autódromo Oscar Alfredo Gálvez | Buenos Aires | Country: AR | Official: Grand Prix of Argentina | Class: Moto3
+2027-04-09 TBD | Free Practice 1
+2027-04-09 TBD | Practice
+2027-04-10 TBD | Free Practice 2
+2027-04-10 TBD | Qualifying 1
+2027-04-10 TBD | Qualifying 2
+2027-04-11 TBD | Race
+
+Round 5 | United States Grand Prix | Circuit of the Americas | Austin | Country: US | Official: Grand Prix of the United States | Class: Moto3
+2027-04-23 TBD | Free Practice 1
+2027-04-23 TBD | Practice
+2027-04-24 TBD | Free Practice 2
+2027-04-24 TBD | Qualifying 1
+2027-04-24 TBD | Qualifying 2
+2027-04-25 TBD | Race
+
+Round 6 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Grand Prix of Spain | Class: Moto3
+2027-05-07 TBD | Free Practice 1
+2027-05-07 TBD | Practice
+2027-05-08 TBD | Free Practice 2
+2027-05-08 TBD | Qualifying 1
+2027-05-08 TBD | Qualifying 2
+2027-05-09 TBD | Race
+
+Round 7 | French Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Grand Prix of France | Class: Moto3
+2027-05-14 TBD | Free Practice 1
+2027-05-14 TBD | Practice
+2027-05-15 TBD | Free Practice 2
+2027-05-15 TBD | Qualifying 1
+2027-05-15 TBD | Qualifying 2
+2027-05-16 TBD | Race
+
+Round 8 | Italian Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Grand Prix of Italy | Class: Moto3
+2027-05-28 TBD | Free Practice 1
+2027-05-28 TBD | Practice
+2027-05-29 TBD | Free Practice 2
+2027-05-29 TBD | Qualifying 1
+2027-05-29 TBD | Qualifying 2
+2027-05-30 TBD | Race
+
+Round 9 | Catalan Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Grand Prix of Catalonia | Class: Moto3
+2027-06-11 TBD | Free Practice 1
+2027-06-11 TBD | Practice
+2027-06-12 TBD | Free Practice 2
+2027-06-12 TBD | Qualifying 1
+2027-06-12 TBD | Qualifying 2
+2027-06-13 TBD | Race
+
+Round 10 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Grand Prix of the Netherlands | Class: Moto3
+2027-06-25 TBD | Free Practice 1
+2027-06-25 TBD | Practice
+2027-06-26 TBD | Free Practice 2
+2027-06-26 TBD | Qualifying 1
+2027-06-26 TBD | Qualifying 2
+2027-06-27 TBD | Race
+
+Round 11 | German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: Grand Prix of Germany | Class: Moto3
+2027-07-09 TBD | Free Practice 1
+2027-07-09 TBD | Practice
+2027-07-10 TBD | Free Practice 2
+2027-07-10 TBD | Qualifying 1
+2027-07-10 TBD | Qualifying 2
+2027-07-11 TBD | Race
+
+Round 12 | Czech Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Grand Prix of Czechia | Class: Moto3
+2027-07-16 TBD | Free Practice 1
+2027-07-16 TBD | Practice
+2027-07-17 TBD | Free Practice 2
+2027-07-17 TBD | Qualifying 1
+2027-07-17 TBD | Qualifying 2
+2027-07-18 TBD | Race
+
+Round 13 | British Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: Grand Prix of Great Britain | Class: Moto3
+2027-08-13 TBD | Free Practice 1
+2027-08-13 TBD | Practice
+2027-08-14 TBD | Free Practice 2
+2027-08-14 TBD | Qualifying 1
+2027-08-14 TBD | Qualifying 2
+2027-08-15 TBD | Race
+
+Round 14 | Austrian Grand Prix | Red Bull Ring | Spielberg | Country: AT | Official: Grand Prix of Austria | Class: Moto3
+2027-08-27 TBD | Free Practice 1
+2027-08-27 TBD | Practice
+2027-08-28 TBD | Free Practice 2
+2027-08-28 TBD | Qualifying 1
+2027-08-28 TBD | Qualifying 2
+2027-08-29 TBD | Race
+
+Round 15 | San Marino and Rimini Riviera Grand Prix | Misano World Circuit | Misano Adriatico | Country: SM | Official: Grand Prix of San Marino and the Rimini Riviera | Class: Moto3
+2027-09-10 TBD | Free Practice 1
+2027-09-10 TBD | Practice
+2027-09-11 TBD | Free Practice 2
+2027-09-11 TBD | Qualifying 1
+2027-09-11 TBD | Qualifying 2
+2027-09-12 TBD | Race
+
+Round 16 | Aragon Grand Prix | MotorLand Aragón | Alcañiz | Country: None | Official: Grand Prix of Aragon | Class: Moto3
+2027-09-17 TBD | Free Practice 1
+2027-09-17 TBD | Practice
+2027-09-18 TBD | Free Practice 2
+2027-09-18 TBD | Qualifying 1
+2027-09-18 TBD | Qualifying 2
+2027-09-19 TBD | Race
+
+Round 17 | Portuguese Grand Prix | Autódromo Internacional do Algarve | Portimão | Country: PT | Official: Grand Prix of Portugal | Class: Moto3
+2027-10-01 TBD | Free Practice 1
+2027-10-01 TBD | Practice
+2027-10-02 TBD | Free Practice 2
+2027-10-02 TBD | Qualifying 1
+2027-10-02 TBD | Qualifying 2
+2027-10-03 TBD | Race
+
+Round 18 | Japanese Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Grand Prix of Japan | Class: Moto3
+2027-10-15 TBD | Free Practice 1
+2027-10-15 TBD | Practice
+2027-10-16 TBD | Free Practice 2
+2027-10-16 TBD | Qualifying 1
+2027-10-16 TBD | Qualifying 2
+2027-10-17 TBD | Race
+
+Round 19 | Malaysian Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Grand Prix of Malaysia | Class: Moto3
+2027-10-22 TBD | Free Practice 1
+2027-10-22 TBD | Practice
+2027-10-23 TBD | Free Practice 2
+2027-10-23 TBD | Qualifying 1
+2027-10-23 TBD | Qualifying 2
+2027-10-24 TBD | Race
+
+Round 20 | Indonesian Grand Prix | Mandalika International Street Circuit | Mandalika | Country: ID | Official: Grand Prix of Indonesia | Class: Moto3
+2027-10-29 TBD | Free Practice 1
+2027-10-29 TBD | Practice
+2027-10-30 TBD | Free Practice 2
+2027-10-30 TBD | Qualifying 1
+2027-10-30 TBD | Qualifying 2
+2027-10-31 TBD | Race
+
+Round 21 | Australian Grand Prix | Adelaide Street Circuit | Adelaide | Country: AU | Official: Red Bull Grand Prix of Australia | Class: Moto3
+2027-11-12 TBD | Free Practice 1
+2027-11-12 TBD | Practice
+2027-11-13 TBD | Free Practice 2
+2027-11-13 TBD | Qualifying 1
+2027-11-13 TBD | Qualifying 2
+2027-11-14 TBD | Race
+
+Round 22 | Valencian Grand Prix | Circuit Ricardo Tormo | Valencia | Country: ES | Official: Grand Prix of Valencia | Class: Moto3
+2027-11-26 TBD | Free Practice 1
+2027-11-26 TBD | Practice
+2027-11-27 TBD | Free Practice 2
+2027-11-27 TBD | Qualifying 1
+2027-11-27 TBD | Qualifying 2
+2027-11-28 TBD | Race

@@ -1,0 +1,425 @@
+{
+  "competition": "Moto3",
+  "season": 1987,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Marlboro Gran Premio de España",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1987-04-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1987-04-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1987-04-26",
+          "time": null,
+          "result": {
+            "winner": "Fausto Gresini",
+            "team": "Garelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Fausto Gresini",
+        "team": "Garelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "country": "DE",
+      "official_name": "Großer Preis von Deutschland",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1987-05-15",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1987-05-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1987-05-17",
+          "time": null,
+          "result": {
+            "winner": "Fausto Gresini",
+            "team": "Garelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Fausto Gresini",
+        "team": "Garelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "country": "IT",
+      "official_name": "Gran Premio delle Nazioni",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1987-05-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1987-05-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1987-05-24",
+          "time": null,
+          "result": {
+            "winner": "Fausto Gresini",
+            "team": "Garelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Fausto Gresini",
+        "team": "Garelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Salzburgring",
+      "location": "Koppl",
+      "country": "AT",
+      "official_name": "Großer Preis von Österreich",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1987-06-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1987-06-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1987-06-07",
+          "time": null,
+          "result": {
+            "winner": "Fausto Gresini",
+            "team": "Garelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Fausto Gresini",
+        "team": "Garelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1987-06-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1987-06-26",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1987-06-27",
+          "time": null,
+          "result": {
+            "winner": "Fausto Gresini",
+            "team": "Garelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Fausto Gresini",
+        "team": "Garelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Le Mans Bugatti",
+      "location": "Le Mans",
+      "country": "FR",
+      "official_name": "Grand Prix de France",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1987-07-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1987-07-18",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1987-07-19",
+          "time": null,
+          "result": {
+            "winner": "Fausto Gresini",
+            "team": "Garelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Fausto Gresini",
+        "team": "Garelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Donington Park",
+      "location": "Castle Donington",
+      "country": "GB",
+      "official_name": "Shell Oils British Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1987-07-31",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1987-08-01",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1987-08-02",
+          "time": null,
+          "result": {
+            "winner": "Fausto Gresini",
+            "team": "Garelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Fausto Gresini",
+        "team": "Garelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Swedish Grand Prix",
+      "circuit": "Anderstorp",
+      "location": "Anderstorp",
+      "country": "SE",
+      "official_name": "Swedish TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1987-08-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1987-08-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1987-08-09",
+          "time": null,
+          "result": {
+            "winner": "Fausto Gresini",
+            "team": "Garelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Fausto Gresini",
+        "team": "Garelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "Czechoslovak Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CS",
+      "official_name": "Grand Prix ČSSR-Brno",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1987-08-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1987-08-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1987-08-23",
+          "time": null,
+          "result": {
+            "winner": "Fausto Gresini",
+            "team": "Garelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Fausto Gresini",
+        "team": "Garelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "San Marino Grand Prix",
+      "circuit": "Misano World Circuit",
+      "location": "Misano Adriatico",
+      "country": "SM",
+      "official_name": "Grand Prix San Marino",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1987-08-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1987-08-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1987-08-30",
+          "time": null,
+          "result": {
+            "winner": "Fausto Gresini",
+            "team": "Garelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Fausto Gresini",
+        "team": "Garelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Portuguese Grand Prix",
+      "circuit": "Circuito Permanente del Jarama",
+      "location": "San Sebastián de los Reyes",
+      "country": "PT",
+      "official_name": "Gran Premio Marlboro de Portugal",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1987-09-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1987-09-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1987-09-13",
+          "time": null,
+          "result": {
+            "winner": "Paolo Casoli",
+            "team": "AGV"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Paolo Casoli",
+        "team": "AGV"
+      },
+      "sprint_result": null
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "season": 1959,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1959_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Isle of Man TT",
+      "date": "1959-06-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tarquinio Provini",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "MZ"
+            },
+            {
+              "pos": 3,
+              "driver": "Mike Hailwood",
+              "team": "Ducati"
+            },
+            {
+              "pos": 4,
+              "driver": "Horst Fügner",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Naomi Taniguchi",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "German Grand Prix",
+      "date": "1959-06-14",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Tarquinio Provini",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Mike Hailwood",
+              "team": "Ducati"
+            },
+            {
+              "pos": 4,
+              "driver": "Francesco Villa",
+              "team": "Ducati"
+            },
+            {
+              "pos": 5,
+              "driver": "Bruno Spaggiari",
+              "team": "Ducati"
+            },
+            {
+              "pos": 6,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Dutch TT",
+      "date": "1959-06-27",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Bruno Spaggiari",
+              "team": "Ducati"
+            },
+            {
+              "pos": 3,
+              "driver": "Mike Hailwood",
+              "team": "Ducati"
+            },
+            {
+              "pos": 4,
+              "driver": "Horst Fügner",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Derek Minter",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Ken Kavanagh",
+              "team": "Ducati"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Belgian Grand Prix",
+      "date": "1959-07-05",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Tarquinio Provini",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Taveri",
+              "team": "Ducati"
+            },
+            {
+              "pos": 4,
+              "driver": "Derek Minter",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Ken Kavanagh",
+              "team": "Ducati"
+            },
+            {
+              "pos": 6,
+              "driver": "Karl Kronmüller",
+              "team": "Ducati"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Swedish Grand Prix",
+      "date": "1959-07-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tarquinio Provini",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Werner Musiol",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Mike Hailwood",
+              "team": "Ducati"
+            },
+            {
+              "pos": 5,
+              "driver": "Ken Kavanagh",
+              "team": "Ducati"
+            },
+            {
+              "pos": 6,
+              "driver": "Ulf Svensson",
+              "team": "Ducati"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Ulster Grand Prix",
+      "date": "1959-08-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mike Hailwood",
+              "team": "Ducati"
+            },
+            {
+              "pos": 2,
+              "driver": "Gary Hocking",
+              "team": "MZ"
+            },
+            {
+              "pos": 3,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Ken Kavanagh",
+              "team": "Ducati"
+            },
+            {
+              "pos": 5,
+              "driver": "Alberto Pagani",
+              "team": "Ducati"
+            },
+            {
+              "pos": 6,
+              "driver": "Arthur Wheeler",
+              "team": "Ducati"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1959-09-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            },
+            {
+              "pos": 2,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Taveri",
+              "team": "Ducati"
+            },
+            {
+              "pos": 4,
+              "driver": "Derek Minter",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Tarquinio Provini",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Gary Hocking",
+              "team": "MV Agusta"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta",
+              "points": 30
+            },
+            {
+              "pos": 2,
+              "driver": "Tarquinio Provini",
+              "team": "MV Agusta",
+              "points": 28
+            },
+            {
+              "pos": 3,
+              "driver": "Mike Hailwood",
+              "team": "Ducati",
+              "points": 20
+            },
+            {
+              "pos": 4,
+              "driver": "Luigi Taveri",
+              "team": "MZ",
+              "points": 14
+            },
+            {
+              "pos": 5,
+              "driver": "Ernst Degner",
+              "team": "MZ",
+              "points": 13
+            },
+            {
+              "pos": 6,
+              "driver": "Bruno Spaggiari",
+              "team": "Ducati",
+              "points": 8
+            },
+            {
+              "pos": 7,
+              "driver": "Derek Minter",
+              "team": "MZ",
+              "points": 8
+            },
+            {
+              "pos": 8,
+              "driver": "Ken Kavanagh",
+              "team": "Ducati",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gary Hocking",
+              "team": "MZ",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Horst Fügner",
+              "team": "MZ",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Werner Musiol",
+              "team": "MZ",
+              "points": 4
+            },
+            {
+              "pos": 12,
+              "driver": "Francesco Villa",
+              "team": "Ducati",
+              "points": 3
+            },
+            {
+              "pos": 13,
+              "driver": "Alberto Pagani",
+              "team": "Ducati",
+              "points": 2
+            },
+            {
+              "pos": 14,
+              "driver": "Naomi Taniguchi",
+              "team": "Honda",
+              "points": 1
+            },
+            {
+              "pos": 14,
+              "driver": "Karl Kronmüller",
+              "team": "Ducati",
+              "points": 1
+            },
+            {
+              "pos": 14,
+              "driver": "Ulf Svensson",
+              "team": "Ducati",
+              "points": 1
+            },
+            {
+              "pos": 14,
+              "driver": "Arthur Wheeler",
+              "team": "Ducati",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

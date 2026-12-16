@@ -1,0 +1,277 @@
+{
+  "season": 1951,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1951_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1951-04-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Guido Leoni",
+              "team": "Mondial"
+            },
+            {
+              "pos": 2,
+              "driver": "Carlo Ubbiali",
+              "team": "Mondial"
+            },
+            {
+              "pos": 3,
+              "driver": "Vittorio Zanzi",
+              "team": "Morini"
+            },
+            {
+              "pos": 4,
+              "driver": "Raffaele Alberti",
+              "team": "Mondial"
+            },
+            {
+              "pos": 5,
+              "driver": "Juan Bultó",
+              "team": "Montesa"
+            },
+            {
+              "pos": 6,
+              "driver": "José Antonio Elizalde",
+              "team": "Mondial"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Isle of Man TT",
+      "date": "1951-06-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Cromie McCandless",
+              "team": "Mondial"
+            },
+            {
+              "pos": 2,
+              "driver": "Carlo Ubbiali",
+              "team": "Mondial"
+            },
+            {
+              "pos": 3,
+              "driver": "Gianni Leoni",
+              "team": "Mondial"
+            },
+            {
+              "pos": 4,
+              "driver": "Nello Pagani",
+              "team": "Mondial"
+            },
+            {
+              "pos": 5,
+              "driver": "Juan Bultó",
+              "team": "Montesa"
+            },
+            {
+              "pos": 6,
+              "driver": "José Maria Llobet",
+              "team": "Montesa"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Dutch TT",
+      "date": "1951-07-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Gianni Leoni",
+              "team": "Mondial"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Zinzani",
+              "team": "Morini"
+            },
+            {
+              "pos": 3,
+              "driver": "Leslie Graham",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Vittorio Zanzi",
+              "team": "Morini"
+            },
+            {
+              "pos": 5,
+              "driver": "Franco Bertoni",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Emilio Mendogni",
+              "team": "Morini"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1951-09-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "Mondial"
+            },
+            {
+              "pos": 2,
+              "driver": "Romolo Ferri",
+              "team": "Mondial"
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Zinzani",
+              "team": "Morini"
+            },
+            {
+              "pos": 4,
+              "driver": "Cromie McCandless",
+              "team": "Mondial"
+            },
+            {
+              "pos": 5,
+              "driver": "Otello Spadoni",
+              "team": "Mondial"
+            },
+            {
+              "pos": 6,
+              "driver": "Giuseppe Matucci",
+              "team": "MV Agusta"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "Mondial",
+              "points": 20
+            },
+            {
+              "pos": 2,
+              "driver": "Gianni Leoni",
+              "team": "Mondial",
+              "points": 12
+            },
+            {
+              "pos": 3,
+              "driver": "Cromie McCandless",
+              "team": "Mondial",
+              "points": 11
+            },
+            {
+              "pos": 4,
+              "driver": "Luigi Zinzani",
+              "team": "Morini",
+              "points": 10
+            },
+            {
+              "pos": 5,
+              "driver": "Guido Leoni",
+              "team": "Mondial",
+              "points": 8
+            },
+            {
+              "pos": 6,
+              "driver": "Vittorio Zanzi",
+              "team": "Morini",
+              "points": 7
+            },
+            {
+              "pos": 7,
+              "driver": "Romolo Ferri",
+              "team": "Mondial",
+              "points": 6
+            },
+            {
+              "pos": 8,
+              "driver": "Leslie Graham",
+              "team": "MV Agusta",
+              "points": 4
+            },
+            {
+              "pos": 9,
+              "driver": "Juan Bultó",
+              "team": "Montesa",
+              "points": 4
+            },
+            {
+              "pos": 10,
+              "driver": "Raffaele Alberti",
+              "team": "Mondial",
+              "points": 3
+            },
+            {
+              "pos": 10,
+              "driver": "Nello Pagani",
+              "team": "Mondial",
+              "points": 3
+            },
+            {
+              "pos": 12,
+              "driver": "Franco Bertoni",
+              "team": "MV Agusta",
+              "points": 2
+            },
+            {
+              "pos": 12,
+              "driver": "Otello Spadoni",
+              "team": "Mondial",
+              "points": 2
+            },
+            {
+              "pos": 14,
+              "driver": "José Antonio Elizalde",
+              "team": "Mondial",
+              "points": 1
+            },
+            {
+              "pos": 14,
+              "driver": "José Maria Llobet",
+              "team": "Montesa",
+              "points": 1
+            },
+            {
+              "pos": 14,
+              "driver": "Emilio Mendogni",
+              "team": "Morini",
+              "points": 1
+            },
+            {
+              "pos": 14,
+              "driver": "Giuseppe Matucci",
+              "team": "MV Agusta",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

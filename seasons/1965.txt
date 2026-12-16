@@ -1,0 +1,64 @@
+# 1965 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | United States Grand Prix | Daytona Speedway | Daytona Beach | Country: US | Official: United States Grand Prix | Class: 125cc
+1965-03-19 TBD | Practice
+1965-03-20 TBD | Qualifying
+1965-03-21 TBD | Race | Winner: Hugh Anderson | Team: Suzuki
+
+Round 2 | West German Grand Prix | Nürburgring Sudschleife | Nürburg | Country: DE | Official: West German Grand Prix | Class: 125cc
+1965-04-23 TBD | Practice
+1965-04-24 TBD | Qualifying
+1965-04-25 TBD | Race | Winner: Hugh Anderson | Team: Suzuki
+
+Round 3 | Spanish Grand Prix | Montjuïc Circuit | Barcelona | Country: ES | Official: Spanish Grand Prix | Class: 125cc
+1965-05-07 TBD | Practice
+1965-05-08 TBD | Qualifying
+1965-05-09 TBD | Race | Winner: Hugh Anderson | Team: Suzuki
+
+Round 4 | French Grand Prix | Rouen-Les-Essarts | Orival | Country: FR | Official: French Grand Prix | Class: 125cc
+1965-05-13 TBD | Practice
+1965-05-14 TBD | Qualifying
+1965-05-15 TBD | Race | Winner: Hugh Anderson | Team: Suzuki
+
+Round 5 | Isle of Man TT | Snaefell Mountain Course | Douglas | Country: IM | Official: Isle of Man TT | Class: 125cc
+1965-06-12 TBD | Practice
+1965-06-13 TBD | Qualifying
+1965-06-14 TBD | Race | Winner: Phil Read | Team: Yamaha
+
+Round 6 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT | Class: 125cc
+1965-06-24 TBD | Practice
+1965-06-25 TBD | Qualifying
+1965-06-26 TBD | Race | Winner: Michelle Duff | Team: Yamaha
+
+Round 7 | East German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: East German Grand Prix | Class: 125cc
+1965-07-16 TBD | Practice
+1965-07-17 TBD | Qualifying
+1965-07-18 TBD | Race | Winner: Frank Perris | Team: Suzuki
+
+Round 8 | Czechoslovak Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Czechoslovak Grand Prix | Class: 125cc
+1965-07-23 TBD | Practice
+1965-07-24 TBD | Qualifying
+1965-07-25 TBD | Race | Winner: Frank Perris | Team: Suzuki
+
+Round 9 | Ulster Grand Prix | Dundrod Circuit | Lisburn | Country: GB | Official: Ulster Grand Prix | Class: 125cc
+1965-08-05 TBD | Practice
+1965-08-06 TBD | Qualifying
+1965-08-07 TBD | Race | Winner: Ernst Degner | Team: Suzuki
+
+Round 10 | Finnish Grand Prix | Imatra Circuit | Imatra | Country: FI | Official: Finnish Grand Prix | Class: 125cc
+1965-08-20 TBD | Practice
+1965-08-21 TBD | Qualifying
+1965-08-22 TBD | Race | Winner: Hugh Anderson | Team: Suzuki
+
+Round 11 | Nations Grand Prix | Autodromo Nazionale di Monza | Monza | Country: IT | Official: Nations Grand Prix | Class: 125cc
+1965-09-03 TBD | Practice
+1965-09-04 TBD | Qualifying
+1965-09-05 TBD | Race | Winner: Hugh Anderson | Team: Suzuki
+
+Round 12 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Country: JP | Official: Japanese Grand Prix | Class: 125cc
+1965-10-22 TBD | Practice
+1965-10-23 TBD | Qualifying
+1965-10-24 TBD | Race | Winner: Hugh Anderson | Team: Suzuki

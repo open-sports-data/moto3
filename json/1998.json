@@ -1,0 +1,539 @@
+{
+  "competition": "Moto3",
+  "season": 1998,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "country": "JP",
+      "official_name": "Marlboro Grand Prix of Japan",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1998-04-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1998-04-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-04-05",
+          "time": null,
+          "result": {
+            "winner": "Kazuto Sakata",
+            "team": "UGT 3000"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kazuto Sakata",
+        "team": "UGT 3000"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Johor Circuit",
+      "location": "Pasir Gudang",
+      "country": "MY",
+      "official_name": "Marlboro Malaysian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1998-04-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1998-04-18",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-04-19",
+          "time": null,
+          "result": {
+            "winner": "Noboru Ueda",
+            "team": "Givi Honda LCR"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Noboru Ueda",
+        "team": "Givi Honda LCR"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Gran Premio Marlboro de España",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1998-05-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1998-05-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-05-03",
+          "time": null,
+          "result": {
+            "winner": "Kazuto Sakata",
+            "team": "UGT 3000"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kazuto Sakata",
+        "team": "UGT 3000"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Mugello Circuit",
+      "location": "Scarperia e San Piero",
+      "country": "IT",
+      "official_name": "Gran Premio Q8 d'Italia",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1998-05-15",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1998-05-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-05-17",
+          "time": null,
+          "result": {
+            "winner": "Tomomi Manako",
+            "team": "Team UGT 3000"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Tomomi Manako",
+        "team": "Team UGT 3000"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit Paul Ricard",
+      "location": "Le Castellet",
+      "country": "FR",
+      "official_name": "Grand Prix de France",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1998-05-29",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1998-05-30",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-05-31",
+          "time": null,
+          "result": {
+            "winner": "Kazuto Sakata",
+            "team": "UGT 3000"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kazuto Sakata",
+        "team": "UGT 3000"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Madrid Grand Prix",
+      "circuit": "Circuito Permanente del Jarama",
+      "location": "San Sebastián de los Reyes",
+      "country": "ES",
+      "official_name": "Gran Premio Comunidad de Madrid",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1998-06-12",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1998-06-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-06-14",
+          "time": null,
+          "result": {
+            "winner": "Lucio Cecchinello",
+            "team": "Givi Honda LCR"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Lucio Cecchinello",
+        "team": "Givi Honda LCR"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Rizla Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1998-06-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1998-06-26",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-06-27",
+          "time": null,
+          "result": {
+            "winner": "Marco Melandri",
+            "team": "Benetton Matteoni OXS Matteoni"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Marco Melandri",
+        "team": "Benetton Matteoni OXS Matteoni"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Donington Park",
+      "location": "Castle Donington",
+      "country": "GB",
+      "official_name": "British Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1998-07-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1998-07-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-07-05",
+          "time": null,
+          "result": {
+            "winner": "Kazuto Sakata",
+            "team": "UGT 3000"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kazuto Sakata",
+        "team": "UGT 3000"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Sachsenring",
+      "location": "Hohenstein-Ernstthal",
+      "country": "DE",
+      "official_name": "Polini Motorrad Grand Prix Deutschland",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1998-07-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1998-07-18",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-07-19",
+          "time": null,
+          "result": {
+            "winner": "Tomomi Manako",
+            "team": "Team UGT 3000"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Tomomi Manako",
+        "team": "Team UGT 3000"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Czech Republic Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CZ",
+      "official_name": "Grand Prix České republiky",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1998-08-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1998-08-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-08-23",
+          "time": null,
+          "result": {
+            "winner": "Marco Melandri",
+            "team": "Benetton Matteoni OXS Matteoni"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Marco Melandri",
+        "team": "Benetton Matteoni OXS Matteoni"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "City of Imola Grand Prix",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "Imola",
+      "country": "IT",
+      "official_name": "Gran Premio Cirio Città di Imola",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1998-09-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1998-09-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-09-06",
+          "time": null,
+          "result": {
+            "winner": "Tomomi Manako",
+            "team": "Team UGT 3000"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Tomomi Manako",
+        "team": "Team UGT 3000"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Catalan Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "Grand Prix Marlboro de Catalunya",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1998-09-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1998-09-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-09-20",
+          "time": null,
+          "result": {
+            "winner": "Tomomi Manako",
+            "team": "Team UGT 3000"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Tomomi Manako",
+        "team": "Team UGT 3000"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Phillip Island Grand Prix Circuit",
+      "location": "Ventnor",
+      "country": "AU",
+      "official_name": "Qantas Australian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1998-10-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1998-10-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-10-04",
+          "time": null,
+          "result": {
+            "winner": "Masao Azuma",
+            "team": "Mac Motors Liegeois Competicion"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Masao Azuma",
+        "team": "Mac Motors Liegeois Competicion"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 14,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autódromo Oscar Alfredo Gálvez",
+      "location": "Buenos Aires",
+      "country": "AR",
+      "official_name": "Gran Premio Marlboro de Argentina",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1998-10-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1998-10-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-10-25",
+          "time": null,
+          "result": {
+            "winner": "Tomomi Manako",
+            "team": "Team UGT 3000"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Tomomi Manako",
+        "team": "Team UGT 3000"
+      },
+      "sprint_result": null
+    }
+  ]
+}

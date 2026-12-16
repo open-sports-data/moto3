@@ -1,0 +1,547 @@
+{
+  "season": 1966,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1966_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1966-05-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Ralph Bryans",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 5,
+              "driver": "Francesco Villa",
+              "team": "Montesa"
+            },
+            {
+              "pos": 6,
+              "driver": "José Medrano",
+              "team": "Bultaco"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "West German Grand Prix",
+      "date": "1966-05-22",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Ralph Bryans",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Hans-Georg Anscheidt",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 6,
+              "driver": "Herbert Mann",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Dutch TT",
+      "date": "1966-06-25",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Akiyasu Motohashi",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 6,
+              "driver": "Mike Duff",
+              "team": "Yamaha"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "East German Grand Prix",
+      "date": "1966-07-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Yoshimi Katayama",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 5,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 6,
+              "driver": "Ralph Bryans",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Czechoslovak Grand Prix",
+      "date": "1966-07-24",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Ralph Bryans",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 6,
+              "driver": "Friedhelm Kohlar",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Finnish Grand Prix",
+      "date": "1966-08-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Ralph Bryans",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Yoshimi Katayama",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 6,
+              "driver": "Hartmut Bischoff",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Ulster Grand Prix",
+      "date": "1966-08-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Ralph Bryans",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Tommy Robb",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 5,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 6,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Isle of Man TT",
+      "date": "1966-09-02",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Mike Duff",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 5,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 6,
+              "driver": "Mike Hailwood",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1966-09-11",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Ralph Bryans",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 5,
+              "driver": "Peter Williams",
+              "team": "EMC"
+            },
+            {
+              "pos": 6,
+              "driver": "Walter Scheimann",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "1966-10-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Yoshimi Katayama",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Mitsuo Itoh",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Akiyasu Motohashi",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 5,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 6,
+              "driver": "Yasuhara Yuzawa",
+              "team": "Yamaha"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda",
+              "points": 46
+            },
+            {
+              "pos": 2,
+              "driver": "Bill Ivy",
+              "team": "Yamaha",
+              "points": 40
+            },
+            {
+              "pos": 3,
+              "driver": "Ralph Bryans",
+              "team": "Honda",
+              "points": 32
+            },
+            {
+              "pos": 4,
+              "driver": "Phil Read",
+              "team": "Yamaha",
+              "points": 29
+            },
+            {
+              "pos": 5,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki",
+              "points": 15
+            },
+            {
+              "pos": 6,
+              "driver": "Yoshimi Katayama",
+              "team": "Suzuki",
+              "points": 14
+            },
+            {
+              "pos": 7,
+              "driver": "Frank Perris",
+              "team": "Suzuki",
+              "points": 10
+            },
+            {
+              "pos": 8,
+              "driver": "Akiyasu Motohashi",
+              "team": "Yamaha",
+              "points": 5
+            },
+            {
+              "pos": 9,
+              "driver": "Mitsuo Itoh",
+              "team": "Suzuki",
+              "points": 4
+            },
+            {
+              "pos": 10,
+              "driver": "Mike Duff",
+              "team": "Yamaha",
+              "points": 4
+            },
+            {
+              "pos": 11,
+              "driver": "Tommy Robb",
+              "team": "Yamaha",
+              "points": 3
+            },
+            {
+              "pos": 12,
+              "driver": "Francesco Villa",
+              "team": "Montesa",
+              "points": 2
+            },
+            {
+              "pos": 12,
+              "driver": "Hans-Georg Anscheidt",
+              "team": "Suzuki",
+              "points": 2
+            },
+            {
+              "pos": 12,
+              "driver": "Peter Williams",
+              "team": "EMC",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "José Medrano",
+              "team": "Bultaco",
+              "points": 1
+            },
+            {
+              "pos": 15,
+              "driver": "Herbert Mann",
+              "team": "MZ",
+              "points": 1
+            },
+            {
+              "pos": 15,
+              "driver": "Friedhelm Kohlar",
+              "team": "MZ",
+              "points": 1
+            },
+            {
+              "pos": 15,
+              "driver": "Hartmut Bischoff",
+              "team": "MZ",
+              "points": 1
+            },
+            {
+              "pos": 15,
+              "driver": "Mike Hailwood",
+              "team": "Honda",
+              "points": 1
+            },
+            {
+              "pos": 15,
+              "driver": "Walter Scheimann",
+              "team": "Honda",
+              "points": 1
+            },
+            {
+              "pos": 15,
+              "driver": "Yasuhara Yuzawa",
+              "team": "Yamaha",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

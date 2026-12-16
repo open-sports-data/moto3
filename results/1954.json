@@ -1,0 +1,392 @@
+{
+  "season": 1954,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1954_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Isle of Man TT",
+      "date": "1954-06-18",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Rupert Hollaus",
+              "team": "NSU"
+            },
+            {
+              "pos": 2,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Cecil Sandford",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Hans Baltisberger",
+              "team": "NSU"
+            },
+            {
+              "pos": 5,
+              "driver": "Ivor Lloyd",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Brian Purslow",
+              "team": "MV Agusta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Ulster Grand Prix",
+      "date": "1954-06-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Rupert Hollaus",
+              "team": "NSU"
+            },
+            {
+              "pos": 2,
+              "driver": "Hermann Paul Müller",
+              "team": "NSU"
+            },
+            {
+              "pos": 3,
+              "driver": "Hans Baltisberger",
+              "team": "NSU"
+            },
+            {
+              "pos": 4,
+              "driver": "Werner Haas",
+              "team": "NSU"
+            },
+            {
+              "pos": 5,
+              "driver": "Cecil Sandford",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Angelo Copeta",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": "NC",
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Dutch TT",
+      "date": "1954-07-10",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Rupert Hollaus",
+              "team": "NSU"
+            },
+            {
+              "pos": 2,
+              "driver": "Hermann Paul Müller",
+              "team": "NSU"
+            },
+            {
+              "pos": 3,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Hans Baltisberger",
+              "team": "NSU"
+            },
+            {
+              "pos": 5,
+              "driver": "Werner Haas",
+              "team": "NSU"
+            },
+            {
+              "pos": 6,
+              "driver": "Karl Lottes",
+              "team": "MV Agusta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "German Grand Prix",
+      "date": "1954-07-25",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Rupert Hollaus",
+              "team": "NSU"
+            },
+            {
+              "pos": 2,
+              "driver": "Werner Haas",
+              "team": "NSU"
+            },
+            {
+              "pos": 3,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Hermann Paul Müller",
+              "team": "NSU"
+            },
+            {
+              "pos": 5,
+              "driver": "Cecil Sandford",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Karl Lottes",
+              "team": "MV Agusta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1954-09-12",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Guido Sala",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Tarquinio Provini",
+              "team": "Mondial"
+            },
+            {
+              "pos": 3,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Massimo Genevini",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Franco Bertoni",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Willi Scheidhauer",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": "DNS",
+              "driver": "Rupert Hollaus",
+              "team": "NSU"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1954-10-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tarquinio Provini",
+              "team": "Mondial"
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Colombo",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "José Antonio Elizalde",
+              "team": "Montesa"
+            },
+            {
+              "pos": 4,
+              "driver": "Juan Bertrand",
+              "team": "Montesa"
+            },
+            {
+              "pos": 5,
+              "driver": "Arturo Paragues",
+              "team": "Lube"
+            },
+            {
+              "pos": 6,
+              "driver": "Gabriel Corsin",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": "NC",
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Rupert Hollaus",
+              "team": "NSU",
+              "points": 32
+            },
+            {
+              "pos": 2,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta",
+              "points": 18
+            },
+            {
+              "pos": 3,
+              "driver": "Hermann Paul Müller",
+              "team": "NSU",
+              "points": 15
+            },
+            {
+              "pos": 4,
+              "driver": "Tarquinio Provini",
+              "team": "Mondial",
+              "points": 14
+            },
+            {
+              "pos": 5,
+              "driver": "Werner Haas",
+              "team": "NSU",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Hans Baltisberger",
+              "team": "NSU",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Guido Sala",
+              "team": "MV Agusta",
+              "points": 8
+            },
+            {
+              "pos": 8,
+              "driver": "Cecil Sandford",
+              "team": "MV Agusta",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Roberto Colombo",
+              "team": "MV Agusta",
+              "points": 6
+            },
+            {
+              "pos": 10,
+              "driver": "José Antonio Elizalde",
+              "team": "Montesa",
+              "points": 4
+            },
+            {
+              "pos": 11,
+              "driver": "Massimo Genevini",
+              "team": "MV Agusta",
+              "points": 3
+            },
+            {
+              "pos": 11,
+              "driver": "Juan Bertrand",
+              "team": "Montesa",
+              "points": 3
+            },
+            {
+              "pos": 13,
+              "driver": "Ivor Lloyd",
+              "team": "MV Agusta",
+              "points": 2
+            },
+            {
+              "pos": 13,
+              "driver": "Franco Bertoni",
+              "team": "MV Agusta",
+              "points": 2
+            },
+            {
+              "pos": 13,
+              "driver": "Arturo Paragues",
+              "team": "Lube",
+              "points": 2
+            },
+            {
+              "pos": 16,
+              "driver": "Karl Lottes",
+              "team": "MV Agusta",
+              "points": 2
+            },
+            {
+              "pos": 17,
+              "driver": "Brian Purslow",
+              "team": "MV Agusta",
+              "points": 1
+            },
+            {
+              "pos": 17,
+              "driver": "Angelo Copeta",
+              "team": "MV Agusta",
+              "points": 1
+            },
+            {
+              "pos": 17,
+              "driver": "Willi Scheidhauer",
+              "team": "MV Agusta",
+              "points": 1
+            },
+            {
+              "pos": 17,
+              "driver": "Gabriel Corsin",
+              "team": "MV Agusta",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

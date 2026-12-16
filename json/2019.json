@@ -1,0 +1,1185 @@
+{
+  "competition": "Moto3",
+  "season": 2019,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Qatar motorcycle Grand Prix",
+      "circuit": "Lusail International Circuit",
+      "location": "Lusail",
+      "country": "QA",
+      "official_name": "VisitQatar Grand Prix",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-03-08",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-03-08",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-03-09",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-03-09",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-03-09",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-03-10",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-03-10",
+          "time": null,
+          "result": {
+            "winner": "Kaito Toba",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kaito Toba",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Argentine Republic motorcycle Grand Prix",
+      "circuit": "Autódromo Termas de Río Hondo",
+      "location": "Termas de Río Hondo",
+      "country": "AR",
+      "official_name": "Gran Premio Motul de la República Argentina",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-03-29",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-03-29",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-03-30",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-03-30",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-03-30",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-03-31",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-03-31",
+          "time": null,
+          "result": {
+            "winner": "Jaume Masiá",
+            "team": "KTM"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jaume Masiá",
+        "team": "KTM"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Motorcycle Grand Prix of the Americas",
+      "circuit": "Circuit of the Americas",
+      "location": "Austin",
+      "country": "US",
+      "official_name": "Red Bull Grand Prix of The Americas",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-04-12",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-04-12",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-04-13",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-04-13",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-04-13",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-04-14",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-04-14",
+          "time": null,
+          "result": {
+            "winner": "Arón Canet",
+            "team": "KTM"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Arón Canet",
+        "team": "KTM"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish motorcycle Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Gran Premio Red Bull de España",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-05-03",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-05-03",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-05-04",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-05-04",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-05-04",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-05-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-05-05",
+          "time": null,
+          "result": {
+            "winner": "Niccolò Antonelli",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Niccolò Antonelli",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "French motorcycle Grand Prix",
+      "circuit": "Bugatti Circuit",
+      "location": "Le Mans",
+      "country": "FR",
+      "official_name": "Shark Helmets Grand Prix de France",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-05-17",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-05-17",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-05-18",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-05-18",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-05-18",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-05-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-05-19",
+          "time": null,
+          "result": {
+            "winner": "John McPhee",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "John McPhee",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Italian motorcycle Grand Prix",
+      "circuit": "Mugello Circuit",
+      "location": "Scarperia e San Piero",
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia Oakley",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-05-31",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-05-31",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-06-01",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-06-01",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-06-01",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-06-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-06-02",
+          "time": null,
+          "result": {
+            "winner": "Tony Arbolino",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Tony Arbolino",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Catalan motorcycle Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "Gran Premi Monster Energy de Catalunya",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-06-14",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-06-14",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-06-15",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-06-15",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-06-15",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-06-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-06-16",
+          "time": null,
+          "result": {
+            "winner": "Marcos Ramírez",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Marcos Ramírez",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Motul TT Assen",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-06-28",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-06-28",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-06-29",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-06-29",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-06-29",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-06-30",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-06-30",
+          "time": null,
+          "result": {
+            "winner": "Tony Arbolino",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Tony Arbolino",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "German motorcycle Grand Prix",
+      "circuit": "Sachsenring",
+      "location": "Hohenstein-Ernstthal",
+      "country": "DE",
+      "official_name": "HJC Helmets Motorrad Grand Prix Deutschland",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-07-05",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-07-05",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-07-06",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-07-06",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-07-06",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-07-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-07-07",
+          "time": null,
+          "result": {
+            "winner": "Lorenzo Dalla Porta",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Lorenzo Dalla Porta",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Czech Republic motorcycle Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CZ",
+      "official_name": "Monster Energy Grand Prix České republiky",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-08-02",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-08-02",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-08-03",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-08-03",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-08-03",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-08-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-08-04",
+          "time": null,
+          "result": {
+            "winner": "Arón Canet",
+            "team": "KTM"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Arón Canet",
+        "team": "KTM"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Austrian motorcycle Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "country": "AT",
+      "official_name": "myWorld Motorrad Grand Prix von Österreich",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-08-09",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-08-09",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-08-10",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-08-10",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-08-10",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-08-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-08-11",
+          "time": null,
+          "result": {
+            "winner": "Romano Fenati",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Romano Fenati",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "British motorcycle Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "country": "GB",
+      "official_name": "GoPro British Grand Prix",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-08-23",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-08-23",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-08-24",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-08-24",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-08-24",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-08-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-08-25",
+          "time": null,
+          "result": {
+            "winner": "Marcos Ramírez",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Marcos Ramírez",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "San Marino and Rimini Riviera motorcycle Grand Prix",
+      "circuit": "Misano World Circuit",
+      "location": "Misano Adriatico",
+      "country": "IT",
+      "official_name": "Gran Premio Octo di San Marino e della Riviera di Rimini",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-09-13",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-09-13",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-09-14",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-09-14",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-09-14",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-09-15",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-09-15",
+          "time": null,
+          "result": {
+            "winner": "Tatsuki Suzuki",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Tatsuki Suzuki",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 14,
+      "grand_prix": "Aragon motorcycle Grand Prix",
+      "circuit": "MotorLand Aragón",
+      "location": "Alcañiz",
+      "country": "ES",
+      "official_name": "Gran Premio Michelin de Aragón",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-09-20",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-09-20",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-09-21",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-09-21",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-09-21",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-09-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-09-22",
+          "time": null,
+          "result": {
+            "winner": "Arón Canet",
+            "team": "KTM"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Arón Canet",
+        "team": "KTM"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 15,
+      "grand_prix": "Thailand motorcycle Grand Prix",
+      "circuit": "Buriram International Circuit",
+      "location": "Buriram",
+      "country": "TH",
+      "official_name": "PTT Thailand Grand Prix",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-10-04",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-10-04",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-10-05",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-10-05",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-10-05",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-10-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-10-06",
+          "time": null,
+          "result": {
+            "winner": "Albert Arenas",
+            "team": "KTM"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Albert Arenas",
+        "team": "KTM"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 16,
+      "grand_prix": "Japanese motorcycle Grand Prix",
+      "circuit": "Twin Ring Motegi",
+      "location": "Motegi",
+      "country": "JP",
+      "official_name": "Motul Grand Prix of Japan",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-10-18",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-10-18",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-10-19",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-10-19",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-10-19",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-10-20",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-10-20",
+          "time": null,
+          "result": {
+            "winner": "Lorenzo Dalla Porta",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Lorenzo Dalla Porta",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 17,
+      "grand_prix": "Australian motorcycle Grand Prix",
+      "circuit": "Phillip Island Grand Prix Circuit",
+      "location": "Ventnor",
+      "country": "AU",
+      "official_name": "Pramac Generac Australian Motorcycle Grand Prix",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-10-25",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-10-25",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-10-26",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-10-26",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-10-26",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-10-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-10-27",
+          "time": null,
+          "result": {
+            "winner": "Lorenzo Dalla Porta",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Lorenzo Dalla Porta",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 18,
+      "grand_prix": "Malaysian motorcycle Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Sepang",
+      "country": "MY",
+      "official_name": "Shell Malaysia Motorcycle Grand Prix",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-11-01",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-11-01",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-11-02",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-11-02",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-11-02",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-11-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-11-03",
+          "time": null,
+          "result": {
+            "winner": "Lorenzo Dalla Porta",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Lorenzo Dalla Porta",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 19,
+      "grand_prix": "Valencian Community motorcycle Grand Prix",
+      "circuit": "Circuit Ricardo Tormo",
+      "location": "Cheste",
+      "country": "ES",
+      "official_name": "Gran Premio Motul de la Comunitat Valenciana",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2019-11-15",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2019-11-15",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2019-11-16",
+          "time": null
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2019-11-16",
+          "time": null
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2019-11-16",
+          "time": null
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2019-11-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2019-11-17",
+          "time": null,
+          "result": {
+            "winner": "Sergio García",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Sergio García",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    }
+  ]
+}

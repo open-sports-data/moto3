@@ -1,0 +1,658 @@
+{
+  "season": 1963,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1963_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1963-05-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Peter Inchley",
+              "team": "EMC"
+            },
+            {
+              "pos": 5,
+              "driver": "Francisco González",
+              "team": "Bultaco"
+            },
+            {
+              "pos": 6,
+              "driver": "Mike Duff",
+              "team": "Bultaco"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "West German Grand Prix",
+      "date": "1963-05-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ernst Degner",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "László Szabó",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Alan Shepherd",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "French Grand Prix",
+      "date": "1963-06-02",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Tommy Robb",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Ernst Degner",
+              "team": "Suzuki"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Isle of Man TT",
+      "date": "1963-06-12",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Ernst Degner",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Bert Schneider",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 6,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Dutch TT",
+      "date": "1963-06-29",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Bert Schneider",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Tommy Robb",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Belgian Grand Prix",
+      "date": "1963-07-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bert Schneider",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Giuseppe Visenzi",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Tommy Robb",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Jean-Pierre Beltoise",
+              "team": "Bultaco"
+            },
+            {
+              "pos": "NC",
+              "driver": "Ernst Degner",
+              "team": "Suzuki"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Ulster Grand Prix",
+      "date": "1963-08-10",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Bert Schneider",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Tommy Robb",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "East German Grand Prix",
+      "date": "1963-08-18",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Alan Shepherd",
+              "team": "MZ"
+            },
+            {
+              "pos": 3,
+              "driver": "Bert Schneider",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Mike Duff",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Werner Musiol",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Finnish Grand Prix",
+      "date": "1963-09-01",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Alan Shepherd",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "László Szabó",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Gary Dickinson",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1963-09-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Giuseppe Visenzi",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "John Grace",
+              "team": "Bultaco"
+            },
+            {
+              "pos": 6,
+              "driver": "Stanislav Malina",
+              "team": "ČZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Argentine Grand Prix",
+      "date": "1963-10-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Héctor Pochettino",
+              "team": "Bultaco"
+            },
+            {
+              "pos": 3,
+              "driver": "Aldo Caldarella",
+              "team": "Bultaco"
+            },
+            {
+              "pos": 4,
+              "driver": "Alberto Gómez",
+              "team": "Zanella"
+            },
+            {
+              "pos": 5,
+              "driver": "Eduardo Salatino",
+              "team": "Zanella"
+            },
+            {
+              "pos": 6,
+              "driver": "Horacio Maffia",
+              "team": "Ducati"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "1963-11-10",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Ernst Degner",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Tommy Robb",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 6,
+              "driver": "Mitsuo Itoh",
+              "team": "Suzuki"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki",
+              "points": 54
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Honda",
+              "points": 38
+            },
+            {
+              "pos": 3,
+              "driver": "Jim Redman",
+              "team": "Honda",
+              "points": 35
+            },
+            {
+              "pos": 4,
+              "driver": "Frank Perris",
+              "team": "Suzuki",
+              "points": 24
+            },
+            {
+              "pos": 5,
+              "driver": "Bert Schneider",
+              "team": "Suzuki",
+              "points": 23
+            },
+            {
+              "pos": 6,
+              "driver": "Ernst Degner",
+              "team": "Suzuki",
+              "points": 17
+            },
+            {
+              "pos": 7,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda",
+              "points": 14
+            },
+            {
+              "pos": 8,
+              "driver": "Alan Shepherd",
+              "team": "MZ",
+              "points": 11
+            },
+            {
+              "pos": 9,
+              "driver": "Tommy Robb",
+              "team": "Honda",
+              "points": 11
+            },
+            {
+              "pos": 10,
+              "driver": "László Szabó",
+              "team": "MZ",
+              "points": 7
+            },
+            {
+              "pos": 11,
+              "driver": "Héctor Pochettino",
+              "team": "Bultaco",
+              "points": 6
+            },
+            {
+              "pos": 12,
+              "driver": "Giuseppe Visenzi",
+              "team": "Honda",
+              "points": 6
+            },
+            {
+              "pos": 13,
+              "driver": "Aldo Caldarella",
+              "team": "Bultaco",
+              "points": 4
+            },
+            {
+              "pos": 14,
+              "driver": "Peter Inchley",
+              "team": "EMC",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Alberto Gómez",
+              "team": "Zanella",
+              "points": 3
+            },
+            {
+              "pos": 16,
+              "driver": "Mike Duff",
+              "team": "Bultaco",
+              "points": 3
+            },
+            {
+              "pos": 17,
+              "driver": "Francisco González",
+              "team": "Bultaco",
+              "points": 2
+            },
+            {
+              "pos": 17,
+              "driver": "John Grace",
+              "team": "Bultaco",
+              "points": 2
+            },
+            {
+              "pos": 17,
+              "driver": "Eduardo Salatino",
+              "team": "Zanella",
+              "points": 2
+            },
+            {
+              "pos": 20,
+              "driver": "Jean-Pierre Beltoise",
+              "team": "Bultaco",
+              "points": 1
+            },
+            {
+              "pos": 20,
+              "driver": "Werner Musiol",
+              "team": "MZ",
+              "points": 1
+            },
+            {
+              "pos": 20,
+              "driver": "Gary Dickinson",
+              "team": "Honda",
+              "points": 1
+            },
+            {
+              "pos": 20,
+              "driver": "Stanislav Malina",
+              "team": "ČZ",
+              "points": 1
+            },
+            {
+              "pos": 20,
+              "driver": "Horacio Maffia",
+              "team": "Ducati",
+              "points": 1
+            },
+            {
+              "pos": 20,
+              "driver": "Mitsuo Itoh",
+              "team": "Suzuki",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

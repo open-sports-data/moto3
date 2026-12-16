@@ -1,0 +1,2407 @@
+{
+  "season": 2000,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2000_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "South African Grand Prix",
+      "date": "2000-03-19",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Arnaud Vincent",
+              "team": "Circuito Valencia Aspar Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mirko Giansanti",
+              "team": "Benetton Playlife Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Emilio Alzamora",
+              "team": "Telefónica Movistar Honda",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Locatelli",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Noboru Ueda",
+              "team": "GiVi Honda LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Steve Jenkner",
+              "team": "ADAC Sachsen Honda",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Gianluigi Scalvini",
+              "team": "Bossini Fontana Racing Aprilia",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ivan Goi",
+              "team": "Fomma Honda",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Honda",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Gino Borsoi",
+              "team": "LAE UGT 3000 Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Lucio Cecchinello",
+              "team": "GiVi Honda LCR",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Simone Sanna",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Telefónica Movistar Honda",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition Aprilia",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Alex de Angelis",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Reinhard Stolz",
+              "team": "RS ADAC Esch Racing Honda",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Adrián Araujo",
+              "team": "Antinucci Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "William de Angelis",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Max Sabbatani",
+              "team": "Racing Service Honda",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Marco Petrini",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Leon Haslam",
+              "team": "Italjet Moto",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Toni Elías",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Malaysian Grand Prix",
+      "date": "2000-04-02",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Roberto Locatelli",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Mirko Giansanti",
+              "team": "Benetton Playlife Honda",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Emilio Alzamora",
+              "team": "Telefónica Movistar Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Noboru Ueda",
+              "team": "GiVi Honda LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Gino Borsoi",
+              "team": "LAE UGT 3000 Aprilia",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Gianluigi Scalvini",
+              "team": "Bossini Fontana Racing Aprilia",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Honda",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Steve Jenkner",
+              "team": "ADAC Sachsen Honda",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Ivan Goi",
+              "team": "Fomma Honda",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Telefónica Movistar Honda",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Max Sabbatani",
+              "team": "Racing Service Honda",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Simone Sanna",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Reinhard Stolz",
+              "team": "RS ADAC Esch Racing Honda",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Alex de Angelis",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Toni Elías",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Lucio Cecchinello",
+              "team": "GiVi Honda LCR",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Leon Haslam",
+              "team": "Italjet Moto",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Decha Kraisart",
+              "team": "Siam Yamaha Thailand",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "2000-04-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Noboru Ueda",
+              "team": "GiVi Honda LCR",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Honda",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Gino Borsoi",
+              "team": "LAE UGT 3000 Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Emilio Alzamora",
+              "team": "Telefónica Movistar Honda",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Ivan Goi",
+              "team": "Fomma Honda",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Hideyuki Nakajō",
+              "team": "JHA Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Arnaud Vincent",
+              "team": "Circuito Valencia Aspar Aprilia",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Yuzo Fujioka",
+              "team": "Team Plus One",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Marco Petrini",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Steve Jenkner",
+              "team": "ADAC Sachsen Honda",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Hiroyuki Kikuchi",
+              "team": "ACT Corp - Team Wheelie",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Katsuji Uezu",
+              "team": "JRacing Motul",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Reinhard Stolz",
+              "team": "RS ADAC Esch Racing Honda",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Toni Elías",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "William de Angelis",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Max Sabbatani",
+              "team": "Racing Service Honda",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Adrián Araujo",
+              "team": "Antinucci Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "2000-04-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Emilio Alzamora",
+              "team": "Telefónica Movistar Honda",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mirko Giansanti",
+              "team": "Benetton Playlife Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Roberto Locatelli",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Noboru Ueda",
+              "team": "GiVi Honda LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Lucio Cecchinello",
+              "team": "GiVi Honda LCR",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Ivan Goi",
+              "team": "Fomma Honda",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Arnaud Vincent",
+              "team": "Circuito Valencia Aspar Aprilia",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Manuel Poggiali",
+              "team": "Festina Derbi",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Steve Jenkner",
+              "team": "ADAC Sachsen Honda",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Telefónica Movistar Honda",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Gino Borsoi",
+              "team": "LAE UGT 3000 Aprilia",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jaroslav Huleš",
+              "team": "Italjet Moto",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Alex de Angelis",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Toni Elías",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Leon Haslam",
+              "team": "Italjet Moto",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "William de Angelis",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Reinhard Stolz",
+              "team": "RS ADAC Esch Racing Honda",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Marco Petrini",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Héctor Faubel",
+              "team": "Circuito Valencia Aspar Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "David Micó",
+              "team": "Promoto Sport",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "French Grand Prix",
+      "date": "2000-05-14",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mirko Giansanti",
+              "team": "Benetton Playlife Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Emilio Alzamora",
+              "team": "Telefónica Movistar Honda",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Locatelli",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Arnaud Vincent",
+              "team": "Circuito Valencia Aspar Aprilia",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Ivan Goi",
+              "team": "Fomma Honda",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Lucio Cecchinello",
+              "team": "GiVi Honda LCR",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Manuel Poggiali",
+              "team": "Festina Derbi",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gino Borsoi",
+              "team": "LAE UGT 3000 Aprilia",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Simone Sanna",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Gianluigi Scalvini",
+              "team": "Bossini Fontana Racing Aprilia",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition Aprilia",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Reinhard Stolz",
+              "team": "RS ADAC Esch Racing Honda",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Alessandro Brannetti",
+              "team": "Antinucci Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Alex de Angelis",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Telefónica Movistar Honda",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Toni Elías",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Marco Petrini",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jimmy Petit",
+              "team": "R.M.S.",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Erwan Nigon",
+              "team": "Riom Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Grégory Lefort",
+              "team": "Provence Moto Sport",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Hugo Marchand",
+              "team": "H.R.C.",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Italian Grand Prix",
+      "date": "2000-05-28",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Roberto Locatelli",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mirko Giansanti",
+              "team": "Benetton Playlife Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Honda",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Steve Jenkner",
+              "team": "ADAC Sachsen Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Gino Borsoi",
+              "team": "LAE UGT 3000 Aprilia",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Noboru Ueda",
+              "team": "GiVi Honda LCR",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Emilio Alzamora",
+              "team": "Telefónica Movistar Honda",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Arnaud Vincent",
+              "team": "Circuito Valencia Aspar Aprilia",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition Aprilia",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Gianluigi Scalvini",
+              "team": "Bossini Fontana Racing Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alex de Angelis",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ivan Goi",
+              "team": "Fomma Honda",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jaroslav Huleš",
+              "team": "Italjet Moto",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Toni Elías",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Telefónica Movistar Honda",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Alessandro Brannetti",
+              "team": "Antinucci Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "William de Angelis",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Reinhard Stolz",
+              "team": "RS ADAC Esch Racing Honda",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Max Sabbatani",
+              "team": "Racing Service Honda",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Marco Petrini",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Leon Haslam",
+              "team": "Italjet Moto",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Adrián Araujo",
+              "team": "Antinucci Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Alex Baldolini",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Catalan Grand Prix",
+      "date": "2000-06-11",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Simone Sanna",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Gino Borsoi",
+              "team": "LAE UGT 3000 Aprilia",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Arnaud Vincent",
+              "team": "Circuito Valencia Aspar Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Reinhard Stolz",
+              "team": "RS ADAC Esch Racing Honda",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Max Sabbatani",
+              "team": "Racing Service Honda",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Toni Elías",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Telefónica Movistar Honda",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Leon Haslam",
+              "team": "Italjet Moto",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ivan Goi",
+              "team": "Fomma Honda",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Éric Bataille",
+              "team": "Antinucci Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Iván Martínez",
+              "team": "Team Boydis-Beatriz Hoteles",
+              "points": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Dutch TT",
+      "date": "2000-06-24",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Noboru Ueda",
+              "team": "GiVi Honda LCR",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Manuel Poggiali",
+              "team": "Festina Derbi",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Lucio Cecchinello",
+              "team": "GiVi Honda LCR",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Simone Sanna",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Roberto Locatelli",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Steve Jenkner",
+              "team": "ADAC Sachsen Honda",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ivan Goi",
+              "team": "Fomma Honda",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Honda",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Telefónica Movistar Honda",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Gino Borsoi",
+              "team": "LAE UGT 3000 Aprilia",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Reinhard Stolz",
+              "team": "RS ADAC Esch Racing Honda",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Arnaud Vincent",
+              "team": "Circuito Valencia Aspar Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Alex de Angelis",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Max Sabbatani",
+              "team": "Racing Service Honda",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Marco Petrini",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Patrick Lakerveld",
+              "team": "Roteg Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Leon Haslam",
+              "team": "Italjet Moto",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Willem van Leeuwen",
+              "team": "Luvro-van Leeuwen Motortechniek",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Harold de Haan",
+              "team": "EP Bos Electro Elbing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Ronnie Timmer",
+              "team": "Doodeman Dakdekkers",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "British Grand Prix",
+      "date": "2000-07-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Emilio Alzamora",
+              "team": "Telefónica Movistar Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Noboru Ueda",
+              "team": "GiVi Honda LCR",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Locatelli",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Honda",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Mirko Giansanti",
+              "team": "Benetton Playlife Honda",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Lucio Cecchinello",
+              "team": "GiVi Honda LCR",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jaroslav Huleš",
+              "team": "Italjet Moto",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Telefónica Movistar Honda",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Gianluigi Scalvini",
+              "team": "Bossini Fontana Racing Aprilia",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alex de Angelis",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Arnaud Vincent",
+              "team": "Circuito Valencia Aspar Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Toni Elías",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Max Sabbatani",
+              "team": "Racing Service Honda",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Marco Petrini",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Steve Jenkner",
+              "team": "ADAC Sachsen Honda",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Leon Haslam",
+              "team": "Italjet Moto",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Stuart Easton",
+              "team": "Demon Vimto Honda",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Éric Bataille",
+              "team": "Antinucci Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "William de Angelis",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Paul Robinson",
+              "team": "Connolly Transport Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "German Grand Prix",
+      "date": "2000-07-23",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Locatelli",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Simone Sanna",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Arnaud Vincent",
+              "team": "Circuito Valencia Aspar Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Mirko Giansanti",
+              "team": "Benetton Playlife Honda",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Ivan Goi",
+              "team": "Fomma Honda",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gianluigi Scalvini",
+              "team": "Bossini Fontana Racing Aprilia",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Telefónica Movistar Honda",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Steve Jenkner",
+              "team": "ADAC Sachsen Honda",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Éric Bataille",
+              "team": "Antinucci Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Marco Petrini",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Noboru Ueda",
+              "team": "GiVi Honda LCR",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jarno Müller",
+              "team": "ADAC Junior Team Germany",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Reinhard Stolz",
+              "team": "RS ADAC Esch Racing Honda",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Achim Kariger",
+              "team": "Ivetra Seel Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Andreas Hahn",
+              "team": "TSR Hegemann Germany",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar Elit Team Hanusch",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Czech Republic Grand Prix",
+      "date": "2000-08-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Roberto Locatelli",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Emilio Alzamora",
+              "team": "Telefónica Movistar Honda",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Lucio Cecchinello",
+              "team": "GiVi Honda LCR",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Noboru Ueda",
+              "team": "GiVi Honda LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Arnaud Vincent",
+              "team": "Circuito Valencia Aspar Aprilia",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mirko Giansanti",
+              "team": "Benetton Playlife Honda",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gino Borsoi",
+              "team": "LAE UGT 3000 Aprilia",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jaroslav Huleš",
+              "team": "Italjet Moto",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Ivan Goi",
+              "team": "Fomma Honda",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar Elit Team Hanusch",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Manuel Poggiali",
+              "team": "Festina Derbi",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Marco Petrini",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Toni Elías",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Reinhard Stolz",
+              "team": "RS ADAC Esch Racing Honda",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Leon Haslam",
+              "team": "Italjet Moto",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Igor Kaláb",
+              "team": "AMK Revena Team 2000",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "László Báncsiki",
+              "team": "Kent Clips Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Gábor Talmácsi",
+              "team": "Pannonia Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Portuguese Grand Prix",
+      "date": "2000-09-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Emilio Alzamora",
+              "team": "Telefónica Movistar Honda",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Locatelli",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Arnaud Vincent",
+              "team": "Circuito Valencia Aspar Aprilia",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Lucio Cecchinello",
+              "team": "GiVi Honda LCR",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Simone Sanna",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Ivan Goi",
+              "team": "Fomma Honda",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition Aprilia",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gino Borsoi",
+              "team": "LAE UGT 3000 Aprilia",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Telefónica Movistar Honda",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Jaroslav Huleš",
+              "team": "Italjet Moto",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Steve Jenkner",
+              "team": "ADAC Sachsen Honda",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Max Sabbatani",
+              "team": "Racing Service Honda",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Adrián Araujo",
+              "team": "Antinucci Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "William de Angelis",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Éric Bataille",
+              "team": "Antinucci Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Toni Elías",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "José Leite",
+              "team": "Honda Galp Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Valencian Community Grand Prix",
+      "date": "2000-09-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Roberto Locatelli",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Emilio Alzamora",
+              "team": "Telefónica Movistar Honda",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Simone Sanna",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Gianluigi Scalvini",
+              "team": "Bossini Fontana Racing Aprilia",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Lucio Cecchinello",
+              "team": "GiVi Honda LCR",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gino Borsoi",
+              "team": "LAE UGT 3000 Aprilia",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Arnaud Vincent",
+              "team": "Circuito Valencia Aspar Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Noboru Ueda",
+              "team": "GiVi Honda LCR",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alex de Angelis",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Mirko Giansanti",
+              "team": "Benetton Playlife Honda",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Manuel Poggiali",
+              "team": "Festina Derbi",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Toni Elías",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Steve Jenkner",
+              "team": "ADAC Sachsen Honda",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Telefónica Movistar Honda",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Héctor Faubel",
+              "team": "Circuito Valencia Aspar Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Marco Petrini",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Jaroslav Huleš",
+              "team": "Italjet Moto",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Leon Haslam",
+              "team": "Italjet Moto",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Reinhard Stolz",
+              "team": "RS ADAC Esch Racing Honda",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "David Micó",
+              "team": "Promoto Sport",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "William de Angelis",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Max Sabbatani",
+              "team": "Racing Service Honda",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Rio de Janeiro Grand Prix",
+      "date": "2000-10-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Simone Sanna",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Gianluigi Scalvini",
+              "team": "Bossini Fontana Racing Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Lucio Cecchinello",
+              "team": "GiVi Honda LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Noboru Ueda",
+              "team": "GiVi Honda LCR",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Gino Borsoi",
+              "team": "LAE UGT 3000 Aprilia",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Emilio Alzamora",
+              "team": "Telefónica Movistar Honda",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition Aprilia",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Alex de Angelis",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Ivan Goi",
+              "team": "Fomma Honda",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Steve Jenkner",
+              "team": "ADAC Sachsen Honda",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Toni Elías",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Éric Bataille",
+              "team": "Antinucci Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Marco Petrini",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Max Sabbatani",
+              "team": "Racing Service Honda",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Reinhard Stolz",
+              "team": "RS ADAC Esch Racing Honda",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Pacific Grand Prix",
+      "date": "2000-10-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Roberto Locatelli",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Emilio Alzamora",
+              "team": "Telefónica Movistar Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Simone Sanna",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Ivan Goi",
+              "team": "Fomma Honda",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Alex de Angelis",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Noboru Ueda",
+              "team": "GiVi Honda LCR",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Arnaud Vincent",
+              "team": "Circuito Valencia Aspar Aprilia",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Telefónica Movistar Honda",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Manuel Poggiali",
+              "team": "Festina Derbi",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Toni Elías",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Steve Jenkner",
+              "team": "ADAC Sachsen Honda",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Gino Borsoi",
+              "team": "LAE UGT 3000 Aprilia",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Yuzo Fujioka",
+              "team": "Team Plus One",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Tomoyoshi Koyama",
+              "team": "SP Tadao Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Gianluigi Scalvini",
+              "team": "Bossini Fontana Racing Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Max Sabbatani",
+              "team": "Racing Service Honda",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Marco Petrini",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Masafumi Ono",
+              "team": "Team Harc-Pro",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Reinhard Stolz",
+              "team": "RS ADAC Esch Racing Honda",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Marco Tresoldi",
+              "team": "Italjet Moto",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Australian Grand Prix",
+      "date": "2000-10-29",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Honda",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Noboru Ueda",
+              "team": "GiVi Honda LCR",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Emilio Alzamora",
+              "team": "Telefónica Movistar Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Manuel Poggiali",
+              "team": "Festina Derbi",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Alex de Angelis",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Steve Jenkner",
+              "team": "ADAC Sachsen Honda",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ivan Goi",
+              "team": "Fomma Honda",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gino Borsoi",
+              "team": "LAE UGT 3000 Aprilia",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Simone Sanna",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Telefónica Movistar Honda",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Toni Elías",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jaroslav Huleš",
+              "team": "Italjet Moto",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Reinhard Stolz",
+              "team": "RS ADAC Esch Racing Honda",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Leon Haslam",
+              "team": "Italjet Moto",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Josh Brookes",
+              "team": "MCA Supermarkets/Brookes Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Éric Bataille",
+              "team": "Antinucci Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Stefano Bianco",
+              "team": "Benetton Playlife Honda",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Roberto Locatelli",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 230
+            },
+            {
+              "pos": 2,
+              "driver": "Youichi Ui",
+              "team": "Festina Derbi",
+              "points": 217
+            },
+            {
+              "pos": 3,
+              "driver": "Emilio Alzamora",
+              "team": "Telefónica Movistar Honda",
+              "points": 203
+            },
+            {
+              "pos": 4,
+              "driver": "Masao Azuma",
+              "team": "Benetton Playlife Honda",
+              "points": 176
+            },
+            {
+              "pos": 5,
+              "driver": "Noboru Ueda",
+              "team": "GiVi Honda LCR",
+              "points": 153
+            },
+            {
+              "pos": 6,
+              "driver": "Simone Sanna",
+              "team": "Diesel Vasco Rossi Racing Aprilia",
+              "points": 132
+            },
+            {
+              "pos": 7,
+              "driver": "Arnaud Vincent",
+              "team": "Circuito Valencia Aspar Aprilia",
+              "points": 132
+            },
+            {
+              "pos": 8,
+              "driver": "Mirko Giansanti",
+              "team": "Benetton Playlife Honda",
+              "points": 129
+            },
+            {
+              "pos": 9,
+              "driver": "Gino Borsoi",
+              "team": "LAE UGT 3000 Aprilia",
+              "points": 113
+            },
+            {
+              "pos": 10,
+              "driver": "Ivan Goi",
+              "team": "Fomma Honda",
+              "points": 108
+            },
+            {
+              "pos": 11,
+              "driver": "Lucio Cecchinello",
+              "team": "GiVi Honda LCR",
+              "points": 91
+            },
+            {
+              "pos": 12,
+              "driver": "Steve Jenkner",
+              "team": "ADAC Sachsen Honda",
+              "points": 74
+            },
+            {
+              "pos": 13,
+              "driver": "Pablo Nieto",
+              "team": "Festina Derbi",
+              "points": 68
+            },
+            {
+              "pos": 14,
+              "driver": "Gianluigi Scalvini",
+              "team": "Bossini Fontana Racing Aprilia",
+              "points": 64
+            },
+            {
+              "pos": 15,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Telefónica Movistar Honda",
+              "points": 57
+            },
+            {
+              "pos": 16,
+              "driver": "Manuel Poggiali",
+              "team": "Festina Derbi",
+              "points": 53
+            },
+            {
+              "pos": 17,
+              "driver": "Randy de Puniet",
+              "team": "SCRAB Compétition Aprilia",
+              "points": 50
+            },
+            {
+              "pos": 18,
+              "driver": "Alex de Angelis",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 41
+            },
+            {
+              "pos": 19,
+              "driver": "Jaroslav Huleš",
+              "team": "Italjet Moto",
+              "points": 26
+            },
+            {
+              "pos": 19,
+              "driver": "Jaroslav Huleš",
+              "team": "Italjet Moto",
+              "points": 26
+            },
+            {
+              "pos": 20,
+              "driver": "Toni Elías",
+              "team": "Chupa Chups Matteoni Rg. Honda",
+              "points": 24
+            },
+            {
+              "pos": 21,
+              "driver": "Reinhard Stolz",
+              "team": "RS ADAC Esch Racing Honda",
+              "points": 21
+            },
+            {
+              "pos": 22,
+              "driver": "Max Sabbatani",
+              "team": "Racing Service Honda",
+              "points": 16
+            },
+            {
+              "pos": 23,
+              "driver": "Marco Petrini",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 11
+            },
+            {
+              "pos": 24,
+              "driver": "Éric Bataille",
+              "team": "Antinucci Racing Team",
+              "points": 10
+            },
+            {
+              "pos": 25,
+              "driver": "Hideyuki Nakajō",
+              "team": "JHA Racing",
+              "points": 9
+            },
+            {
+              "pos": 26,
+              "driver": "Yuzo Fujioka",
+              "team": "Team Plus One",
+              "points": 8
+            },
+            {
+              "pos": 26,
+              "driver": "Yuzo Fujioka",
+              "team": "Team Plus One",
+              "points": 8
+            },
+            {
+              "pos": 27,
+              "driver": "Leon Haslam",
+              "team": "Italjet Moto",
+              "points": 6
+            },
+            {
+              "pos": 28,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar Elit Team Hanusch",
+              "points": 5
+            },
+            {
+              "pos": 29,
+              "driver": "Hiroyuki Kikuchi",
+              "team": "ACT Corp - Team Wheelie",
+              "points": 2
+            },
+            {
+              "pos": 30,
+              "driver": "Alessandro Brannetti",
+              "team": "Antinucci Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 31,
+              "driver": "Iván Martínez",
+              "team": "Team Boydis-Beatriz Hoteles",
+              "points": 2
+            },
+            {
+              "pos": 32,
+              "driver": "Jarno Müller",
+              "team": "ADAC Junior Team Germany",
+              "points": 2
+            },
+            {
+              "pos": 33,
+              "driver": "Adrián Araujo",
+              "team": "Antinucci Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 34,
+              "driver": "Katsuji Uezu",
+              "team": "JRacing Motul",
+              "points": 1
+            },
+            {
+              "pos": 35,
+              "driver": "William de Angelis",
+              "team": "Semprucci Biesse Aprilia",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

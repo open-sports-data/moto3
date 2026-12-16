@@ -1,0 +1,69 @@
+# 1972 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | German Grand Prix | Nürburgring Nordschleife | Nürburg | Country: DE | Official: German Grand Prix | Class: 125cc
+1972-04-28 TBD | Practice
+1972-04-29 TBD | Qualifying
+1972-04-30 TBD | Race | Winner: Gilberto Parlotti | Team: Morbidelli
+
+Round 2 | French Grand Prix | Circuit de Charade | Saint-Genès-Champanelle | Country: FR | Official: French Grand Prix | Class: 125cc
+1972-05-05 TBD | Practice
+1972-05-06 TBD | Qualifying
+1972-05-07 TBD | Race | Winner: Gilberto Parlotti | Team: Morbidelli
+
+Round 3 | Austrian Grand Prix | Salzburgring | Koppl | Country: AT | Official: Austrian Grand Prix | Class: 125cc
+1972-05-12 TBD | Practice
+1972-05-13 TBD | Qualifying
+1972-05-14 TBD | Race | Winner: Angel Nieto | Team: Derbi
+
+Round 4 | Nations Grand Prix | Imola | Imola | Country: IT | Official: Nations Grand Prix | Class: 125cc
+1972-05-19 TBD | Practice
+1972-05-20 TBD | Qualifying
+1972-05-21 TBD | Race | Winner: Angel Nieto | Team: Derbi
+
+Round 5 | Isle of Man TT | Snaefell Mountain Course | Douglas | Country: IM | Official: Isle of Man TT | Class: 125cc
+1972-06-07 TBD | Practice
+1972-06-08 TBD | Qualifying
+1972-06-09 TBD | Race | Winner: Chas Mortimer | Team: Yamaha
+
+Round 6 | Yugoslavian Grand Prix | Opatija Circuit | Opatija | Country: YU | Official: Yugoslavian Grand Prix | Class: 125cc
+1972-06-16 TBD | Practice
+1972-06-17 TBD | Qualifying
+1972-06-18 TBD | Race | Winner: Kent Andersson | Team: Yamaha
+
+Round 7 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT | Class: 125cc
+1972-06-22 TBD | Practice
+1972-06-23 TBD | Qualifying
+1972-06-24 TBD | Race | Winner: Angel Nieto | Team: Derbi
+
+Round 8 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Spa | Country: BE | Official: Belgian Grand Prix | Class: 125cc
+1972-06-30 TBD | Practice
+1972-07-01 TBD | Qualifying
+1972-07-02 TBD | Race | Winner: Angel Nieto | Team: Derbi
+
+Round 9 | Grand Prix of the DRG | Sachsenring | Hohenstein-Ernstthal | Country: DD | Official: Grand Prix of the DRG | Class: 125cc
+1972-07-07 TBD | Practice
+1972-07-08 TBD | Qualifying
+1972-07-09 TBD | Race | Winner: Börje Jansson | Team: Maico
+
+Round 10 | Czechoslovak Grand Prix | Brno Circuit | Brno | Country: CS | Official: Czechoslovak Grand Prix | Class: 125cc
+1972-07-14 TBD | Practice
+1972-07-15 TBD | Qualifying
+1972-07-16 TBD | Race | Winner: Börje Jansson | Team: Maico
+
+Round 11 | Swedish Grand Prix | Anderstorp | Anderstorp | Country: SE | Official: Swedish Grand Prix | Class: 125cc
+1972-07-21 TBD | Practice
+1972-07-22 TBD | Qualifying
+1972-07-23 TBD | Race | Winner: Angel Nieto | Team: Derbi
+
+Round 12 | Finnish Grand Prix | Imatra Circuit | Imatra | Country: FI | Official: Finnish Grand Prix | Class: 125cc
+1972-07-28 TBD | Practice
+1972-07-29 TBD | Qualifying
+1972-07-30 TBD | Race | Winner: Kent Andersson | Team: Yamaha
+
+Round 13 | Spanish Grand Prix | Montjuïc Circuit | Barcelona | Country: ES | Official: Spanish Grand Prix | Class: 125cc
+1972-09-21 TBD | Practice
+1972-09-22 TBD | Qualifying
+1972-09-23 TBD | Race | Winner: Kent Andersson | Team: Yamaha

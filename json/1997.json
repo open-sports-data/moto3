@@ -1,0 +1,577 @@
+{
+  "competition": "Moto3",
+  "season": 1997,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Shah Alam Circuit",
+      "location": "Shah Alam",
+      "country": "MY",
+      "official_name": "Marlboro Malaysian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1997-04-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1997-04-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-04-13",
+          "time": null,
+          "result": {
+            "winner": "Valentino Rossi",
+            "team": "Nastro Azzurro Aprilia"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Valentino Rossi",
+        "team": "Nastro Azzurro Aprilia"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "country": "JP",
+      "official_name": "Marlboro Grand Prix of Japan",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1997-04-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1997-04-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-04-20",
+          "time": null,
+          "result": {
+            "winner": "Noboru Ueda",
+            "team": "Team Pileri"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Noboru Ueda",
+        "team": "Team Pileri"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Gran Premio Lucky Strike de España",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1997-05-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1997-05-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-05-04",
+          "time": null,
+          "result": {
+            "winner": "Valentino Rossi",
+            "team": "Nastro Azzurro Aprilia"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Valentino Rossi",
+        "team": "Nastro Azzurro Aprilia"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Mugello Circuit",
+      "location": "Scarperia e San Piero",
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia Polini",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1997-05-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1997-05-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-05-18",
+          "time": null,
+          "result": {
+            "winner": "Valentino Rossi",
+            "team": "Nastro Azzurro Aprilia"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Valentino Rossi",
+        "team": "Nastro Azzurro Aprilia"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "A1-Ring",
+      "location": "Spielberg",
+      "country": "AT",
+      "official_name": "Motorrad Grand Prix von Österreich",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1997-05-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1997-05-31",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-06-01",
+          "time": null,
+          "result": {
+            "winner": "Noboru Ueda",
+            "team": "Team Pileri"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Noboru Ueda",
+        "team": "Team Pileri"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit Paul Ricard",
+      "location": "Le Castellet",
+      "country": "FR",
+      "official_name": "Grand Prix de France",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1997-06-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1997-06-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-06-08",
+          "time": null,
+          "result": {
+            "winner": "Valentino Rossi",
+            "team": "Nastro Azzurro Aprilia"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Valentino Rossi",
+        "team": "Nastro Azzurro Aprilia"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Lucky Strike Dutch Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1997-06-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1997-06-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-06-28",
+          "time": null,
+          "result": {
+            "winner": "Valentino Rossi",
+            "team": "Nastro Azzurro Aprilia"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Valentino Rossi",
+        "team": "Nastro Azzurro Aprilia"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "City of Imola Grand Prix",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "Imola",
+      "country": "IT",
+      "official_name": "Gran Premio Cirio Città di Imola",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1997-07-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1997-07-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-07-06",
+          "time": null,
+          "result": {
+            "winner": "Valentino Rossi",
+            "team": "Nastro Azzurro Aprilia"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Valentino Rossi",
+        "team": "Nastro Azzurro Aprilia"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "country": "DE",
+      "official_name": "ADAC Motorrad Grand Prix Deutschland",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1997-07-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1997-07-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-07-20",
+          "time": null,
+          "result": {
+            "winner": "Valentino Rossi",
+            "team": "Nastro Azzurro Aprilia"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Valentino Rossi",
+        "team": "Nastro Azzurro Aprilia"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Rio de Janeiro Grand Prix",
+      "circuit": "Autódromo Internacional Nelson Piquet",
+      "location": "Rio de Janeiro",
+      "country": "BR",
+      "official_name": "Lucky Strike Rio Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1997-08-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1997-08-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-08-03",
+          "time": null,
+          "result": {
+            "winner": "Valentino Rossi",
+            "team": "Nastro Azzurro Aprilia"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Valentino Rossi",
+        "team": "Nastro Azzurro Aprilia"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Donington Park",
+      "location": "Castle Donington",
+      "country": "GB",
+      "official_name": "Sun British Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1997-08-15",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1997-08-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-08-17",
+          "time": null,
+          "result": {
+            "winner": "Valentino Rossi",
+            "team": "Nastro Azzurro Aprilia"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Valentino Rossi",
+        "team": "Nastro Azzurro Aprilia"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Czech Republic Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CZ",
+      "official_name": "Grand Prix České republiky",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1997-08-29",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1997-08-30",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-08-31",
+          "time": null,
+          "result": {
+            "winner": "Noboru Ueda",
+            "team": "Team Pileri"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Noboru Ueda",
+        "team": "Team Pileri"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "Catalan Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "Gran Premi Marlboro de Catalunya",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1997-09-12",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1997-09-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-09-14",
+          "time": null,
+          "result": {
+            "winner": "Valentino Rossi",
+            "team": "Nastro Azzurro Aprilia"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Valentino Rossi",
+        "team": "Nastro Azzurro Aprilia"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 14,
+      "grand_prix": "Indonesian Grand Prix",
+      "circuit": "Sentul International Circuit",
+      "location": "Sentul City",
+      "country": "ID",
+      "official_name": "Marlboro Indonesian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1997-09-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1997-09-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-09-28",
+          "time": null,
+          "result": {
+            "winner": "Valentino Rossi",
+            "team": "Nastro Azzurro Aprilia"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Valentino Rossi",
+        "team": "Nastro Azzurro Aprilia"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 15,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Phillip Island Grand Prix Circuit",
+      "location": "Ventnor",
+      "country": "AU",
+      "official_name": "Australian Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1997-10-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1997-10-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-10-05",
+          "time": null,
+          "result": {
+            "winner": "Noboru Ueda",
+            "team": "Team Pileri"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Noboru Ueda",
+        "team": "Team Pileri"
+      },
+      "sprint_result": null
+    }
+  ]
+}

@@ -1,0 +1,653 @@
+{
+  "competition": "Moto3",
+  "season": 2008,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Qatar Grand Prix",
+      "circuit": "Lusail International Circuit",
+      "location": "Lusail",
+      "country": "QA",
+      "official_name": "Commercialbank Grand Prix of Qatar",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-03-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-03-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-03-09",
+          "time": null,
+          "result": {
+            "winner": "Sergio Gadea",
+            "team": "Bancaja Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Sergio Gadea",
+        "team": "Bancaja Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Gran Premio bwin.com de España",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-03-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-03-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-03-30",
+          "time": null,
+          "result": {
+            "winner": "Simone Corsi",
+            "team": "Jack & Jones WRB"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Simone Corsi",
+        "team": "Jack & Jones WRB"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Portuguese Grand Prix",
+      "circuit": "Autódromo do Estoril",
+      "location": "Alcabideche",
+      "country": "PT",
+      "official_name": "bwin.com Grande Prémio de Portugal",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-04-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-04-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-04-13",
+          "time": null,
+          "result": {
+            "winner": "Simone Corsi",
+            "team": "Jack & Jones WRB"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Simone Corsi",
+        "team": "Jack & Jones WRB"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Chinese Grand Prix",
+      "circuit": "Shanghai International Circuit",
+      "location": "Jiading",
+      "country": "CN",
+      "official_name": "Pramac Grand Prix of China",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-05-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-05-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-05-04",
+          "time": null,
+          "result": {
+            "winner": "Andrea Iannone",
+            "team": "I.C. Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Andrea Iannone",
+        "team": "I.C. Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Bugatti Circuit",
+      "location": "Le Mans",
+      "country": "FR",
+      "official_name": "Alice Grand Prix de France",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-05-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-05-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-05-18",
+          "time": null,
+          "result": {
+            "winner": "Mike di Meglio",
+            "team": "Ajo Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Mike di Meglio",
+        "team": "Ajo Motorsport"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Mugello Circuit",
+      "location": "Scarperia e San Piero",
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia Alice",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-05-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-05-31",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-06-01",
+          "time": null,
+          "result": {
+            "winner": "Simone Corsi",
+            "team": "Jack & Jones WRB"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Simone Corsi",
+        "team": "Jack & Jones WRB"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Catalan Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "Gran Premi Cinzano de Catalunya",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-06-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-06-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-06-08",
+          "time": null,
+          "result": {
+            "winner": "Mike di Meglio",
+            "team": "Ajo Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Mike di Meglio",
+        "team": "Ajo Motorsport"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Donington Park",
+      "location": "Castle Donington",
+      "country": "GB",
+      "official_name": "bwin.com British Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-06-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-06-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-06-22",
+          "time": null,
+          "result": {
+            "winner": "Scott Redding",
+            "team": "Blusens Aprilia Junior"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Scott Redding",
+        "team": "Blusens Aprilia Junior"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "A-Style TT Assen",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-06-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-06-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-06-28",
+          "time": null,
+          "result": {
+            "winner": "Gábor Talmácsi",
+            "team": "Bancaja Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Gábor Talmácsi",
+        "team": "Bancaja Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Sachsenring",
+      "location": "Hohenstein-Ernstthal",
+      "country": "DE",
+      "official_name": "Alice Motorrad Grand Prix Deutschland",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-07-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-07-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-07-13",
+          "time": null,
+          "result": {
+            "winner": "Mike di Meglio",
+            "team": "Ajo Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Mike di Meglio",
+        "team": "Ajo Motorsport"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Czech Republic Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CZ",
+      "official_name": "Cardion ab Grand Prix České republiky",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-08-15",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-08-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-08-17",
+          "time": null,
+          "result": {
+            "winner": "Stefan Bradl",
+            "team": "Grizzly Gas Kiefer Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Stefan Bradl",
+        "team": "Grizzly Gas Kiefer Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "San Marino and Rimini Riviera Grand Prix",
+      "circuit": "Misano World Circuit",
+      "location": "Misano Adriatico",
+      "country": "SM",
+      "official_name": "Gran Premio Cinzano di San Marino e Della Riviera di Rimini",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-08-29",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-08-30",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-08-31",
+          "time": null,
+          "result": {
+            "winner": "Gábor Talmácsi",
+            "team": "Bancaja Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Gábor Talmácsi",
+        "team": "Bancaja Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "Indianapolis Grand Prix",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "Red Bull Indianapolis Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-09-12",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-09-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-09-14",
+          "time": null,
+          "result": {
+            "winner": "Nicolás Terol",
+            "team": "Jack & Jones WRB"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Nicolás Terol",
+        "team": "Jack & Jones WRB"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 14,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Twin Ring Motegi",
+      "location": "Motegi",
+      "country": "JP",
+      "official_name": "A-Style Grand Prix of Japan",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-09-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-09-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-09-28",
+          "time": null,
+          "result": {
+            "winner": "Stefan Bradl",
+            "team": "Grizzly Gas Kiefer Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Stefan Bradl",
+        "team": "Grizzly Gas Kiefer Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 15,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Phillip Island Grand Prix Circuit",
+      "location": "Ventnor",
+      "country": "AU",
+      "official_name": "Australian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-10-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-10-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-10-05",
+          "time": null,
+          "result": {
+            "winner": "Mike di Meglio",
+            "team": "Ajo Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Mike di Meglio",
+        "team": "Ajo Motorsport"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 16,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Sepang",
+      "country": "MY",
+      "official_name": "Polini Malaysian Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-10-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-10-18",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-10-19",
+          "time": null,
+          "result": {
+            "winner": "Gábor Talmácsi",
+            "team": "Bancaja Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Gábor Talmácsi",
+        "team": "Bancaja Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 17,
+      "grand_prix": "Valencian Community Grand Prix",
+      "circuit": "Circuit Ricardo Tormo",
+      "location": "Cheste",
+      "country": "ES",
+      "official_name": "Gran Premio Parts Europe de la Comunitat Valenciana",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2008-10-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2008-10-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-10-26",
+          "time": null,
+          "result": {
+            "winner": "Simone Corsi",
+            "team": "Jack & Jones WRB"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Simone Corsi",
+        "team": "Jack & Jones WRB"
+      },
+      "sprint_result": null
+    }
+  ]
+}

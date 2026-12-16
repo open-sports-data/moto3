@@ -1,0 +1,54 @@
+# 1975 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Country: FR | Official: French Grand Prix | Class: 125cc
+1975-03-28 TBD | Practice
+1975-03-29 TBD | Qualifying
+1975-03-30 TBD | Race | Winner: Kent Andersson | Team: Yamaha
+
+Round 2 | Spanish Grand Prix | Circuito Permanente del Jarama | San Sebastián de los Reyes | Country: ES | Official: Spanish Grand Prix | Class: 125cc
+1975-04-18 TBD | Practice
+1975-04-19 TBD | Qualifying
+1975-04-20 TBD | Race | Winner: Paolo Pileri | Team: Morbidelli
+
+Round 3 | Austrian Grand Prix | Salzburgring | Koppl | Country: AT | Official: Austrian Grand Prix | Class: 125cc
+1975-05-02 TBD | Practice
+1975-05-03 TBD | Qualifying
+1975-05-04 TBD | Race | Winner: Paolo Pileri | Team: Morbidelli
+
+Round 4 | German Grand Prix | Hockenheimring | Hockenheim | Country: DE | Official: German Grand Prix | Class: 125cc
+1975-05-09 TBD | Practice
+1975-05-10 TBD | Qualifying
+1975-05-11 TBD | Race | Winner: Paolo Pileri | Team: Morbidelli
+
+Round 5 | Nations Grand Prix | Imola | Imola | Country: IT | Official: Nations Grand Prix | Class: 125cc
+1975-05-16 TBD | Practice
+1975-05-17 TBD | Qualifying
+1975-05-18 TBD | Race | Winner: Paolo Pileri | Team: Morbidelli
+
+Round 6 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT | Class: 125cc
+1975-06-26 TBD | Practice
+1975-06-27 TBD | Qualifying
+1975-06-28 TBD | Race | Winner: Paolo Pileri | Team: Morbidelli
+
+Round 7 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Spa | Country: BE | Official: Belgian Grand Prix | Class: 125cc
+1975-07-04 TBD | Practice
+1975-07-05 TBD | Qualifying
+1975-07-06 TBD | Race | Winner: Paolo Pileri | Team: Morbidelli
+
+Round 8 | Swedish Grand Prix | Anderstorp | Anderstorp | Country: SE | Official: Swedish Grand Prix | Class: 125cc
+1975-07-18 TBD | Practice
+1975-07-19 TBD | Qualifying
+1975-07-20 TBD | Race | Winner: Paolo Pileri | Team: Morbidelli
+
+Round 9 | Czechoslovak Grand Prix | Brno Circuit | Brno | Country: CS | Official: Czechoslovak Grand Prix | Class: 125cc
+1975-08-22 TBD | Practice
+1975-08-23 TBD | Qualifying
+1975-08-24 TBD | Race | Winner: Leif Gustafsson | Team: Yamaha
+
+Round 10 | Yugoslavian Grand Prix | Opatija Circuit | Opatija | Country: YU | Official: Yugoslavian Grand Prix | Class: 125cc
+1975-09-19 TBD | Practice
+1975-09-20 TBD | Qualifying
+1975-09-21 TBD | Race | Winner: Dieter Braun | Team: ???

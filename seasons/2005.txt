@@ -1,0 +1,84 @@
+# 2005 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio Marlboro de España | Class: 125cc
+2005-04-08 TBD | Practice
+2005-04-09 TBD | Qualifying
+2005-04-10 TBD | Race | Winner: Marco Simoncelli | Team: Nocable.it Race
+
+Round 2 | Portuguese Grand Prix | Autódromo do Estoril | Alcabideche | Country: PT | Official: betandwin.com Grande Prémio de Portugal | Class: 125cc
+2005-04-15 TBD | Practice
+2005-04-16 TBD | Qualifying
+2005-04-17 TBD | Race | Winner: Mika Kallio | Team: Red Bull KTM GP125
+
+Round 3 | Chinese Grand Prix | Shanghai International Circuit | Jiading | Country: CN | Official: Taobao.com Grand Prix of China | Class: 125cc
+2005-04-29 TBD | Practice
+2005-04-30 TBD | Qualifying
+2005-05-01 TBD | Race | Winner: Mattia Pasini | Team: Totti Top Sport – NGS
+
+Round 4 | French Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Grand Prix Alice de France | Class: 125cc
+2005-05-13 TBD | Practice
+2005-05-14 TBD | Qualifying
+2005-05-15 TBD | Race | Winner: Thomas Lüthi | Team: Elit Grand Prix
+
+Round 5 | Italian Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio Alice d'Italia | Class: 125cc
+2005-06-03 TBD | Practice
+2005-06-04 TBD | Qualifying
+2005-06-05 TBD | Race | Winner: Gábor Talmácsi | Team: Red Bull KTM GP125
+
+Round 6 | Catalan Grand Prix | Circuit de Catalunya | Montmeló | Country: ES | Official: Gran Premi Gauloises de Catalunya | Class: 125cc
+2005-06-10 TBD | Practice
+2005-06-11 TBD | Qualifying
+2005-06-12 TBD | Race | Winner: Mattia Pasini | Team: Totti Top Sport – NGS
+
+Round 7 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Gauloises TT Assen | Class: 125cc
+2005-06-23 TBD | Practice
+2005-06-24 TBD | Qualifying
+2005-06-25 TBD | Race | Winner: Gábor Talmácsi | Team: Red Bull KTM GP125
+
+Round 8 | British Grand Prix | Donington Park | Castle Donington | Country: GB | Official: betandwin.com British Grand Prix | Class: 125cc
+2005-07-22 TBD | Practice
+2005-07-23 TBD | Qualifying
+2005-07-24 TBD | Race | Winner: Julián Simón | Team: Red Bull KTM GP125
+
+Round 9 | German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: Alice Motorrad Grand Prix Deutschland | Class: 125cc
+2005-07-29 TBD | Practice
+2005-07-30 TBD | Qualifying
+2005-07-31 TBD | Race | Winner: Mika Kallio | Team: Red Bull KTM GP125
+
+Round 10 | Czech Republic Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Gauloises Grand Prix České republiky | Class: 125cc
+2005-08-26 TBD | Practice
+2005-08-27 TBD | Qualifying
+2005-08-28 TBD | Race | Winner: Thomas Lüthi | Team: Elit Grand Prix
+
+Round 11 | Japanese Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Grand Prix of Japan | Class: 125cc
+2005-09-16 TBD | Practice
+2005-09-17 TBD | Qualifying
+2005-09-18 TBD | Race | Winner: Mika Kallio | Team: Red Bull KTM GP125
+
+Round 12 | Malaysian Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Marlboro Malaysian Motorcycle Grand Prix | Class: 125cc
+2005-09-23 TBD | Practice
+2005-09-24 TBD | Qualifying
+2005-09-25 TBD | Race | Winner: Thomas Lüthi | Team: Elit Grand Prix
+
+Round 13 | Qatar Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Marlboro Grand Prix of Qatar | Class: 125cc
+2005-09-29 TBD | Practice
+2005-09-30 TBD | Qualifying
+2005-10-01 TBD | Race | Winner: Gábor Talmácsi | Team: Red Bull KTM GP125
+
+Round 14 | Australian Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: Polini Grand Prix of Australia | Class: 125cc
+2005-10-14 TBD | Practice
+2005-10-15 TBD | Qualifying
+2005-10-16 TBD | Race | Winner: Thomas Lüthi | Team: Elit Grand Prix
+
+Round 15 | Turkish Grand Prix | Istanbul Park | Tuzla | Country: TR | Official: Grand Prix of Turkey | Class: 125cc
+2005-10-21 TBD | Practice
+2005-10-22 TBD | Qualifying
+2005-10-23 TBD | Race | Winner: Mike Di Meglio | Team: Kopron Racing World
+
+Round 16 | Valencian Community Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio betandwin.com de la Comunitat Valenciana | Class: 125cc
+2005-11-04 TBD | Practice
+2005-11-05 TBD | Qualifying
+2005-11-06 TBD | Race | Winner: Mika Kallio | Team: Red Bull KTM GP125

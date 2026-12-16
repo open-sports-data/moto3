@@ -1,0 +1,539 @@
+{
+  "competition": "Moto3",
+  "season": 1993,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Eastern Creek Raceway",
+      "location": "Eastern Creek",
+      "country": "AU",
+      "official_name": "Foster's Australian Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1993-03-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1993-03-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-03-28",
+          "time": null,
+          "result": {
+            "winner": "Dirk Raudies",
+            "team": "Europa Raudies-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dirk Raudies",
+        "team": "Europa Raudies-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Shah Alam Circuit",
+      "location": "Shah Alam",
+      "country": "MY",
+      "official_name": "Malaysia Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1993-04-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1993-04-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-04-04",
+          "time": null,
+          "result": {
+            "winner": "Dirk Raudies",
+            "team": "Europa Raudies-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dirk Raudies",
+        "team": "Europa Raudies-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "country": "JP",
+      "official_name": "Marlboro GP",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1993-04-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1993-04-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-04-18",
+          "time": null,
+          "result": {
+            "winner": "Dirk Raudies",
+            "team": "Europa Raudies-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dirk Raudies",
+        "team": "Europa Raudies-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Gran Premio de España Ducados",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1993-04-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1993-05-01",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-05-02",
+          "time": null,
+          "result": {
+            "winner": "Kazuto Sakata",
+            "team": "F.C.C. Technical Sports-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kazuto Sakata",
+        "team": "F.C.C. Technical Sports-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Salzburgring",
+      "location": "Plainfeld",
+      "country": "AT",
+      "official_name": "Austrian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1993-05-14",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1993-05-15",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-05-16",
+          "time": null,
+          "result": {
+            "winner": "Takeshi Tsujimura",
+            "team": "F.C.C. Technical Sports-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Takeshi Tsujimura",
+        "team": "F.C.C. Technical Sports-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "country": "DE",
+      "official_name": "Grand Prix von Deutschland",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1993-06-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1993-06-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-06-13",
+          "time": null,
+          "result": {
+            "winner": "Dirk Raudies",
+            "team": "Europa Raudies-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dirk Raudies",
+        "team": "Europa Raudies-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Lucky Strike Dutch Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1993-06-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1993-06-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-06-26",
+          "time": null,
+          "result": {
+            "winner": "Dirk Raudies",
+            "team": "Europa Raudies-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dirk Raudies",
+        "team": "Europa Raudies-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "Gran Premi Pepsi d'Europa",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1993-07-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1993-07-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-07-04",
+          "time": null,
+          "result": {
+            "winner": "Noboru Ueda",
+            "team": "Marlboro-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Noboru Ueda",
+        "team": "Marlboro-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "San Marino and Rimini Riviera Grand Prix",
+      "circuit": "Mugello Circuit",
+      "location": "Scarperia e San Piero",
+      "country": "SM",
+      "official_name": "Gran Premio di San Marino",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1993-07-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1993-07-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-07-18",
+          "time": null,
+          "result": {
+            "winner": "Dirk Raudies",
+            "team": "Europa Raudies-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dirk Raudies",
+        "team": "Europa Raudies-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Donington Park",
+      "location": "Castle Donington",
+      "country": "GB",
+      "official_name": "British Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1993-07-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1993-07-31",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-08-01",
+          "time": null,
+          "result": {
+            "winner": "Dirk Raudies",
+            "team": "Europa Raudies-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dirk Raudies",
+        "team": "Europa Raudies-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Czech Republic Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CZ",
+      "official_name": "Grand Prix České republiky",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1993-08-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1993-08-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-08-22",
+          "time": null,
+          "result": {
+            "winner": "Kazuto Sakata",
+            "team": "F.C.C. Technical Sports-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kazuto Sakata",
+        "team": "F.C.C. Technical Sports-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Misano World Circuit",
+      "location": "Misano Adriatico",
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1993-09-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1993-09-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-09-05",
+          "time": null,
+          "result": {
+            "winner": "Dirk Raudies",
+            "team": "Europa Raudies-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dirk Raudies",
+        "team": "Europa Raudies-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Laguna Seca Raceway",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "United States Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1993-09-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1993-09-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-09-12",
+          "time": null,
+          "result": {
+            "winner": "Dirk Raudies",
+            "team": "Europa Raudies-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dirk Raudies",
+        "team": "Europa Raudies-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 14,
+      "grand_prix": "File:Fédération Internationale de Motocyclisme Flag.svg",
+      "circuit": "Circuito Permanente del Jarama",
+      "location": "San Sebastián de los Reyes",
+      "country": "ES",
+      "official_name": "Fédération Internationale de Motocyclisme",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1993-09-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1993-09-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-09-26",
+          "time": null,
+          "result": {
+            "winner": "Ralf Waldmann",
+            "team": "Marlboro-Aprilia"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ralf Waldmann",
+        "team": "Marlboro-Aprilia"
+      },
+      "sprint_result": null
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+# 1991 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Country: JP | Official: Kibun Japanese Grand Prix | Class: 125cc
+1991-03-22 TBD | Practice
+1991-03-23 TBD | Qualifying
+1991-03-24 TBD | Race | Winner: Noboru Ueda | Team: Hero Sports TS
+
+Round 2 | Australian Grand Prix | Eastern Creek Raceway | Eastern Creek | Country: AU | Official: Tooheys Australian Motorcycle Grand Prix | Class: 125cc
+1991-04-05 TBD | Practice
+1991-04-06 TBD | Qualifying
+1991-04-07 TBD | Race | Winner: Loris Capirossi | Team: AGV-Pileri Corse
+
+Round 3 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio de España | Class: 125cc
+1991-05-10 TBD | Practice
+1991-05-11 TBD | Qualifying
+1991-05-12 TBD | Race | Winner: Noboru Ueda | Team: Hero Sports TS
+
+Round 4 | Italian Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio d'Italia | Class: 125cc
+1991-05-17 TBD | Practice
+1991-05-18 TBD | Qualifying
+1991-05-19 TBD | Race | Winner: Fausto Gresini | Team: AGV-Pileri Corse
+
+Round 5 | German Grand Prix | Hockenheimring | Hockenheim | Country: DE | Official: Großer Preis von Deutschland für Motorräder | Class: 125cc
+1991-05-24 TBD | Practice
+1991-05-25 TBD | Qualifying
+1991-05-26 TBD | Race | Winner: Ralf Waldmann | Team: Schuh/Zwafink Honda Racing
+
+Round 6 | Austrian Grand Prix | Salzburgring | Plainfeld | Country: AT | Official: Großer Preis von Österreich | Class: 125cc
+1991-06-07 TBD | Practice
+1991-06-08 TBD | Qualifying
+1991-06-09 TBD | Race | Winner: Fausto Gresini | Team: AGV-Pileri Corse
+
+Round 7 | European Grand Prix | Circuito Permanente del Jarama | San Sebastián de los Reyes | Country: ES | Official: G.P de Europa | Class: 125cc
+1991-06-14 TBD | Practice
+1991-06-15 TBD | Qualifying
+1991-06-16 TBD | Race | Winner: Loris Capirossi | Team: AGV-Pileri Corse
+
+Round 8 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT | Class: 125cc
+1991-06-27 TBD | Practice
+1991-06-28 TBD | Qualifying
+1991-06-29 TBD | Race | Winner: Ralf Waldmann | Team: Schuh/Zwafink Honda Racing
+
+Round 9 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Country: FR | Official: Grand Prix de France | Class: 125cc
+1991-07-19 TBD | Practice
+1991-07-20 TBD | Qualifying
+1991-07-21 TBD | Race | Winner: Loris Capirossi | Team: AGV-Pileri Corse
+
+Round 10 | British Grand Prix | Donington Park | Castle Donington | Country: GB | Official: Shell British Motorcycle Grand Prix | Class: 125cc
+1991-08-02 TBD | Practice
+1991-08-03 TBD | Qualifying
+1991-08-04 TBD | Race | Winner: Loris Capirossi | Team: AGV-Pileri Corse
+
+Round 11 | San Marino and Rimini Riviera Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: SM | Official: San Marino Grand Prix | Class: 125cc
+1991-08-16 TBD | Practice
+1991-08-17 TBD | Qualifying
+1991-08-18 TBD | Race | Winner: Peter Öttl | Team: AGV Racing Team
+
+Round 12 | Czech Republic Grand Prix | Brno Circuit | Brno | Country: CS | Official: Czechoslovak motorcycle Grand Prix | Class: 125cc
+1991-08-23 TBD | Practice
+1991-08-24 TBD | Qualifying
+1991-08-25 TBD | Race | Winner: Alessandro Gramigni | Team: Team Italia
+
+Round 13 | Malaysian Grand Prix | Shah Alam Circuit | Shah Alam | Country: MY | Official: Lucky Strike Malaysia Grand Prix | Class: 125cc
+1991-09-27 TBD | Practice
+1991-09-28 TBD | Qualifying
+1991-09-29 TBD | Race | Winner: Loris Capirossi | Team: AGV-Pileri Corse

@@ -1,0 +1,235 @@
+{
+  "competition": "Moto3",
+  "season": 1954,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Isle of Man TT",
+      "circuit": "Snaefell Mountain Course",
+      "location": "Douglas",
+      "country": "IM",
+      "official_name": "Isle of Man TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1954-06-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1954-06-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-06-18",
+          "time": null,
+          "result": {
+            "winner": "Rupert Hollaus",
+            "team": "NSU"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Rupert Hollaus",
+        "team": "NSU"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Ulster Grand Prix",
+      "circuit": "Dundrod Circuit",
+      "location": "Lisburn",
+      "country": "GB",
+      "official_name": "Ulster Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1954-06-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1954-06-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-06-26",
+          "time": null,
+          "result": {
+            "winner": "Rupert Hollaus",
+            "team": "NSU"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Rupert Hollaus",
+        "team": "NSU"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1954-07-08",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1954-07-09",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-07-10",
+          "time": null,
+          "result": {
+            "winner": "Rupert Hollaus",
+            "team": "NSU"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Rupert Hollaus",
+        "team": "NSU"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Solitude",
+      "location": "Stuttgart",
+      "country": "DE",
+      "official_name": "German Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1954-07-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1954-07-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-07-25",
+          "time": null,
+          "result": {
+            "winner": "Rupert Hollaus",
+            "team": "NSU"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Rupert Hollaus",
+        "team": "NSU"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Nations Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1954-09-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1954-09-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-09-12",
+          "time": null,
+          "result": {
+            "winner": "Guido Sala",
+            "team": "MV Agusta"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Guido Sala",
+        "team": "MV Agusta"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Montjuïc Circuit",
+      "location": "Barcelona",
+      "country": "ES",
+      "official_name": "Spanish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1954-10-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1954-10-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-10-03",
+          "time": null,
+          "result": {
+            "winner": "Tarquinio Provini",
+            "team": "Mondial"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Tarquinio Provini",
+        "team": "Mondial"
+      },
+      "sprint_result": null
+    }
+  ]
+}

@@ -1,0 +1,642 @@
+{
+  "season": 1962,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1962_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1962-05-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Mike Hailwood",
+              "team": "EMC"
+            },
+            {
+              "pos": 5,
+              "driver": "Rex Avery",
+              "team": "EMC"
+            },
+            {
+              "pos": 6,
+              "driver": "Francesco Villa",
+              "team": "Mondial"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "French Grand Prix",
+      "date": "1962-05-13",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Tommy Robb",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Ernst Degner",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 6,
+              "driver": "Jorge Kissling",
+              "team": "Bultaco"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Isle of Man TT",
+      "date": "1962-06-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Tommy Robb",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Tom Phillis",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Derek Minter",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Rex Avery",
+              "team": "EMC"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Dutch TT",
+      "date": "1962-06-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Tommy Robb",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Ernst Degner",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Mike Hailwood",
+              "team": "EMC"
+            },
+            {
+              "pos": 6,
+              "driver": "Stanislav Malina",
+              "team": "ČZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Belgian Grand Prix",
+      "date": "1962-07-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Paddy Driver",
+              "team": "EMC"
+            },
+            {
+              "pos": 4,
+              "driver": "Mike Hailwood",
+              "team": "EMC"
+            },
+            {
+              "pos": 5,
+              "driver": "Rex Avery",
+              "team": "EMC"
+            },
+            {
+              "pos": 6,
+              "driver": "Giuseppe Visenzi",
+              "team": "Ducati"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "West German Grand Prix",
+      "date": "1962-07-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Tommy Robb",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Mike Hailwood",
+              "team": "EMC"
+            },
+            {
+              "pos": 4,
+              "driver": "Bob McIntyre",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "John Grace",
+              "team": "Bultaco"
+            },
+            {
+              "pos": 6,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Ulster Grand Prix",
+      "date": "1962-08-11",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Tommy Robb",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Teisuke Tanaka",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 6,
+              "driver": "Paddy Driver",
+              "team": "EMC"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "East German Grand Prix",
+      "date": "1962-08-19",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Hans Fischer",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Tommy Robb",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Klaus Enderlein",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Werner Musiol",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1962-09-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Teisuke Tanaka",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Tommy Robb",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Alberto Pagani",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Paddy Driver",
+              "team": "EMC"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Finnish Grand Prix",
+      "date": "1962-09-23",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Alan Shepherd",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Hans Fischer",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 6,
+              "driver": "Jukka Petäjä",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Argentine Grand Prix",
+      "date": "1962-10-14",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Raúl Kissling",
+              "team": "DKW"
+            },
+            {
+              "pos": 3,
+              "driver": "Mitsuo Itoh",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Limburg Moreira",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Marzillo Chizzini",
+              "team": "Bultaco"
+            },
+            {
+              "pos": 6,
+              "driver": "Pedro Rosenthal",
+              "team": "Tohatsu"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda",
+              "points": 48
+            },
+            {
+              "pos": 2,
+              "driver": "Jim Redman",
+              "team": "Honda",
+              "points": 38
+            },
+            {
+              "pos": 3,
+              "driver": "Tommy Robb",
+              "team": "Honda",
+              "points": 30
+            },
+            {
+              "pos": 4,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda",
+              "points": 16
+            },
+            {
+              "pos": 5,
+              "driver": "Mike Hailwood",
+              "team": "EMC",
+              "points": 12
+            },
+            {
+              "pos": 6,
+              "driver": "Teisuke Tanaka",
+              "team": "Honda",
+              "points": 11
+            },
+            {
+              "pos": 7,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki",
+              "points": 11
+            },
+            {
+              "pos": 8,
+              "driver": "Hans Fischer",
+              "team": "MZ",
+              "points": 7
+            },
+            {
+              "pos": 9,
+              "driver": "Raúl Kissling",
+              "team": "DKW",
+              "points": 6
+            },
+            {
+              "pos": 10,
+              "driver": "Paddy Driver",
+              "team": "EMC",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ernst Degner",
+              "team": "Suzuki",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Rex Avery",
+              "team": "EMC",
+              "points": 5
+            },
+            {
+              "pos": 13,
+              "driver": "Tom Phillis",
+              "team": "Honda",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Alan Shepherd",
+              "team": "MZ",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Mitsuo Itoh",
+              "team": "Suzuki",
+              "points": 4
+            },
+            {
+              "pos": 16,
+              "driver": "Derek Minter",
+              "team": "Honda",
+              "points": 3
+            },
+            {
+              "pos": 16,
+              "driver": "Bob McIntyre",
+              "team": "Honda",
+              "points": 3
+            },
+            {
+              "pos": 16,
+              "driver": "Limburg Moreira",
+              "team": "Honda",
+              "points": 3
+            },
+            {
+              "pos": 19,
+              "driver": "John Grace",
+              "team": "Bultaco",
+              "points": 2
+            },
+            {
+              "pos": 19,
+              "driver": "Klaus Enderlein",
+              "team": "MZ",
+              "points": 2
+            },
+            {
+              "pos": 19,
+              "driver": "Alberto Pagani",
+              "team": "Honda",
+              "points": 2
+            },
+            {
+              "pos": 19,
+              "driver": "Frank Perris",
+              "team": "Suzuki",
+              "points": 2
+            },
+            {
+              "pos": 19,
+              "driver": "Marzillo Chizzini",
+              "team": "Bultaco",
+              "points": 2
+            },
+            {
+              "pos": 24,
+              "driver": "Francesco Villa",
+              "team": "Mondial",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Jorge Kissling",
+              "team": "Bultaco",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Stanislav Malina",
+              "team": "ČZ",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Giuseppe Visenzi",
+              "team": "Ducati",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Werner Musiol",
+              "team": "MZ",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Jukka Petäjä",
+              "team": "MZ",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Pedro Rosenthal",
+              "team": "Tohatsu",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

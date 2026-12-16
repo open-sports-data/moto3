@@ -1,0 +1,74 @@
+# 1998 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Country: JP | Official: Marlboro Grand Prix of Japan | Class: 125cc
+1998-04-03 TBD | Practice
+1998-04-04 TBD | Qualifying
+1998-04-05 TBD | Race | Winner: Kazuto Sakata | Team: UGT 3000
+
+Round 2 | Malaysian Grand Prix | Johor Circuit | Pasir Gudang | Country: MY | Official: Marlboro Malaysian Grand Prix | Class: 125cc
+1998-04-17 TBD | Practice
+1998-04-18 TBD | Qualifying
+1998-04-19 TBD | Race | Winner: Noboru Ueda | Team: Givi Honda LCR
+
+Round 3 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio Marlboro de España | Class: 125cc
+1998-05-01 TBD | Practice
+1998-05-02 TBD | Qualifying
+1998-05-03 TBD | Race | Winner: Kazuto Sakata | Team: UGT 3000
+
+Round 4 | Italian Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio Q8 d'Italia | Class: 125cc
+1998-05-15 TBD | Practice
+1998-05-16 TBD | Qualifying
+1998-05-17 TBD | Race | Winner: Tomomi Manako | Team: Team UGT 3000
+
+Round 5 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Country: FR | Official: Grand Prix de France | Class: 125cc
+1998-05-29 TBD | Practice
+1998-05-30 TBD | Qualifying
+1998-05-31 TBD | Race | Winner: Kazuto Sakata | Team: UGT 3000
+
+Round 6 | Madrid Grand Prix | Circuito Permanente del Jarama | San Sebastián de los Reyes | Country: ES | Official: Gran Premio Comunidad de Madrid | Class: 125cc
+1998-06-12 TBD | Practice
+1998-06-13 TBD | Qualifying
+1998-06-14 TBD | Race | Winner: Lucio Cecchinello | Team: Givi Honda LCR
+
+Round 7 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Rizla Dutch TT | Class: 125cc
+1998-06-25 TBD | Practice
+1998-06-26 TBD | Qualifying
+1998-06-27 TBD | Race | Winner: Marco Melandri | Team: Benetton Matteoni OXS Matteoni
+
+Round 8 | British Grand Prix | Donington Park | Castle Donington | Country: GB | Official: British Grand Prix | Class: 125cc
+1998-07-03 TBD | Practice
+1998-07-04 TBD | Qualifying
+1998-07-05 TBD | Race | Winner: Kazuto Sakata | Team: UGT 3000
+
+Round 9 | German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: Polini Motorrad Grand Prix Deutschland | Class: 125cc
+1998-07-17 TBD | Practice
+1998-07-18 TBD | Qualifying
+1998-07-19 TBD | Race | Winner: Tomomi Manako | Team: Team UGT 3000
+
+Round 10 | Czech Republic Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Grand Prix České republiky | Class: 125cc
+1998-08-21 TBD | Practice
+1998-08-22 TBD | Qualifying
+1998-08-23 TBD | Race | Winner: Marco Melandri | Team: Benetton Matteoni OXS Matteoni
+
+Round 11 | City of Imola Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Country: IT | Official: Gran Premio Cirio Città di Imola | Class: 125cc
+1998-09-04 TBD | Practice
+1998-09-05 TBD | Qualifying
+1998-09-06 TBD | Race | Winner: Tomomi Manako | Team: Team UGT 3000
+
+Round 12 | Catalan Grand Prix | Circuit de Catalunya | Montmeló | Country: ES | Official: Grand Prix Marlboro de Catalunya | Class: 125cc
+1998-09-18 TBD | Practice
+1998-09-19 TBD | Qualifying
+1998-09-20 TBD | Race | Winner: Tomomi Manako | Team: Team UGT 3000
+
+Round 13 | Australian Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: Qantas Australian Grand Prix | Class: 125cc
+1998-10-02 TBD | Practice
+1998-10-03 TBD | Qualifying
+1998-10-04 TBD | Race | Winner: Masao Azuma | Team: Mac Motors Liegeois Competicion
+
+Round 14 | Argentine Grand Prix | Autódromo Oscar Alfredo Gálvez | Buenos Aires | Country: AR | Official: Gran Premio Marlboro de Argentina | Class: 125cc
+1998-10-23 TBD | Practice
+1998-10-24 TBD | Qualifying
+1998-10-25 TBD | Race | Winner: Tomomi Manako | Team: Team UGT 3000

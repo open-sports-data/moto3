@@ -1,0 +1,84 @@
+# 2002 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Country: JP | Official: SKYY vodka Grand Prix of Japan | Class: 125cc
+2002-04-05 TBD | Practice
+2002-04-06 TBD | Qualifying
+2002-04-07 TBD | Race | Winner: Arnaud Vincent | Team: Imola Circuit Exalt Cycle Race
+
+Round 2 | South African Grand Prix | Phakisa Freeway | Odendaalsrus | Country: ZA | Official: Africa's Grand Prix | Class: 125cc
+2002-04-19 TBD | Practice
+2002-04-20 TBD | Qualifying
+2002-04-21 TBD | Race | Winner: Manuel Poggiali | Team: Gilera Racing
+
+Round 3 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio Marlboro de España | Class: 125cc
+2002-05-03 TBD | Practice
+2002-05-04 TBD | Qualifying
+2002-05-05 TBD | Race | Winner: Lucio Cecchinello | Team: Safilo Oxydo Race LCR
+
+Round 4 | French Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Polini Grand Prix de France | Class: 125cc
+2002-05-17 TBD | Practice
+2002-05-18 TBD | Qualifying
+2002-05-19 TBD | Race | Winner: Lucio Cecchinello | Team: Safilo Oxydo Race LCR
+
+Round 5 | Italian Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio Cinzano d'Italia | Class: 125cc
+2002-05-31 TBD | Practice
+2002-06-01 TBD | Qualifying
+2002-06-02 TBD | Race | Winner: Manuel Poggiali | Team: Gilera Racing
+
+Round 6 | Catalan Grand Prix | Circuit de Catalunya | Montmeló | Country: ES | Official: Gran Premi Marlboro de Catalunya | Class: 125cc
+2002-06-14 TBD | Practice
+2002-06-15 TBD | Qualifying
+2002-06-16 TBD | Race | Winner: Manuel Poggiali | Team: Gilera Racing
+
+Round 7 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Gauloises Dutch TT | Class: 125cc
+2002-06-27 TBD | Practice
+2002-06-28 TBD | Qualifying
+2002-06-29 TBD | Race | Winner: Daniel Pedrosa | Team: Telefónica Movistar jnr Team
+
+Round 8 | British Grand Prix | Donington Park | Castle Donington | Country: GB | Official: Cinzano British Grand Prix | Class: 125cc
+2002-07-12 TBD | Practice
+2002-07-13 TBD | Qualifying
+2002-07-14 TBD | Race | Winner: Arnaud Vincent | Team: Imola Circuit Exalt Cycle Race
+
+Round 9 | German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: Cinzano Motorrad Grand Prix Deutschland | Class: 125cc
+2002-07-19 TBD | Practice
+2002-07-20 TBD | Qualifying
+2002-07-21 TBD | Race | Winner: Arnaud Vincent | Team: Imola Circuit Exalt Cycle Race
+
+Round 10 | Czech Republic Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Gauloises Grand Prix České republiky | Class: 125cc
+2002-08-23 TBD | Practice
+2002-08-24 TBD | Qualifying
+2002-08-25 TBD | Race | Winner: Lucio Cecchinello | Team: Safilo Oxydo Race LCR
+
+Round 11 | Portuguese Grand Prix | Autódromo do Estoril | Alcabideche | Country: PT | Official: Grande Prémio Marlboro de Portugal | Class: 125cc
+2002-09-06 TBD | Practice
+2002-09-07 TBD | Qualifying
+2002-09-08 TBD | Race | Winner: Arnaud Vincent | Team: Imola Circuit Exalt Cycle Race
+
+Round 12 | Rio de Janeiro Grand Prix | Autódromo Internacional Nelson Piquet | Rio de Janeiro | Country: BR | Official: Cinzano Rio Grand Prix | Class: 125cc
+2002-09-19 TBD | Practice
+2002-09-20 TBD | Qualifying
+2002-09-21 TBD | Race | Winner: Masao Azuma | Team: Tribe by Breil
+
+Round 13 | Pacific Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Gauloises Pacific Grand Prix of Motegi | Class: 125cc
+2002-10-04 TBD | Practice
+2002-10-05 TBD | Qualifying
+2002-10-06 TBD | Race | Winner: Daniel Pedrosa | Team: Telefónica Movistar jnr Team
+
+Round 14 | Malaysian Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Gauloises Malaysian Motorcycle Grand Prix | Class: 125cc
+2002-10-11 TBD | Practice
+2002-10-12 TBD | Qualifying
+2002-10-13 TBD | Race | Winner: Arnaud Vincent | Team: Imola Circuit Exalt Cycle Race
+
+Round 15 | Australian Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: SKYY vodka Australian Grand Prix | Class: 125cc
+2002-10-18 TBD | Practice
+2002-10-19 TBD | Qualifying
+2002-10-20 TBD | Race | Winner: Manuel Poggiali | Team: Gilera Racing
+
+Round 16 | Valencian Community Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Marlboro de la Comunitat Valenciana | Class: 125cc
+2002-11-01 TBD | Practice
+2002-11-02 TBD | Qualifying
+2002-11-03 TBD | Race | Winner: Daniel Pedrosa | Team: Telefónica Movistar jnr Team

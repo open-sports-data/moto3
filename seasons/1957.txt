@@ -1,0 +1,34 @@
+# 1957 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | German Grand Prix | Hockenheimring | Hockenheim | Country: DE | Official: German Grand Prix | Class: 125cc
+1957-05-17 TBD | Practice
+1957-05-18 TBD | Qualifying
+1957-05-19 TBD | Race | Winner: Carlo Ubbiali | Team: MV Agusta
+
+Round 2 | Isle of Man TT | Snaefell Mountain Course | Douglas | Country: IM | Official: Isle of Man TT | Class: 125cc
+1957-06-05 TBD | Practice
+1957-06-06 TBD | Qualifying
+1957-06-07 TBD | Race | Winner: Tarquinio Provini | Team: Mondial
+
+Round 3 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT | Class: 125cc
+1957-06-27 TBD | Practice
+1957-06-28 TBD | Qualifying
+1957-06-29 TBD | Race | Winner: Tarquinio Provini | Team: Mondial
+
+Round 4 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Country: BE | Official: Belgian Grand Prix | Class: 125cc
+1957-07-05 TBD | Practice
+1957-07-06 TBD | Qualifying
+1957-07-07 TBD | Race | Winner: Tarquinio Provini | Team: Mondial
+
+Round 5 | Ulster Grand Prix | Dundrod Circuit | Lisburn | Country: GB | Official: Ulster Grand Prix | Class: 125cc
+1957-08-08 TBD | Practice
+1957-08-09 TBD | Qualifying
+1957-08-10 TBD | Race | Winner: Luigi Taveri | Team: MV Agusta
+
+Round 6 | Nations Grand Prix | Autodromo Nazionale di Monza | Monza | Country: IT | Official: Nations Grand Prix | Class: 125cc
+1957-08-30 TBD | Practice
+1957-08-31 TBD | Qualifying
+1957-09-01 TBD | Race | Winner: Carlo Ubbiali | Team: MV Agusta

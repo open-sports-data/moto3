@@ -1,0 +1,3409 @@
+{
+  "season": 2006,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2006_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "2006-03-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Lukáš Pešek",
+              "team": "Derbi Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Mattia Pasini",
+              "team": "Master - MVA Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP 125",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP 125",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Héctor Faubel",
+              "team": "Master - MVA Aspar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Sergio Gadea",
+              "team": "Master - MVA Aspar",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Joan Olivé",
+              "team": "SSM Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Pablo Nieto",
+              "team": "Multimedia Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Simone Corsi",
+              "team": "Squadra Corse Metis Gilera",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Malaguti Ajo Corse",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Federico Sandi",
+              "team": "SSM Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Andrea Iannone",
+              "team": "WTR Blauer USA",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Sandro Cortese",
+              "team": "Elit - Caffé Latte",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Bradley Smith",
+              "team": "Repsol Honda",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Manuel Hernández",
+              "team": "Nocable Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Nicolás Terol",
+              "team": "Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Michael Ranseder",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Mike Di Meglio",
+              "team": "FFM Honda Grand Prix 125",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Lorenzo Baroni",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Enrique Jerez",
+              "team": "WTR Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Vincent Braillard",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Imre Tóth",
+              "team": "Team Tóth",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Hugo van den Berg",
+              "team": "Varenhof Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Mateo Túnez",
+              "team": "Master - MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Michele Conti",
+              "team": "Valsir Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Esteve Rabat",
+              "team": "Honda BQRWürth Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Simone Grotzkyj",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 0
+            },
+            {
+              "pos": 32,
+              "driver": "Daniel Sáez",
+              "team": "Quinto Almoradi",
+              "points": 0
+            },
+            {
+              "pos": 33,
+              "driver": "Joey Litjens",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 34,
+              "driver": "Roberto Tamburini",
+              "team": "Matteoni Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Qatar Grand Prix",
+      "date": "2006-04-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP 125",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Sergio Gadea",
+              "team": "Master - MVA Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mattia Pasini",
+              "team": "Master - MVA Aspar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Pablo Nieto",
+              "team": "Multimedia Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Héctor Faubel",
+              "team": "Master - MVA Aspar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Ángel Rodríguez",
+              "team": "3C Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Thomas Lüthi",
+              "team": "Elit - Caffé Latte",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Simone Corsi",
+              "team": "Squadra Corse Metis Gilera",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP 125",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Raffaele De Rosa",
+              "team": "Multimedia Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Andrea Iannone",
+              "team": "WTR Blauer USA",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Fabrizio Lai",
+              "team": "Valsir Seedorf Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Malaguti Ajo Corse",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Nicolás Terol",
+              "team": "Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Aleix Espargaró",
+              "team": "Honda BQRWürth Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Michele Pirro",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Manuel Hernández",
+              "team": "Nocable Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Vincent Braillard",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Bradley Smith",
+              "team": "Repsol Honda",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Simone Grotzkyj",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Mateo Túnez",
+              "team": "Master - MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Stefan Bradl",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Joey Litjens",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Michele Conti",
+              "team": "Valsir Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Roberto Tamburini",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Lorenzo Baroni",
+              "team": "Humangest Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Turkish Grand Prix",
+      "date": "2006-04-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Héctor Faubel",
+              "team": "Master - MVA Aspar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Sergio Gadea",
+              "team": "Master - MVA Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Simone Corsi",
+              "team": "Squadra Corse Metis Gilera",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Joan Olivé",
+              "team": "SSM Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Lukáš Pešek",
+              "team": "Derbi Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Malaguti Ajo Corse",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Ángel Rodríguez",
+              "team": "3C Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP 125",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Thomas Lüthi",
+              "team": "Elit - Caffé Latte",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Fabrizio Lai",
+              "team": "Valsir Seedorf Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Pablo Nieto",
+              "team": "Multimedia Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Andrea Iannone",
+              "team": "WTR Blauer USA",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Sandro Cortese",
+              "team": "Elit - Caffé Latte",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Mattia Pasini",
+              "team": "Master - MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Manuel Hernández",
+              "team": "Nocable Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Stefan Bradl",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Alexis Masbou",
+              "team": "Malaguti Ajo Corse",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Aleix Espargaró",
+              "team": "Honda BQRWürth Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Michele Conti",
+              "team": "Valsir Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Raffaele De Rosa",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Mateo Túnez",
+              "team": "Master - MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Michael Ranseder",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Nicolás Terol",
+              "team": "Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Lorenzo Baroni",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Imre Tóth",
+              "team": "Team Tóth",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Simone Grotzkyj",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Roberto Tamburini",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 32,
+              "driver": "Vincent Braillard",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 33,
+              "driver": "Dino Lombardi",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 34,
+              "driver": "Joey Litjens",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 35,
+              "driver": "Federico Sandi",
+              "team": "SSM Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Chinese Grand Prix",
+      "date": "2006-05-14",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP 125",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mattia Pasini",
+              "team": "Master - MVA Aspar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP 125",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Lukáš Pešek",
+              "team": "Derbi Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Héctor Faubel",
+              "team": "Master - MVA Aspar",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Fabrizio Lai",
+              "team": "Valsir Seedorf Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Malaguti Ajo Corse",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Simone Corsi",
+              "team": "Squadra Corse Metis Gilera",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Sergio Gadea",
+              "team": "Master - MVA Aspar",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Raffaele De Rosa",
+              "team": "Multimedia Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Andrea Iannone",
+              "team": "WTR Blauer USA",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Joan Olivé",
+              "team": "SSM Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Mike Di Meglio",
+              "team": "FFM Honda Grand Prix 125",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Aleix Espargaró",
+              "team": "Honda BQRWürth Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Sandro Cortese",
+              "team": "Elit - Caffé Latte",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Michele Conti",
+              "team": "Valsir Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Nicolás Terol",
+              "team": "Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Stefan Bradl",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Manuel Hernández",
+              "team": "Nocable Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Bradley Smith",
+              "team": "Repsol Honda",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Federico Sandi",
+              "team": "SSM Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Simone Grotzkyj",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Michele Pirro",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Joey Litjens",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Mateo Túnez",
+              "team": "Master - MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Roberto Tamburini",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Vincent Braillard",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Dino Lombardi",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 32,
+              "driver": "Imre Tóth",
+              "team": "Team Tóth",
+              "points": 0
+            },
+            {
+              "pos": 33,
+              "driver": "Michael Ranseder",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "French Grand Prix",
+      "date": "2006-05-21",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Thomas Lüthi",
+              "team": "Elit - Caffé Latte",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP 125",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Fabrizio Lai",
+              "team": "Valsir Seedorf Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Pablo Nieto",
+              "team": "Multimedia Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Raffaele De Rosa",
+              "team": "Multimedia Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Joan Olivé",
+              "team": "SSM Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Sergio Gadea",
+              "team": "Master - MVA Aspar",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Andrea Iannone",
+              "team": "WTR Blauer USA",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Simone Corsi",
+              "team": "Squadra Corse Metis Gilera",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ángel Rodríguez",
+              "team": "3C Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP 125",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Malaguti Ajo Corse",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Héctor Faubel",
+              "team": "Master - MVA Aspar",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Sandro Cortese",
+              "team": "Elit - Caffé Latte",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Michael Ranseder",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Stefan Bradl",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Lorenzo Baroni",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Imre Tóth",
+              "team": "Team Tóth",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Bradley Smith",
+              "team": "Repsol Honda",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Manuel Hernández",
+              "team": "Nocable Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Michele Pirro",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Joey Litjens",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Hugo van den Berg",
+              "team": "Varenhof Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Mike Di Meglio",
+              "team": "FFM Honda Grand Prix 125",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Vincent Braillard",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Alexis Masbou",
+              "team": "Malaguti Ajo Corse",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Dino Lombardi",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Yannick Deschamps",
+              "team": "TVX Racing-CTR Distribution",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Italian Grand Prix",
+      "date": "2006-06-04",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mattia Pasini",
+              "team": "Master - MVA Aspar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Lukáš Pešek",
+              "team": "Derbi Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Sergio Gadea",
+              "team": "Master - MVA Aspar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Héctor Faubel",
+              "team": "Master - MVA Aspar",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP 125",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP 125",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Thomas Lüthi",
+              "team": "Elit - Caffé Latte",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Simone Corsi",
+              "team": "Squadra Corse Metis Gilera",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Fabrizio Lai",
+              "team": "Valsir Seedorf Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Pablo Nieto",
+              "team": "Multimedia Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Joan Olivé",
+              "team": "SSM Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Malaguti Ajo Corse",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Stefan Bradl",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Raffaele De Rosa",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Nicolás Terol",
+              "team": "Derbi Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Bradley Smith",
+              "team": "Repsol Honda",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Hiroaki Kuzuhara",
+              "team": "Malaguti Ajo Corse",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Daniele Rossi",
+              "team": "TicinoHosting-MTR",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Luca Verdini",
+              "team": "RCGM Team",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Roberto Lacalendola",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Simone Grotzkyj",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Imre Tóth",
+              "team": "Team Tóth",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Vincent Braillard",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Dino Lombardi",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Roberto Tamburini",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Michele Conti",
+              "team": "Valsir Seedorf Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Catalan Grand Prix",
+      "date": "2006-06-18",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Héctor Faubel",
+              "team": "Master - MVA Aspar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Sergio Gadea",
+              "team": "Master - MVA Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mattia Pasini",
+              "team": "Master - MVA Aspar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Lukáš Pešek",
+              "team": "Derbi Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Thomas Lüthi",
+              "team": "Elit - Caffé Latte",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Pablo Nieto",
+              "team": "Multimedia Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Joan Olivé",
+              "team": "SSM Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Fabrizio Lai",
+              "team": "Valsir Seedorf Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Nicolás Terol",
+              "team": "Derbi Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Raffaele De Rosa",
+              "team": "Multimedia Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Pol Espargaró",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Manuel Hernández",
+              "team": "Nocable Angaia Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Bradley Smith",
+              "team": "Repsol Honda",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Andrea Iannone",
+              "team": "WTR Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Mike Di Meglio",
+              "team": "FFM Honda Grand Prix 125",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Sandro Cortese",
+              "team": "Elit - Caffé Latte",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Michele Pirro",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Federico Sandi",
+              "team": "SSM Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Vincent Braillard",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Mateo Túnez",
+              "team": "Master - MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Lorenzo Baroni",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Dino Lombardi",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Imre Tóth",
+              "team": "Team Tóth",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Hugo van den Berg",
+              "team": "Varenhof Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Joey Litjens",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Roberto Tamburini",
+              "team": "Matteoni Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Dutch TT",
+      "date": "2006-06-24",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP 125",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Sergio Gadea",
+              "team": "Master - MVA Aspar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Simone Corsi",
+              "team": "Squadra Corse Metis Gilera",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Lukáš Pešek",
+              "team": "Derbi Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Héctor Faubel",
+              "team": "Master - MVA Aspar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mattia Pasini",
+              "team": "Master - MVA Aspar",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Thomas Lüthi",
+              "team": "Elit - Caffé Latte",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Pablo Nieto",
+              "team": "Multimedia Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Raffaele De Rosa",
+              "team": "Multimedia Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Joan Olivé",
+              "team": "SSM Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Mike Di Meglio",
+              "team": "FFM Honda Grand Prix 125",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Sandro Cortese",
+              "team": "Elit - Caffé Latte",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Nicolás Terol",
+              "team": "Derbi Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Bradley Smith",
+              "team": "Repsol Honda",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Manuel Hernández",
+              "team": "Nocable Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Joey Litjens",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Michele Conti",
+              "team": "Valsir Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Vincent Braillard",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Michael Ranseder",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Georg Fröhlich",
+              "team": "Malaguti Ajo Corse",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Lorenzo Baroni",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Esteve Rabat",
+              "team": "Honda BQRWürth Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Simone Grotzkyj",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Roberto Tamburini",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Hiroaki Kuzuhara",
+              "team": "Malaguti Ajo Corse",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Imre Tóth",
+              "team": "Team Tóth",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Dino Lombardi",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Stefan Bradl",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 32,
+              "driver": "Robert Mureșan",
+              "team": "Team Tóth",
+              "points": 0
+            },
+            {
+              "pos": 33,
+              "driver": "Patrick van de Waarsenburg",
+              "team": "Lemstra Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "British Grand Prix",
+      "date": "2006-07-02",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP 125",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Mattia Pasini",
+              "team": "Master - MVA Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Héctor Faubel",
+              "team": "Master - MVA Aspar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Sergio Gadea",
+              "team": "Master - MVA Aspar",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Joan Olivé",
+              "team": "SSM Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Lukáš Pešek",
+              "team": "Derbi Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Thomas Lüthi",
+              "team": "Elit - Caffé Latte",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Nicolás Terol",
+              "team": "Derbi Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Fabrizio Lai",
+              "team": "Valsir Seedorf Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Bradley Smith",
+              "team": "Repsol Honda",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Simone Corsi",
+              "team": "Squadra Corse Metis Gilera",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Sandro Cortese",
+              "team": "Elit - Caffé Latte",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Mike Di Meglio",
+              "team": "FFM Honda Grand Prix 125",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Andrea Iannone",
+              "team": "WTR Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Michael Ranseder",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Ángel Rodríguez",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Randy Krummenacher",
+              "team": "Red Bull KTM GP 125",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Mateo Túnez",
+              "team": "Master - MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Vincent Braillard",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Federico Sandi",
+              "team": "SSM Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Simone Grotzkyj",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Michele Conti",
+              "team": "Valsir Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Hiroaki Kuzuhara",
+              "team": "Malaguti Ajo Corse",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Lorenzo Baroni",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Roberto Tamburini",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Anthony Rogers",
+              "team": "KRPKRP/dancoopers96.com",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Blake Leigh-Smith",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 32,
+              "driver": "Georg Fröhlich",
+              "team": "Malaguti Ajo Corse",
+              "points": 0
+            },
+            {
+              "pos": 33,
+              "driver": "Kyle Kentish",
+              "team": "www.sp125racing.com",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "German Grand Prix",
+      "date": "2006-07-16",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mattia Pasini",
+              "team": "Master - MVA Aspar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Lukáš Pešek",
+              "team": "Derbi Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Héctor Faubel",
+              "team": "Master - MVA Aspar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Simone Corsi",
+              "team": "Squadra Corse Metis Gilera",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Thomas Lüthi",
+              "team": "Elit - Caffé Latte",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Nicolás Terol",
+              "team": "Derbi Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP 125",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Joan Olivé",
+              "team": "SSM Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Sergio Gadea",
+              "team": "Master - MVA Aspar",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Fabrizio Lai",
+              "team": "Valsir Seedorf Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Bradley Smith",
+              "team": "Repsol Honda",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Sandro Cortese",
+              "team": "Elit - Caffé Latte",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Malaguti Ajo Corse",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Randy Krummenacher",
+              "team": "Red Bull KTM GP 125",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Stefan Bradl",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Georg Fröhlich",
+              "team": "Malaguti Ajo Corse",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Raffaele De Rosa",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Vincent Braillard",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Federico Sandi",
+              "team": "SSM Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Michele Pirro",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Andrea Iannone",
+              "team": "WTR Blauer USA",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Alexis Masbou",
+              "team": "Malaguti Ajo Corse",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Michele Conti",
+              "team": "Valsir Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Imre Tóth",
+              "team": "Team Tóth",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Manuel Hernández",
+              "team": "Nocable Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Lorenzo Baroni",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Mateo Túnez",
+              "team": "Master - MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Esteve Rabat",
+              "team": "Honda BQRWürth Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 32,
+              "driver": "Toni Wirsing",
+              "team": "Honda Schumann Reisen",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Czech Republic Grand Prix",
+      "date": "2006-08-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP 125",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Sergio Gadea",
+              "team": "Master - MVA Aspar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Thomas Lüthi",
+              "team": "Elit - Caffé Latte",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Mattia Pasini",
+              "team": "Master - MVA Aspar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Nicolás Terol",
+              "team": "Derbi Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Joan Olivé",
+              "team": "SSM Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Pablo Nieto",
+              "team": "Multimedia Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Fabrizio Lai",
+              "team": "Valsir Seedorf Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Sandro Cortese",
+              "team": "Elit - Caffé Latte",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Stefan Bradl",
+              "team": "Red Bull KTM Junior Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Mike Di Meglio",
+              "team": "FFM Honda Grand Prix 125",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Manuel Hernández",
+              "team": "Nocable Angaia Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Simone Corsi",
+              "team": "Squadra Corse Metis Gilera",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Malaguti Ajo Corse",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Ángel Rodríguez",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Michael Ranseder",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Michele Pirro",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Imre Tóth",
+              "team": "Team Tóth",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Mateo Túnez",
+              "team": "Master - MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Roberto Tamburini",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Alexis Masbou",
+              "team": "Malaguti Ajo Corse",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Hugo van den Berg",
+              "team": "Varenhof Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Joey Litjens",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Michele Conti",
+              "team": "Valsir Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Robert Mureșan",
+              "team": "Team Tóth",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Dino Lombardi",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Simone Grotzkyj",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Thomas Mayer",
+              "team": "Mayer-Racing Passau",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Michal Šembera",
+              "team": "Kuja Racing",
+              "points": 0
+            },
+            {
+              "pos": 32,
+              "driver": "Michal Prášek",
+              "team": "Roha'c & Fejta",
+              "points": 0
+            },
+            {
+              "pos": 33,
+              "driver": "Stefano Musco",
+              "team": "Humangest Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Malaysian Grand Prix",
+      "date": "2006-09-10",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP 125",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Héctor Faubel",
+              "team": "Master - MVA Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP 125",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Joan Olivé",
+              "team": "SSM Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Sergio Gadea",
+              "team": "Master - MVA Aspar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mattia Pasini",
+              "team": "Master - MVA Aspar",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Lukáš Pešek",
+              "team": "Derbi Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Nicolás Terol",
+              "team": "Derbi Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Fabrizio Lai",
+              "team": "Valsir Seedorf Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Esteve Rabat",
+              "team": "Honda BQRWürth Honda BQR",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Thomas Lüthi",
+              "team": "Elit - Caffé Latte",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Pol Espargaró",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Simone Corsi",
+              "team": "Squadra Corse Metis Gilera",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Federico Sandi",
+              "team": "SSM Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Sandro Cortese",
+              "team": "Elit - Caffé Latte",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Roberto Tamburini",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Michael Ranseder",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Michele Conti",
+              "team": "Valsir Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Manuel Hernández",
+              "team": "Nocable Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Imre Tóth",
+              "team": "Team Tóth",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Michele Pirro",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Roberto Lacalendola",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Indonesia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Australian Grand Prix",
+      "date": "2006-09-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP 125",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Mattia Pasini",
+              "team": "Master - MVA Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Thomas Lüthi",
+              "team": "Elit - Caffé Latte",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP 125",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Lukáš Pešek",
+              "team": "Derbi Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Raffaele De Rosa",
+              "team": "Multimedia Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Fabrizio Lai",
+              "team": "Valsir Seedorf Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Joan Olivé",
+              "team": "SSM Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Nicolás Terol",
+              "team": "Derbi Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Malaguti Ajo Corse",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Héctor Faubel",
+              "team": "Master - MVA Aspar",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Sandro Cortese",
+              "team": "Elit - Caffé Latte",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Mike Di Meglio",
+              "team": "FFM Honda Grand Prix 125",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Pol Espargaró",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Michele Conti",
+              "team": "Valsir Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Michael Ranseder",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Simone Grotzkyj",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Roberto Tamburini",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Vincent Braillard",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Dino Lombardi",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Hiroaki Kuzuhara",
+              "team": "Malaguti Ajo Corse",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Roberto Lacalendola",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Blake Leigh-Smith",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Bradley Smith",
+              "team": "Repsol Honda",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "2006-09-24",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP 125",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP 125",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mattia Pasini",
+              "team": "Master - MVA Aspar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Lukáš Pešek",
+              "team": "Derbi Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Héctor Faubel",
+              "team": "Master - MVA Aspar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Malaguti Ajo Corse",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Bradley Smith",
+              "team": "Repsol Honda",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Nicolás Terol",
+              "team": "Derbi Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Fabrizio Lai",
+              "team": "Valsir Seedorf Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Esteve Rabat",
+              "team": "Honda BQRWürth Honda BQR",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Sandro Cortese",
+              "team": "Elit - Caffé Latte",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Hiroaki Kuzuhara",
+              "team": "Malaguti Ajo Corse",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Simone Grotzkyj",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Vincent Braillard",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Roberto Tamburini",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Pol Espargaró",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Sergio Gadea",
+              "team": "Master - MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Roberto Lacalendola",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Blake Leigh-Smith",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Michael Ranseder",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Manuel Hernández",
+              "team": "Nocable Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Imre Tóth",
+              "team": "Team Tóth",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Dino Lombardi",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Hiroomi Iwata",
+              "team": "Plus One",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Michele Conti",
+              "team": "Valsir Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Joey Litjens",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Toshihisa Kuzuhara",
+              "team": "S-way",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Iori Namihira",
+              "team": "Honda Suzuka Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Portuguese Grand Prix",
+      "date": "2006-10-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Héctor Faubel",
+              "team": "Master - MVA Aspar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP 125",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Lukáš Pešek",
+              "team": "Derbi Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP 125",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Malaguti Ajo Corse",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Fabrizio Lai",
+              "team": "Valsir Seedorf Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Simone Corsi",
+              "team": "Squadra Corse Metis Gilera",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Sandro Cortese",
+              "team": "Elit - Caffé Latte",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Pol Espargaró",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Federico Sandi",
+              "team": "SSM Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Sergio Gadea",
+              "team": "Master - MVA Aspar",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Randy Krummenacher",
+              "team": "Red Bull KTM GP 125",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Esteve Rabat",
+              "team": "Honda BQRWürth Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Imre Tóth",
+              "team": "Team Tóth",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Raffaele De Rosa",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Kazuma Watanabe",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Michele Conti",
+              "team": "Valsir Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Dino Lombardi",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Mateo Túnez",
+              "team": "Master - MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Manuel Hernández",
+              "team": "Nocable Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Joey Litjens",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Dominique Aegerter",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Blake Leigh-Smith",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Kazuya Otani",
+              "team": "Malaguti Ajo Corse",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Georg Fröhlich",
+              "team": "Malaguti Ajo Corse",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Michal Šembera",
+              "team": "Kuja Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Valencian Community Grand Prix",
+      "date": "2006-10-29",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Héctor Faubel",
+              "team": "Master - MVA Aspar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP 125",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Sergio Gadea",
+              "team": "Master - MVA Aspar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Lukáš Pešek",
+              "team": "Derbi Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Pol Espargaró",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Pablo Nieto",
+              "team": "Multimedia Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Mattia Pasini",
+              "team": "Master - MVA Aspar",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Thomas Lüthi",
+              "team": "Elit - Caffé Latte",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Nicolás Terol",
+              "team": "Derbi Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Bradley Smith",
+              "team": "Repsol Honda",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Esteve Rabat",
+              "team": "Honda BQRWürth Honda BQR",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Malaguti Ajo Corse",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Mateo Túnez",
+              "team": "Master - MVA Aspar",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Roberto Tamburini",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Sandro Cortese",
+              "team": "Elit - Caffé Latte",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Simone Corsi",
+              "team": "Squadra Corse Metis Gilera",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Joan Olivé",
+              "team": "SSM Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Manuel Hernández",
+              "team": "Nocable Angaia Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Federico Sandi",
+              "team": "SSM Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Michele Conti",
+              "team": "Valsir Seedorf Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Michael Ranseder",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Joey Litjens",
+              "team": "Arie Molenaar Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Pere Tutusaus",
+              "team": "RACC Derbi",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Hiroaki Kuzuhara",
+              "team": "Malaguti Ajo Corse",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Simone Grotzkyj",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Dominique Aegerter",
+              "team": "Multimedia Racing",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Kazuma Watanabe",
+              "team": "Humangest Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Dino Lombardi",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 32,
+              "driver": "Blake Leigh-Smith",
+              "team": "Red Bull KTM Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 33,
+              "driver": "Imre Tóth",
+              "team": "Team Tóth",
+              "points": 0
+            },
+            {
+              "pos": 34,
+              "driver": "Roberto Lacalendola",
+              "team": "3C Racing",
+              "points": 0
+            },
+            {
+              "pos": 35,
+              "driver": "Nico Vivarelli",
+              "team": "Malaguti Ajo Corse",
+              "points": 0
+            },
+            {
+              "pos": 36,
+              "driver": "Daniel Sáez",
+              "team": "Quinto Almoradi",
+              "points": 0
+            },
+            {
+              "pos": 37,
+              "driver": "Clément Dunikowski",
+              "team": "FFM Honda Grand Prix 125",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Álvaro Bautista",
+              "team": "Master - MVA Aspar",
+              "points": 338
+            },
+            {
+              "pos": 2,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM GP 125",
+              "points": 262
+            },
+            {
+              "pos": 3,
+              "driver": "Héctor Faubel",
+              "team": "Master - MVA Aspar",
+              "points": 197
+            },
+            {
+              "pos": 4,
+              "driver": "Mattia Pasini",
+              "team": "Master - MVA Aspar",
+              "points": 192
+            },
+            {
+              "pos": 5,
+              "driver": "Sergio Gadea",
+              "team": "Master - MVA Aspar",
+              "points": 160
+            },
+            {
+              "pos": 6,
+              "driver": "Lukáš Pešek",
+              "team": "Derbi Racing",
+              "points": 154
+            },
+            {
+              "pos": 7,
+              "driver": "Gábor Talmácsi",
+              "team": "Humangest Racing Team",
+              "points": 119
+            },
+            {
+              "pos": 8,
+              "driver": "Thomas Lüthi",
+              "team": "Elit - Caffé Latte",
+              "points": 113
+            },
+            {
+              "pos": 9,
+              "driver": "Julián Simón",
+              "team": "Red Bull KTM GP 125",
+              "points": 97
+            },
+            {
+              "pos": 10,
+              "driver": "Joan Olivé",
+              "team": "SSM Racing",
+              "points": 85
+            },
+            {
+              "pos": 11,
+              "driver": "Fabrizio Lai",
+              "team": "Valsir Seedorf Racing",
+              "points": 83
+            },
+            {
+              "pos": 12,
+              "driver": "Simone Corsi",
+              "team": "Squadra Corse Metis Gilera",
+              "points": 79
+            },
+            {
+              "pos": 13,
+              "driver": "Pablo Nieto",
+              "team": "Multimedia Racing",
+              "points": 66
+            },
+            {
+              "pos": 14,
+              "driver": "Nicolás Terol",
+              "team": "Derbi Racing",
+              "points": 53
+            },
+            {
+              "pos": 15,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Malaguti Ajo Corse",
+              "points": 49
+            },
+            {
+              "pos": 16,
+              "driver": "Raffaele De Rosa",
+              "team": "Multimedia Racing",
+              "points": 37
+            },
+            {
+              "pos": 17,
+              "driver": "Sandro Cortese",
+              "team": "Elit - Caffé Latte",
+              "points": 23
+            },
+            {
+              "pos": 18,
+              "driver": "Ángel Rodríguez",
+              "team": "3C Racing",
+              "points": 20
+            },
+            {
+              "pos": 19,
+              "driver": "Bradley Smith",
+              "team": "Repsol Honda",
+              "points": 20
+            },
+            {
+              "pos": 20,
+              "driver": "Pol Espargaró",
+              "team": "TicinoHosting Campetella Junior TeamCampetella Racing Junior",
+              "points": 19
+            },
+            {
+              "pos": 21,
+              "driver": "Lorenzo Zanetti",
+              "team": "Skilled I.S.P.A. Racing Team",
+              "points": 18
+            },
+            {
+              "pos": 22,
+              "driver": "Andrea Iannone",
+              "team": "WTR Blauer USA",
+              "points": 15
+            },
+            {
+              "pos": 23,
+              "driver": "Esteve Rabat",
+              "team": "Honda BQRWürth Honda BQR",
+              "points": 11
+            },
+            {
+              "pos": 24,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 8
+            },
+            {
+              "pos": 25,
+              "driver": "Mike Di Meglio",
+              "team": "FFM Honda Grand Prix 125",
+              "points": 8
+            },
+            {
+              "pos": 26,
+              "driver": "Stefan Bradl",
+              "team": "Red Bull KTM Junior Team",
+              "points": 4
+            },
+            {
+              "pos": 27,
+              "driver": "Federico Sandi",
+              "team": "SSM Racing",
+              "points": 4
+            },
+            {
+              "pos": 28,
+              "driver": "Manuel Hernández",
+              "team": "Nocable Angaia Racing",
+              "points": 4
+            },
+            {
+              "pos": 28,
+              "driver": "Manuel Hernández",
+              "team": "Nocable Angaia Racing",
+              "points": 4
+            },
+            {
+              "pos": 29,
+              "driver": "Hiroaki Kuzuhara",
+              "team": "Malaguti Ajo Corse",
+              "points": 1
+            },
+            {
+              "pos": 29,
+              "driver": "Hiroaki Kuzuhara",
+              "team": "Malaguti Ajo Corse",
+              "points": 1
+            },
+            {
+              "pos": 29,
+              "driver": "Hiroaki Kuzuhara",
+              "team": "Malaguti Ajo Corse",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

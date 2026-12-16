@@ -1,0 +1,59 @@
+# 1970 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | West German Grand Prix | Nürburgring Nordschleife | Nürburg | Country: DE | Official: West German Grand Prix | Class: 125cc
+1970-05-01 TBD | Practice
+1970-05-02 TBD | Qualifying
+1970-05-03 TBD | Race | Winner: John Dodds | Team: Aermacchi
+
+Round 2 | French Grand Prix | Le Mans Bugatti | Le Mans | Country: FR | Official: French Grand Prix | Class: 125cc
+1970-05-15 TBD | Practice
+1970-05-16 TBD | Qualifying
+1970-05-17 TBD | Race | Winner: Dieter Braun | Team: Suzuki
+
+Round 3 | Yugoslavian Grand Prix | Opatija Circuit | Opatija | Country: YU | Official: Yugoslavian Grand Prix | Class: 125cc
+1970-05-22 TBD | Practice
+1970-05-23 TBD | Qualifying
+1970-05-24 TBD | Race | Winner: Dieter Braun | Team: Suzuki
+
+Round 4 | Isle of Man TT | Snaefell Mountain Course | Douglas | Country: IM | Official: Isle of Man TT | Class: 125cc
+1970-06-10 TBD | Practice
+1970-06-11 TBD | Qualifying
+1970-06-12 TBD | Race | Winner: Dieter Braun | Team: Suzuki
+
+Round 5 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT | Class: 125cc
+1970-06-25 TBD | Practice
+1970-06-26 TBD | Qualifying
+1970-06-27 TBD | Race | Winner: Dieter Braun | Team: Suzuki
+
+Round 6 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Spa | Country: BE | Official: Belgian Grand Prix | Class: 125cc
+1970-07-03 TBD | Practice
+1970-07-04 TBD | Qualifying
+1970-07-05 TBD | Race | Winner: Angel Nieto | Team: Derbi
+
+Round 7 | East German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DD | Official: East German Grand Prix | Class: 125cc
+1970-07-10 TBD | Practice
+1970-07-11 TBD | Qualifying
+1970-07-12 TBD | Race | Winner: Angel Nieto | Team: Derbi
+
+Round 8 | Czechoslovak Grand Prix | Brno Circuit | Brno | Country: CS | Official: Czechoslovak Grand Prix | Class: 125cc
+1970-07-17 TBD | Practice
+1970-07-18 TBD | Qualifying
+1970-07-19 TBD | Race | Winner: Gilberto Parlotti | Team: 
+
+Round 9 | Finnish Grand Prix | Imatra Circuit | Imatra | Country: FI | Official: Finnish Grand Prix | Class: 125cc
+1970-07-31 TBD | Practice
+1970-08-01 TBD | Qualifying
+1970-08-02 TBD | Race | Winner: Dave Simmonds | Team: Kawasaki
+
+Round 10 | Nations Grand Prix | Autodromo Nazionale di Monza | Monza | Country: IT | Official: Nations Grand Prix | Class: 125cc
+1970-09-11 TBD | Practice
+1970-09-12 TBD | Qualifying
+1970-09-13 TBD | Race | Winner: Angel Nieto | Team: Derbi
+
+Round 11 | Spanish Grand Prix | Montjuïc Circuit | Barcelona | Country: ES | Official: Spanish Grand Prix | Class: 125cc
+1970-09-25 TBD | Practice
+1970-09-26 TBD | Qualifying
+1970-09-27 TBD | Race | Winner: Angel Nieto | Team: Derbi

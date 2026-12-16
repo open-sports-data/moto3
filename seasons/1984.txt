@@ -1,0 +1,44 @@
+# 1984 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Italian Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio delle Nazioni | Class: 125cc
+1984-04-13 TBD | Practice
+1984-04-14 TBD | Qualifying
+1984-04-15 TBD | Race | Winner: Ángel Nieto | Team: Garelli
+
+Round 2 | Spanish Grand Prix | Circuito Permanente del Jarama | San Sebastián de los Reyes | Country: ES | Official: Marlboro Gran Premio de España | Class: 125cc
+1984-05-04 TBD | Practice
+1984-05-05 TBD | Qualifying
+1984-05-06 TBD | Race | Winner: Ángel Nieto | Team: Garelli
+
+Round 3 | German Grand Prix | Nürburgring | Nürburg | Country: DE | Official: Großer Preis von Deutschland | Class: 125cc
+1984-05-25 TBD | Practice
+1984-05-26 TBD | Qualifying
+1984-05-27 TBD | Race | Winner: Ángel Nieto | Team: Garelli
+
+Round 4 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Country: FR | Official: Grand Prix de France Moto | Class: 125cc
+1984-06-09 TBD | Practice
+1984-06-10 TBD | Qualifying
+1984-06-11 TBD | Race | Winner: Ángel Nieto | Team: Garelli
+
+Round 5 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT Assen | Class: 125cc
+1984-06-28 TBD | Practice
+1984-06-29 TBD | Qualifying
+1984-06-30 TBD | Race | Winner: Ángel Nieto | Team: Garelli
+
+Round 6 | British Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: Marlboro British Grand Prix | Class: 125cc
+1984-08-03 TBD | Practice
+1984-08-04 TBD | Qualifying
+1984-08-05 TBD | Race | Winner: Ángel Nieto | Team: Garelli
+
+Round 7 | Swedish Grand Prix | Anderstorp | Anderstorp | Country: SE | Official: Swedish TT | Class: 125cc
+1984-08-10 TBD | Practice
+1984-08-11 TBD | Qualifying
+1984-08-12 TBD | Race | Winner: Fausto Gresini | Team: MBA
+
+Round 8 | San Marino Grand Prix | Mugello Circuit | Scarperia | Country: SM | Official: Grand Prix San Marino | Class: 125cc
+1984-08-31 TBD | Practice
+1984-09-01 TBD | Qualifying
+1984-09-02 TBD | Race | Winner: Maurizio Vitali | Team: MBA

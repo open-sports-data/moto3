@@ -1,0 +1,539 @@
+{
+  "competition": "Moto3",
+  "season": 1990,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "country": "JP",
+      "official_name": "Kibun Japanese Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1990-03-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1990-03-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1990-03-25",
+          "time": null,
+          "result": {
+            "winner": "Hans Spaan",
+            "team": "Sharp-Samson Racing Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hans Spaan",
+        "team": "Sharp-Samson Racing Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Gran Premio de España",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1990-05-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1990-05-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1990-05-06",
+          "time": null,
+          "result": {
+            "winner": "Jorge Martínez",
+            "team": "Ducados JJ Cobas"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jorge Martínez",
+        "team": "Ducados JJ Cobas"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Misano World Circuit",
+      "location": "Misano Adriatico",
+      "country": "IT",
+      "official_name": "G.P d'Italia",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1990-05-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1990-05-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1990-05-20",
+          "time": null,
+          "result": {
+            "winner": "Jorge Martínez",
+            "team": "Ducados JJ Cobas"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jorge Martínez",
+        "team": "Ducados JJ Cobas"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "country": "DE",
+      "official_name": "Großer Preis von Deutschland",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1990-05-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1990-05-26",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1990-05-27",
+          "time": null,
+          "result": {
+            "winner": "Doriano Romboni",
+            "team": "Moto Club Crostolo"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Doriano Romboni",
+        "team": "Moto Club Crostolo"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Salzburgring",
+      "location": "Plainfeld",
+      "country": "AT",
+      "official_name": "Großer Preis von Österreich",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1990-06-08",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1990-06-09",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1990-06-10",
+          "time": null,
+          "result": {
+            "winner": "Jorge Martínez",
+            "team": "Ducados JJ Cobas"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jorge Martínez",
+        "team": "Ducados JJ Cobas"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Yugoslavian Grand Prix",
+      "circuit": "Automotodrom Rijeka",
+      "location": "Čavle",
+      "country": "YU",
+      "official_name": "Yu Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1990-06-15",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1990-06-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1990-06-17",
+          "time": null,
+          "result": {
+            "winner": "Stefan Prein",
+            "team": "Lanson Honda Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Stefan Prein",
+        "team": "Lanson Honda Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1990-06-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1990-06-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1990-06-30",
+          "time": null,
+          "result": {
+            "winner": "Doriano Romboni",
+            "team": "Moto Club Crostolo"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Doriano Romboni",
+        "team": "Moto Club Crostolo"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "country": "BE",
+      "official_name": "Belgian Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1990-07-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1990-07-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1990-07-07",
+          "time": null,
+          "result": {
+            "winner": "Hans Spaan",
+            "team": "Sharp-Samson Racing Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hans Spaan",
+        "team": "Sharp-Samson Racing Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Bugatti Circuit",
+      "location": "Le Mans",
+      "country": "FR",
+      "official_name": "Grand Prix de France",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1990-07-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1990-07-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1990-07-22",
+          "time": null,
+          "result": {
+            "winner": "Hans Spaan",
+            "team": "Sharp-Samson Racing Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hans Spaan",
+        "team": "Sharp-Samson Racing Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Donington Park",
+      "location": "Castle Donington",
+      "country": "GB",
+      "official_name": "Shell British Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1990-08-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1990-08-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1990-08-05",
+          "time": null,
+          "result": {
+            "winner": "Loris Capirossi",
+            "team": "AGV Pileri Corse"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Loris Capirossi",
+        "team": "AGV Pileri Corse"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Swedish Grand Prix",
+      "circuit": "Scandinavian Raceway",
+      "location": "Anderstorp",
+      "country": "SE",
+      "official_name": "Nordic TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1990-08-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1990-08-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1990-08-12",
+          "time": null,
+          "result": {
+            "winner": "Hans Spaan",
+            "team": "Sharp-Samson Racing Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hans Spaan",
+        "team": "Sharp-Samson Racing Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Czech Republic Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CS",
+      "official_name": "Grand Prix Brno-CSFR",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1990-08-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1990-08-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1990-08-26",
+          "time": null,
+          "result": {
+            "winner": "Hans Spaan",
+            "team": "Sharp-Samson Racing Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Hans Spaan",
+        "team": "Sharp-Samson Racing Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "country": "HU",
+      "official_name": "Grand Prix Magyar Nagydíj",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1990-08-31",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1990-09-01",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1990-09-02",
+          "time": null,
+          "result": {
+            "winner": "Loris Capirossi",
+            "team": "AGV Pileri Corse"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Loris Capirossi",
+        "team": "AGV Pileri Corse"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 14,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Phillip Island Grand Prix Circuit",
+      "location": "Ventnor",
+      "country": "AU",
+      "official_name": "Drink/Drive Australian Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1990-09-14",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1990-09-15",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1990-09-16",
+          "time": null,
+          "result": {
+            "winner": "Loris Capirossi",
+            "team": "AGV Pileri Corse"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Loris Capirossi",
+        "team": "AGV Pileri Corse"
+      },
+      "sprint_result": null
+    }
+  ]
+}

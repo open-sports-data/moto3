@@ -1,0 +1,174 @@
+{
+  "season": 1950,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1950_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Dutch TT",
+      "date": "1950-07-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bruno Ruffo",
+              "team": "Mondial"
+            },
+            {
+              "pos": 2,
+              "driver": "Gianni Leoni",
+              "team": "Mondial"
+            },
+            {
+              "pos": 3,
+              "driver": "Giuseppe Matucci",
+              "team": "Morini"
+            },
+            {
+              "pos": 4,
+              "driver": "Umberto Braga",
+              "team": "Mondial"
+            },
+            {
+              "pos": 5,
+              "driver": "Felice Benasedo",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Gijs Lagervey",
+              "team": "Sparta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Ulster Grand Prix",
+      "date": "1950-08-18",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "Mondial"
+            },
+            {
+              "pos": 2,
+              "driver": "Bruno Ruffo",
+              "team": "Mondial"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1950-09-10",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Gianni Leoni",
+              "team": "Mondial"
+            },
+            {
+              "pos": 2,
+              "driver": "Carlo Ubbiali",
+              "team": "Mondial"
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Zinzani",
+              "team": "Morini"
+            },
+            {
+              "pos": 4,
+              "driver": "Bruno Ruffo",
+              "team": "Mondial"
+            },
+            {
+              "pos": 5,
+              "driver": "Raffaele Alberti",
+              "team": "Mondial"
+            },
+            {
+              "pos": 6,
+              "driver": "Emilio Soprani",
+              "team": "Morini"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Bruno Ruffo",
+              "team": "Mondial",
+              "points": 17
+            },
+            {
+              "pos": 2,
+              "driver": "Gianni Leoni",
+              "team": "Mondial",
+              "points": 14
+            },
+            {
+              "pos": 2,
+              "driver": "Carlo Ubbiali",
+              "team": "Mondial",
+              "points": 14
+            },
+            {
+              "pos": 4,
+              "driver": "Giuseppe Matucci",
+              "team": "Morini",
+              "points": 4
+            },
+            {
+              "pos": 4,
+              "driver": "Luigi Zinzani",
+              "team": "Morini",
+              "points": 4
+            },
+            {
+              "pos": 6,
+              "driver": "Umberto Braga",
+              "team": "Mondial",
+              "points": 3
+            },
+            {
+              "pos": 7,
+              "driver": "Raffaele Alberti",
+              "team": "Mondial",
+              "points": 2
+            },
+            {
+              "pos": 7,
+              "driver": "Felice Benasedo",
+              "team": "MV Agusta",
+              "points": 2
+            },
+            {
+              "pos": 9,
+              "driver": "Gijs Lagervey",
+              "team": "Sparta",
+              "points": 2
+            },
+            {
+              "pos": 10,
+              "driver": "Emilio Soprani",
+              "team": "Morini",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

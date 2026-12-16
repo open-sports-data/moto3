@@ -1,0 +1,694 @@
+{
+  "season": 1965,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1965_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "United States Grand Prix",
+      "date": "1965-03-21",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Ernst Degner",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Rick Schell",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Jeff Tate",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Bob Gehring",
+              "team": "Bultaco"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "West German Grand Prix",
+      "date": "1965-04-25",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Ramón Torras",
+              "team": "Bultaco"
+            },
+            {
+              "pos": 4,
+              "driver": "Ernst Degner",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Derek Woodman",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Walter Scheimann",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1965-05-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Derek Woodman",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Bruno Spaggiari",
+              "team": "Ducati"
+            },
+            {
+              "pos": 5,
+              "driver": "Klaus Enderlein",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Arthur Fegbli",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "date": "1965-05-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Ernst Degner",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Derek Woodman",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Bruce Beale",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Giuseppe Visenzi",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Isle of Man TT",
+      "date": "1965-06-14",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Mike Duff",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Derek Woodman",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 6,
+              "driver": "Ralph Bryans",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Dutch TT",
+      "date": "1965-06-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mike Duff",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Yoshimi Katayama",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 5,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Giuseppe Visenzi",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "East German Grand Prix",
+      "date": "1965-07-18",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Dieter Krumpholz",
+              "team": "MZ"
+            },
+            {
+              "pos": 3,
+              "driver": "Derek Woodman",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Joachim Leitert",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Bruce Beale",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Jürgen Lenk",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Czechoslovak Grand Prix",
+      "date": "1965-07-25",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Derek Woodman",
+              "team": "MZ"
+            },
+            {
+              "pos": 3,
+              "driver": "Heinz Rosner",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Joachim Leitert",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Roland Rentzsch",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "František Boček",
+              "team": "ČZ"
+            },
+            {
+              "pos": "NC",
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Ulster Grand Prix",
+      "date": "1965-08-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ernst Degner",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Klaus Enderlein",
+              "team": "MZ"
+            },
+            {
+              "pos": 3,
+              "driver": "Derek Woodman",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Ralph Bryans",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Bruce Beale",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Tommy Robb",
+              "team": "Bultaco"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Finnish Grand Prix",
+      "date": "1965-08-22",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Joachim Leitert",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Ralph Bryans",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Roland Rentzsch",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Giuseppe Visenzi",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1965-09-05",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Derek Woodman",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Klaus Enderlein",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Hans-Georg Anscheidt",
+              "team": "MZ-Kreidler"
+            },
+            {
+              "pos": 6,
+              "driver": "Ginger Molloy",
+              "team": "Bultaco"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "1965-10-24",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Ralph Bryans",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 5,
+              "driver": "Yasuhara Yuzawa",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Hiroki Matsushima",
+              "team": "Yamaha"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki",
+              "points": 56
+            },
+            {
+              "pos": 2,
+              "driver": "Frank Perris",
+              "team": "Suzuki",
+              "points": 44
+            },
+            {
+              "pos": 3,
+              "driver": "Derek Woodman",
+              "team": "MZ",
+              "points": 28
+            },
+            {
+              "pos": 4,
+              "driver": "Ernst Degner",
+              "team": "Suzuki",
+              "points": 23
+            },
+            {
+              "pos": 5,
+              "driver": "Luigi Taveri",
+              "team": "Honda",
+              "points": 14
+            },
+            {
+              "pos": 6,
+              "driver": "Mike Duff",
+              "team": "Yamaha",
+              "points": 12
+            },
+            {
+              "pos": 7,
+              "driver": "Klaus Enderlein",
+              "team": "MZ",
+              "points": 11
+            },
+            {
+              "pos": 8,
+              "driver": "Ralph Bryans",
+              "team": "Honda",
+              "points": 11
+            },
+            {
+              "pos": 9,
+              "driver": "Joachim Leitert",
+              "team": "MZ",
+              "points": 10
+            },
+            {
+              "pos": 10,
+              "driver": "Phil Read",
+              "team": "Yamaha",
+              "points": 8
+            },
+            {
+              "pos": 11,
+              "driver": "Yoshimi Katayama",
+              "team": "Suzuki",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Dieter Krumpholz",
+              "team": "MZ",
+              "points": 6
+            },
+            {
+              "pos": 13,
+              "driver": "Bill Ivy",
+              "team": "Yamaha",
+              "points": 6
+            },
+            {
+              "pos": 14,
+              "driver": "Bruce Beale",
+              "team": "Honda",
+              "points": 6
+            },
+            {
+              "pos": 15,
+              "driver": "Ramón Torras",
+              "team": "Bultaco",
+              "points": 4
+            },
+            {
+              "pos": 15,
+              "driver": "Heinz Rosner",
+              "team": "MZ",
+              "points": 4
+            },
+            {
+              "pos": 17,
+              "driver": "Roland Rentzsch",
+              "team": "MZ",
+              "points": 4
+            },
+            {
+              "pos": 18,
+              "driver": "Rick Schell",
+              "team": "Honda",
+              "points": 3
+            },
+            {
+              "pos": 18,
+              "driver": "Bruno Spaggiari",
+              "team": "Ducati",
+              "points": 3
+            },
+            {
+              "pos": 20,
+              "driver": "Giuseppe Visenzi",
+              "team": "Honda",
+              "points": 3
+            },
+            {
+              "pos": 21,
+              "driver": "Jeff Tate",
+              "team": "Honda",
+              "points": 2
+            },
+            {
+              "pos": 21,
+              "driver": "Hans-Georg Anscheidt",
+              "team": "MZ-Kreidler",
+              "points": 2
+            },
+            {
+              "pos": 21,
+              "driver": "Yasuhara Yuzawa",
+              "team": "Honda",
+              "points": 2
+            },
+            {
+              "pos": 24,
+              "driver": "Bob Gehring",
+              "team": "Bultaco",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Walter Scheimann",
+              "team": "Honda",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Arthur Fegbli",
+              "team": "Honda",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Jürgen Lenk",
+              "team": "MZ",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "František Boček",
+              "team": "ČZ",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Tommy Robb",
+              "team": "Bultaco",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Ginger Molloy",
+              "team": "Bultaco",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Hiroki Matsushima",
+              "team": "Yamaha",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

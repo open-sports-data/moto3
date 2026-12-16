@@ -1,0 +1,347 @@
+{
+  "season": 1957,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1957_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "German Grand Prix",
+      "date": "1957-05-19",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Tarquinio Provini",
+              "team": "Mondial"
+            },
+            {
+              "pos": 3,
+              "driver": "Roberto Colombo",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Horst Fügner",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Isle of Man TT",
+      "date": "1957-06-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tarquinio Provini",
+              "team": "Mondial"
+            },
+            {
+              "pos": 2,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Sammy Miller",
+              "team": "Mondial"
+            },
+            {
+              "pos": 5,
+              "driver": "Cecil Sandford",
+              "team": "Mondial"
+            },
+            {
+              "pos": 6,
+              "driver": "Roberto Colombo",
+              "team": "MV Agusta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Dutch TT",
+      "date": "1957-06-29",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tarquinio Provini",
+              "team": "Mondial"
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Colombo",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Cecil Sandford",
+              "team": "Mondial"
+            },
+            {
+              "pos": 5,
+              "driver": "Fortunato Libanori",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Sammy Miller",
+              "team": "Mondial"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Belgian Grand Prix",
+      "date": "1957-07-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tarquinio Provini",
+              "team": "Mondial"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Cecil Sandford",
+              "team": "Mondial"
+            },
+            {
+              "pos": 4,
+              "driver": "František Bartoš",
+              "team": "ČZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Bill Webster",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Bill Maddrick",
+              "team": "MV Agusta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Ulster Grand Prix",
+      "date": "1957-08-10",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Tarquinio Provini",
+              "team": "Mondial"
+            },
+            {
+              "pos": 3,
+              "driver": "Remo Venturi",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Dave Chadwick",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Sammy Miller",
+              "team": "Mondial"
+            },
+            {
+              "pos": 6,
+              "driver": "Bill Webster",
+              "team": "MV Agusta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1957-09-01",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Sammy Miller",
+              "team": "Mondial"
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Fortunato Libanori",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Remo Venturi",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Guido Sala",
+              "team": "Mondial"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Tarquinio Provini",
+              "team": "Mondial",
+              "points": 30
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "MV Agusta",
+              "points": 22
+            },
+            {
+              "pos": 3,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta",
+              "points": 22
+            },
+            {
+              "pos": 4,
+              "driver": "Sammy Miller",
+              "team": "Mondial",
+              "points": 12
+            },
+            {
+              "pos": 5,
+              "driver": "Roberto Colombo",
+              "team": "MV Agusta",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Cecil Sandford",
+              "team": "Mondial",
+              "points": 9
+            },
+            {
+              "pos": 7,
+              "driver": "Remo Venturi",
+              "team": "MV Agusta",
+              "points": 6
+            },
+            {
+              "pos": 8,
+              "driver": "Fortunato Libanori",
+              "team": "MV Agusta",
+              "points": 5
+            },
+            {
+              "pos": 9,
+              "driver": "Horst Fügner",
+              "team": "MZ",
+              "points": 3
+            },
+            {
+              "pos": 9,
+              "driver": "František Bartoš",
+              "team": "ČZ",
+              "points": 3
+            },
+            {
+              "pos": 9,
+              "driver": "Dave Chadwick",
+              "team": "MV Agusta",
+              "points": 3
+            },
+            {
+              "pos": 12,
+              "driver": "Bill Webster",
+              "team": "MV Agusta",
+              "points": 3
+            },
+            {
+              "pos": 13,
+              "driver": "Ernst Degner",
+              "team": "MZ",
+              "points": 1
+            },
+            {
+              "pos": 13,
+              "driver": "Bill Maddrick",
+              "team": "MV Agusta",
+              "points": 1
+            },
+            {
+              "pos": 13,
+              "driver": "Guido Sala",
+              "team": "Mondial",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

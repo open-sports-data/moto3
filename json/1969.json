@@ -1,0 +1,425 @@
+{
+  "competition": "Moto3",
+  "season": 1969,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito Permanente del Jarama",
+      "location": "San Sebastián de los Reyes",
+      "country": "ES",
+      "official_name": "Spanish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1969-05-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1969-05-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-05-04",
+          "time": null,
+          "result": {
+            "winner": "Cees van Dongen",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Cees van Dongen",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "West German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "country": "DE",
+      "official_name": "West German Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1969-05-09",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1969-05-10",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-05-11",
+          "time": null,
+          "result": {
+            "winner": "Dave Simmonds",
+            "team": "Kawasaki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dave Simmonds",
+        "team": "Kawasaki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Le Mans Bugatti",
+      "location": "Le Mans",
+      "country": "FR",
+      "official_name": "French Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1969-05-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1969-05-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-05-18",
+          "time": null,
+          "result": {
+            "winner": "Jean Auréal",
+            "team": "Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jean Auréal",
+        "team": "Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Isle of Man TT",
+      "circuit": "Snaefell Mountain Course",
+      "location": "Douglas",
+      "country": "IM",
+      "official_name": "Isle of Man TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1969-06-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1969-06-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-06-13",
+          "time": null,
+          "result": {
+            "winner": "Dave Simmonds",
+            "team": "Kawasaki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dave Simmonds",
+        "team": "Kawasaki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1969-06-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1969-06-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-06-28",
+          "time": null,
+          "result": {
+            "winner": "Dave Simmonds",
+            "team": "Kawasaki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dave Simmonds",
+        "team": "Kawasaki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "country": "BE",
+      "official_name": "Belgian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1969-07-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1969-07-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-07-06",
+          "time": null,
+          "result": {
+            "winner": "Dave Simmonds",
+            "team": "Kawasaki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dave Simmonds",
+        "team": "Kawasaki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "East German Grand Prix",
+      "circuit": "Sachsenring",
+      "location": "Hohenstein-Ernstthal",
+      "country": "DE",
+      "official_name": "East German Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1969-07-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1969-07-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-07-13",
+          "time": null,
+          "result": {
+            "winner": "Dave Simmonds",
+            "team": "Kawasaki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dave Simmonds",
+        "team": "Kawasaki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Czechoslovak Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CZ",
+      "official_name": "Czechoslovak Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1969-07-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1969-07-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-07-20",
+          "time": null,
+          "result": {
+            "winner": "Dave Simmonds",
+            "team": "Kawasaki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dave Simmonds",
+        "team": "Kawasaki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "Finnish Grand Prix",
+      "circuit": "Imatra Circuit",
+      "location": "Imatra",
+      "country": "FI",
+      "official_name": "Finnish Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1969-08-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1969-08-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-08-03",
+          "time": null,
+          "result": {
+            "winner": "Dave Simmonds",
+            "team": "Kawasaki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dave Simmonds",
+        "team": "Kawasaki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Nations Grand Prix",
+      "circuit": "Imola",
+      "location": "Imola",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1969-09-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1969-09-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-09-07",
+          "time": null,
+          "result": {
+            "winner": "Dave Simmonds",
+            "team": "Kawasaki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dave Simmonds",
+        "team": "Kawasaki"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Yugoslavian Grand Prix",
+      "circuit": "Opatija Circuit",
+      "location": "Opatija",
+      "country": "HR",
+      "official_name": "Yugoslavian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1969-09-12",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1969-09-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-09-14",
+          "time": null,
+          "result": {
+            "winner": "Dieter Braun",
+            "team": "Suzuki"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dieter Braun",
+        "team": "Suzuki"
+      },
+      "sprint_result": null
+    }
+  ]
+}

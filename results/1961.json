@@ -1,0 +1,593 @@
+{
+  "season": 1961,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1961_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1961-04-23",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tom Phillis",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            },
+            {
+              "pos": 3,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Mike Hailwood",
+              "team": "EMC"
+            },
+            {
+              "pos": 5,
+              "driver": "John Grace",
+              "team": "Bultaco"
+            },
+            {
+              "pos": 6,
+              "driver": "Ricardo Quintanilla",
+              "team": "Bultaco"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "West German Grand Prix",
+      "date": "1961-05-14",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            },
+            {
+              "pos": 2,
+              "driver": "Alan Shepherd",
+              "team": "MZ"
+            },
+            {
+              "pos": 3,
+              "driver": "Walter Brehme",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Hans Fischer",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "French Grand Prix",
+      "date": "1961-05-21",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tom Phillis",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            },
+            {
+              "pos": 3,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Mike Hailwood",
+              "team": "EMC"
+            },
+            {
+              "pos": 5,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Isle of Man TT",
+      "date": "1961-06-12",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mike Hailwood",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Tom Phillis",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Sadao Shimazaki",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Ralph Rensen",
+              "team": "Bultaco"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Dutch TT",
+      "date": "1961-06-24",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tom Phillis",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Alan Shepherd",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Phil Read",
+              "team": "EMC"
+            },
+            {
+              "pos": 5,
+              "driver": "Werner Musiol",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Rex Avery",
+              "team": "EMC"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Belgian Grand Prix",
+      "date": "1961-07-02",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Tom Phillis",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Alan Shepherd",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Walter Brehme",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "East German Grand Prix",
+      "date": "1961-07-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            },
+            {
+              "pos": 2,
+              "driver": "Tom Phillis",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "László Szabó",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Walter Brehme",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": "DSQ",
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Ulster Grand Prix",
+      "date": "1961-08-12",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            },
+            {
+              "pos": 3,
+              "driver": "Tom Phillis",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Mike Hailwood",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1961-09-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ernst Degner",
+              "team": "MZ"
+            },
+            {
+              "pos": 2,
+              "driver": "Teisuke Tanaka",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Tom Phillis",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Rex Avery",
+              "team": "EMC"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Swedish Grand Prix",
+      "date": "1961-09-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Werner Musiol",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Ulf Svensson",
+              "team": "Ducati"
+            },
+            {
+              "pos": 6,
+              "driver": "Tom Phillis",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Argentine Grand Prix",
+      "date": "1961-10-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tom Phillis",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Sadao Shimazaki",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Naomi Taniguchi",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Héctor Pochettino",
+              "team": "Bultaco"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Tom Phillis",
+              "team": "Honda",
+              "points": 44
+            },
+            {
+              "pos": 2,
+              "driver": "Ernst Degner",
+              "team": "MZ",
+              "points": 42
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Taveri",
+              "team": "Honda",
+              "points": 30
+            },
+            {
+              "pos": 4,
+              "driver": "Jim Redman",
+              "team": "Honda",
+              "points": 28
+            },
+            {
+              "pos": 5,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda",
+              "points": 24
+            },
+            {
+              "pos": 6,
+              "driver": "Mike Hailwood",
+              "team": "EMC",
+              "points": 16
+            },
+            {
+              "pos": 7,
+              "driver": "Alan Shepherd",
+              "team": "MZ",
+              "points": 12
+            },
+            {
+              "pos": 8,
+              "driver": "Walter Brehme",
+              "team": "MZ",
+              "points": 7
+            },
+            {
+              "pos": 9,
+              "driver": "Teisuke Tanaka",
+              "team": "Honda",
+              "points": 6
+            },
+            {
+              "pos": 10,
+              "driver": "Werner Musiol",
+              "team": "MZ",
+              "points": 5
+            },
+            {
+              "pos": 10,
+              "driver": "Sadao Shimazaki",
+              "team": "Honda",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Hans Fischer",
+              "team": "MZ",
+              "points": 3
+            },
+            {
+              "pos": 12,
+              "driver": "Phil Read",
+              "team": "EMC",
+              "points": 3
+            },
+            {
+              "pos": 12,
+              "driver": "László Szabó",
+              "team": "MZ",
+              "points": 3
+            },
+            {
+              "pos": 15,
+              "driver": "John Grace",
+              "team": "Bultaco",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Ulf Svensson",
+              "team": "Ducati",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Naomi Taniguchi",
+              "team": "Honda",
+              "points": 2
+            },
+            {
+              "pos": 18,
+              "driver": "Rex Avery",
+              "team": "EMC",
+              "points": 2
+            },
+            {
+              "pos": 19,
+              "driver": "Ricardo Quintanilla",
+              "team": "Bultaco",
+              "points": 1
+            },
+            {
+              "pos": 19,
+              "driver": "Ralph Rensen",
+              "team": "Bultaco",
+              "points": 1
+            },
+            {
+              "pos": 19,
+              "driver": "Héctor Pochettino",
+              "team": "Bultaco",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

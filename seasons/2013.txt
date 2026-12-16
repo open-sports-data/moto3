@@ -1,0 +1,140 @@
+# 2013 Moto3 World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Qatar motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Commercialbank Grand Prix of Qatar | Class: Moto3
+2013-04-05 TBD | Free Practice 1
+2013-04-05 TBD | Free Practice 2
+2013-04-06 TBD | Free Practice 3
+2013-04-06 TBD | Qualifying
+2013-04-07 TBD | Warm Up
+2013-04-07 TBD | Race | Winner: Luis Salom | Team: KTM
+
+Round 2 | Motorcycle Grand Prix of the Americas | Circuit of the Americas | Austin | Country: US | Official: Red Bull Grand Prix of the Americas | Class: Moto3
+2013-04-19 TBD | Free Practice 1
+2013-04-19 TBD | Free Practice 2
+2013-04-20 TBD | Free Practice 3
+2013-04-20 TBD | Qualifying
+2013-04-21 TBD | Warm Up
+2013-04-21 TBD | Race | Winner: Álex Rins | Team: KTM
+
+Round 3 | Spanish motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio bwin de España | Class: Moto3
+2013-05-03 TBD | Free Practice 1
+2013-05-03 TBD | Free Practice 2
+2013-05-04 TBD | Free Practice 3
+2013-05-04 TBD | Qualifying
+2013-05-05 TBD | Warm Up
+2013-05-05 TBD | Race | Winner: Maverick Viñales | Team: KTM
+
+Round 4 | French motorcycle Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Monster Energy Grand Prix de France | Class: Moto3
+2013-05-17 TBD | Free Practice 1
+2013-05-17 TBD | Free Practice 2
+2013-05-18 TBD | Free Practice 3
+2013-05-18 TBD | Qualifying
+2013-05-19 TBD | Warm Up
+2013-05-19 TBD | Race | Winner: Maverick Viñales | Team: KTM
+
+Round 5 | Italian motorcycle Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio d'Italia TIM | Class: Moto3
+2013-05-31 TBD | Free Practice 1
+2013-05-31 TBD | Free Practice 2
+2013-06-01 TBD | Free Practice 3
+2013-06-01 TBD | Qualifying
+2013-06-02 TBD | Warm Up
+2013-06-02 TBD | Race | Winner: Luis Salom | Team: KTM
+
+Round 6 | Catalan motorcycle Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Gran Premi Aperol de Catalunya | Class: Moto3
+2013-06-14 TBD | Free Practice 1
+2013-06-14 TBD | Free Practice 2
+2013-06-15 TBD | Free Practice 3
+2013-06-15 TBD | Qualifying
+2013-06-16 TBD | Warm Up
+2013-06-16 TBD | Race | Winner: Luis Salom | Team: KTM
+
+Round 7 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Iveco TT Assen | Class: Moto3
+2013-06-27 TBD | Free Practice 1
+2013-06-27 TBD | Free Practice 2
+2013-06-28 TBD | Free Practice 3
+2013-06-28 TBD | Qualifying
+2013-06-29 TBD | Warm Up
+2013-06-29 TBD | Race | Winner: Luis Salom | Team: KTM
+
+Round 8 | German motorcycle Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: eni Motorrad Grand Prix Deutschland | Class: Moto3
+2013-07-12 TBD | Free Practice 1
+2013-07-12 TBD | Free Practice 2
+2013-07-13 TBD | Free Practice 3
+2013-07-13 TBD | Qualifying
+2013-07-14 TBD | Warm Up
+2013-07-14 TBD | Race | Winner: Álex Rins | Team: KTM
+
+Round 9 | Indianapolis motorcycle Grand Prix | Indianapolis Motor Speedway | Speedway | Country: US | Official: Red Bull Indianapolis Grand Prix | Class: Moto3
+2013-08-16 TBD | Free Practice 1
+2013-08-16 TBD | Free Practice 2
+2013-08-17 TBD | Free Practice 3
+2013-08-17 TBD | Qualifying
+2013-08-18 TBD | Warm Up
+2013-08-18 TBD | Race | Winner: Álex Rins | Team: KTM
+
+Round 10 | Czech Republic motorcycle Grand Prix | Brno Circuit | Brno | Country: CZ | Official: bwin Grand Prix České republiky | Class: Moto3
+2013-08-23 TBD | Free Practice 1
+2013-08-23 TBD | Free Practice 2
+2013-08-24 TBD | Free Practice 3
+2013-08-24 TBD | Qualifying
+2013-08-25 TBD | Warm Up
+2013-08-25 TBD | Race | Winner: Luis Salom | Team: KTM
+
+Round 11 | British motorcycle Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: Hertz British Grand Prix | Class: Moto3
+2013-08-30 TBD | Free Practice 1
+2013-08-30 TBD | Free Practice 2
+2013-08-31 TBD | Free Practice 3
+2013-08-31 TBD | Qualifying
+2013-09-01 TBD | Warm Up
+2013-09-01 TBD | Race | Winner: Luis Salom | Team: KTM
+
+Round 12 | San Marino and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio Aperol di San Marino e Della Riviera di Rimini | Class: Moto3
+2013-09-13 TBD | Free Practice 1
+2013-09-13 TBD | Free Practice 2
+2013-09-14 TBD | Free Practice 3
+2013-09-14 TBD | Qualifying
+2013-09-15 TBD | Warm Up
+2013-09-15 TBD | Race | Winner: Álex Rins | Team: KTM
+
+Round 13 | Aragon motorcycle Grand Prix | MotorLand Aragón | Alcañiz | Country: ES | Official: Gran Premio Iveco de Aragón | Class: Moto3
+2013-09-27 TBD | Free Practice 1
+2013-09-27 TBD | Free Practice 2
+2013-09-28 TBD | Free Practice 3
+2013-09-28 TBD | Qualifying
+2013-09-29 TBD | Warm Up
+2013-09-29 TBD | Race | Winner: Álex Rins | Team: KTM
+
+Round 14 | Malaysian motorcycle Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Shell Advance Malaysian Motorcycle Grand Prix | Class: Moto3
+2013-10-11 TBD | Free Practice 1
+2013-10-11 TBD | Free Practice 2
+2013-10-12 TBD | Free Practice 3
+2013-10-12 TBD | Qualifying
+2013-10-13 TBD | Warm Up
+2013-10-13 TBD | Race | Winner: Luis Salom | Team: KTM
+
+Round 15 | Australian motorcycle Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: Tissot Australian Grand Prix | Class: Moto3
+2013-10-18 TBD | Free Practice 1
+2013-10-18 TBD | Free Practice 2
+2013-10-19 TBD | Free Practice 3
+2013-10-19 TBD | Qualifying
+2013-10-20 TBD | Warm Up
+2013-10-20 TBD | Race | Winner: Álex Rins | Team: KTM
+
+Round 16 | Japanese motorcycle Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: AirAsia Grand Prix of Japan | Class: Moto3
+2013-10-25 TBD | Free Practice 1
+2013-10-25 TBD | Free Practice 2
+2013-10-26 TBD | Free Practice 3
+2013-10-26 TBD | Qualifying
+2013-10-27 TBD | Warm Up
+2013-10-27 TBD | Race | Winner: Álex Márquez | Team: KTM
+
+Round 17 | Valencian Community motorcycle Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Generali de la Comunitat Valenciana | Class: Moto3
+2013-11-08 TBD | Free Practice 1
+2013-11-08 TBD | Free Practice 2
+2013-11-09 TBD | Free Practice 3
+2013-11-09 TBD | Qualifying
+2013-11-10 TBD | Warm Up
+2013-11-10 TBD | Race | Winner: Maverick Viñales | Team: KTM

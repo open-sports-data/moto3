@@ -1,0 +1,425 @@
+{
+  "competition": "Moto3",
+  "season": 1988,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito Permanente del Jarama",
+      "location": "San Sebastián de los Reyes",
+      "country": "ES",
+      "official_name": "Gran Premio Marlboro de España",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-04-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-04-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-04-24",
+          "time": null,
+          "result": {
+            "winner": "Jorge Martínez",
+            "team": "Derbi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jorge Martínez",
+        "team": "Derbi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Imola",
+      "location": "Imola",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-05-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-05-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-05-22",
+          "time": null,
+          "result": {
+            "winner": "Jorge Martínez",
+            "team": "Derbi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jorge Martínez",
+        "team": "Derbi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "country": "DE",
+      "official_name": "Grosser Preis von Deutschland",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-05-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-05-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-05-29",
+          "time": null,
+          "result": {
+            "winner": "Ezio Gianola",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ezio Gianola",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Salzburgring",
+      "location": "Koppl",
+      "country": "AT",
+      "official_name": "Großer Preis von Österreich",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-06-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-06-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-06-12",
+          "time": null,
+          "result": {
+            "winner": "Jorge Martínez",
+            "team": "Derbi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jorge Martínez",
+        "team": "Derbi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch-TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-06-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-06-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-06-25",
+          "time": null,
+          "result": {
+            "winner": "Jorge Martínez",
+            "team": "Derbi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jorge Martínez",
+        "team": "Derbi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Spa",
+      "country": "BE",
+      "official_name": "G.P. of Belgium Gauloises Blondes",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-07-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-07-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-07-03",
+          "time": null,
+          "result": {
+            "winner": "Jorge Martínez",
+            "team": "Derbi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jorge Martínez",
+        "team": "Derbi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Yugoslavian Grand Prix",
+      "circuit": "Automotodrom Rijeka",
+      "location": "Rijeka",
+      "country": "YU",
+      "official_name": "Yu Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-07-15",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-07-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-07-17",
+          "time": null,
+          "result": {
+            "winner": "Jorge Martínez",
+            "team": "Derbi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jorge Martínez",
+        "team": "Derbi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit Paul Ricard",
+      "location": "Le Castellet",
+      "country": "FR",
+      "official_name": "Grand Prix de France",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-07-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-07-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-07-24",
+          "time": null,
+          "result": {
+            "winner": "Jorge Martínez",
+            "team": "Derbi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jorge Martínez",
+        "team": "Derbi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Donington Park",
+      "location": "Castle Donington",
+      "country": "GB",
+      "official_name": "Shell Oils British Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-08-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-08-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-08-07",
+          "time": null,
+          "result": {
+            "winner": "Ezio Gianola",
+            "team": "Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ezio Gianola",
+        "team": "Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Swedish Grand Prix",
+      "circuit": "Anderstorp",
+      "location": "Anderstorp",
+      "country": "SE",
+      "official_name": "Swedish TT",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-08-12",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-08-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-08-14",
+          "time": null,
+          "result": {
+            "winner": "Jorge Martínez",
+            "team": "Derbi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jorge Martínez",
+        "team": "Derbi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Czechoslovak Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CS",
+      "official_name": "Grand Prix CSSR-Brno",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-08-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-08-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-08-28",
+          "time": null,
+          "result": {
+            "winner": "Jorge Martínez",
+            "team": "Derbi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jorge Martínez",
+        "team": "Derbi"
+      },
+      "sprint_result": null
+    }
+  ]
+}

@@ -1,0 +1,2659 @@
+{
+  "season": 2001,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2001_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "2001-04-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Masao Azuma",
+              "team": "Liégeois Compétition",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Youichi Ui",
+              "team": "L&M Derbi Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Simone Sanna",
+              "team": "Safilo Oxydo Race",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Gino Borsoi",
+              "team": "Team LAE - UGT 3000",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Manuel Poggiali",
+              "team": "Gilera Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Lucio Cecchinello",
+              "team": "MS Aprilia LCR",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Steve Jenkner",
+              "team": "Team LAE - UGT 3000",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Mirko Giansanti",
+              "team": "Axo Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Arnaud Vincent",
+              "team": "Team Fomma",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Pablo Nieto",
+              "team": "L&M Derbi Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Viceroy Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Max Sabbatani",
+              "team": "Bossini Fontana Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Gianluigi Scalvini",
+              "team": "Italjet Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Alex de Angelis",
+              "team": "Matteoni Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Hiroyuki Kikuchi",
+              "team": "Wanpaku - Team Wheelie",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Toni Elías",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jaroslav Huleš",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Joan Olivé",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Masafumi Ono",
+              "team": "Team Harc-Pro",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar Hanusch",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Yuzo Fujioka",
+              "team": "Team Plus One",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Gábor Talmácsi",
+              "team": "Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Jarno Müller",
+              "team": "PEV-Spalt-Moto ADAC Sachsen",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Philipp Hafeneger",
+              "team": "Liégeois Compétition",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "South African Grand Prix",
+      "date": "2001-04-22",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Youichi Ui",
+              "team": "L&M Derbi Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Manuel Poggiali",
+              "team": "Gilera Racing Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Noboru Ueda",
+              "team": "F.C.C. - TSR",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Gino Borsoi",
+              "team": "Team LAE - UGT 3000",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Viceroy Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Arnaud Vincent",
+              "team": "Team Fomma",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Max Sabbatani",
+              "team": "Bossini Fontana Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Steve Jenkner",
+              "team": "Team LAE - UGT 3000",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alex de Angelis",
+              "team": "Matteoni Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Masao Azuma",
+              "team": "Liégeois Compétition",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Stefano Perugini",
+              "team": "Italjet Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Mirko Giansanti",
+              "team": "Axo Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Gianluigi Scalvini",
+              "team": "Italjet Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Pablo Nieto",
+              "team": "L&M Derbi Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Joan Olivé",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Alessandro Brannetti",
+              "team": "Team Crae",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Toni Elías",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Lucio Cecchinello",
+              "team": "MS Aprilia LCR",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Eric Bataille",
+              "team": "Axo Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Gábor Talmácsi",
+              "team": "Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Jaroslav Huleš",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Jarno Müller",
+              "team": "PEV-Spalt-Moto ADAC Sachsen",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Raúl Jara",
+              "team": "MS Aprilia LCR",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "2001-05-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Masao Azuma",
+              "team": "Liégeois Compétition",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Lucio Cecchinello",
+              "team": "MS Aprilia LCR",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Gino Borsoi",
+              "team": "Team LAE - UGT 3000",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Noboru Ueda",
+              "team": "F.C.C. - TSR",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Viceroy Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Ángel Rodríguez",
+              "team": "Valência Circuit - Aspar Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Alex de Angelis",
+              "team": "Matteoni Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Max Sabbatani",
+              "team": "Bossini Fontana Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jaroslav Huleš",
+              "team": "Matteoni Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Arnaud Vincent",
+              "team": "Team Fomma",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Stefano Perugini",
+              "team": "Italjet Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Toni Elías",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Joan Olivé",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar Hanusch",
+              "points": 1
+            },
+            {
+              "pos": 17,
+              "driver": "Gábor Talmácsi",
+              "team": "Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jarno Müller",
+              "team": "PEV-Spalt-Moto ADAC Sachsen",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Raúl Jara",
+              "team": "MS Aprilia LCR",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Eric Bataille",
+              "team": "Axo Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Héctor Faubel",
+              "team": "Valência Circuit - Aspar Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "date": "2001-05-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Manuel Poggiali",
+              "team": "Gilera Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mirko Giansanti",
+              "team": "Axo Racing Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Toni Elías",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Gino Borsoi",
+              "team": "Team LAE - UGT 3000",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Lucio Cecchinello",
+              "team": "MS Aprilia LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Arnaud Vincent",
+              "team": "Team Fomma",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Noboru Ueda",
+              "team": "F.C.C. - TSR",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Masao Azuma",
+              "team": "Liégeois Compétition",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jaroslav Huleš",
+              "team": "Matteoni Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Viceroy Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Youichi Ui",
+              "team": "L&M Derbi Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Steve Jenkner",
+              "team": "Team LAE - UGT 3000",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Simone Sanna",
+              "team": "Safilo Oxydo Race",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Alex de Angelis",
+              "team": "Matteoni Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Max Sabbatani",
+              "team": "Bossini Fontana Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Gábor Talmácsi",
+              "team": "Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar Hanusch",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jarno Müller",
+              "team": "PEV-Spalt-Moto ADAC Sachsen",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Eric Bataille",
+              "team": "Axo Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Marco Petrini",
+              "team": "Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Jimmy Petit",
+              "team": "Racing Moto Sport",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Gaspare Caffiero",
+              "team": "Bossini Fontana Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Erwan Nigon",
+              "team": "AJP Team",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Xavier Hérouin",
+              "team": "MOB 77",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Philipp Hafeneger",
+              "team": "Liégeois Compétition",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Julien Enjolras",
+              "team": "Tati Team Beaujolais Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Italian Grand Prix",
+      "date": "2001-06-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Noboru Ueda",
+              "team": "F.C.C. - TSR",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Gino Borsoi",
+              "team": "Team LAE - UGT 3000",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Manuel Poggiali",
+              "team": "Gilera Racing Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Toni Elías",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Simone Sanna",
+              "team": "Safilo Oxydo Race",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Viceroy Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Arnaud Vincent",
+              "team": "Team Fomma",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Masao Azuma",
+              "team": "Liégeois Compétition",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jarno Müller",
+              "team": "PEV-Spalt-Moto ADAC Sachsen",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Alex de Angelis",
+              "team": "Matteoni Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Andrea Ballerini",
+              "team": "Bossini Fontana Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Steve Jenkner",
+              "team": "Team LAE - UGT 3000",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Alessandro Brannetti",
+              "team": "Team Crae",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Gábor Talmácsi",
+              "team": "Racing Service",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jaroslav Huleš",
+              "team": "Matteoni Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Joan Olivé",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Raúl Jara",
+              "team": "MS Aprilia LCR",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Youichi Ui",
+              "team": "L&M Derbi Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Gaspare Caffiero",
+              "team": "Bossini Fontana Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Ángel Rodríguez",
+              "team": "Valência Circuit - Aspar Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Marco Petrini",
+              "team": "Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Michele Conti",
+              "team": "BNT Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Catalan Grand Prix",
+      "date": "2001-06-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Lucio Cecchinello",
+              "team": "MS Aprilia LCR",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Toni Elías",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Manuel Poggiali",
+              "team": "Gilera Racing Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Steve Jenkner",
+              "team": "Team LAE - UGT 3000",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Youichi Ui",
+              "team": "L&M Derbi Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Pablo Nieto",
+              "team": "L&M Derbi Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Joan Olivé",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alex de Angelis",
+              "team": "Matteoni Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Simone Sanna",
+              "team": "Safilo Oxydo Race",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Stefano Perugini",
+              "team": "Italjet Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Viceroy Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Gianluigi Scalvini",
+              "team": "Italjet Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Arnaud Vincent",
+              "team": "Team Fomma",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jarno Müller",
+              "team": "PEV-Spalt-Moto ADAC Sachsen",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Mirko Giansanti",
+              "team": "Axo Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Gábor Talmácsi",
+              "team": "Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Gino Borsoi",
+              "team": "Team LAE - UGT 3000",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar Hanusch",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Alessandro Brannetti",
+              "team": "Team Crae",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Max Sabbatani",
+              "team": "Bossini Fontana Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Gaspare Caffiero",
+              "team": "Bossini Fontana Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Raúl Jara",
+              "team": "MS Aprilia LCR",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Adrián Araujo",
+              "team": "Liégeois Compétition",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "date": "2001-06-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Toni Elías",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Arnaud Vincent",
+              "team": "Team Fomma",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Steve Jenkner",
+              "team": "Team LAE - UGT 3000",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Noboru Ueda",
+              "team": "F.C.C. - TSR",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar Hanusch",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Gino Borsoi",
+              "team": "Team LAE - UGT 3000",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mirko Giansanti",
+              "team": "Axo Racing Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jaroslav Huleš",
+              "team": "Matteoni Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alessandro Brannetti",
+              "team": "Team Crae",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Jarno Müller",
+              "team": "PEV-Spalt-Moto ADAC Sachsen",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Simone Sanna",
+              "team": "Safilo Oxydo Race",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Stefano Perugini",
+              "team": "Italjet Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Adrián Araujo",
+              "team": "Liégeois Compétition",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Raúl Jara",
+              "team": "MS Aprilia LCR",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Max Sabbatani",
+              "team": "Bossini Fontana Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Marco Petrini",
+              "team": "Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Eric Bataille",
+              "team": "Axo Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Wilhelm van Leeuwen",
+              "team": "Luvro/Tennen V. Leeuwen Tech",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Ronnie Timmer",
+              "team": "Spijkse Metaalhandel Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "date": "2001-07-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Youichi Ui",
+              "team": "L&M Derbi Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Toni Elías",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Manuel Poggiali",
+              "team": "Gilera Racing Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Masao Azuma",
+              "team": "Liégeois Compétition",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Lucio Cecchinello",
+              "team": "MS Aprilia LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Simone Sanna",
+              "team": "Safilo Oxydo Race",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Steve Jenkner",
+              "team": "Team LAE - UGT 3000",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gino Borsoi",
+              "team": "Team LAE - UGT 3000",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Ángel Rodríguez",
+              "team": "Valência Circuit - Aspar Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Gábor Talmácsi",
+              "team": "Racing Service",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Mirko Giansanti",
+              "team": "Axo Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar Hanusch",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Joan Olivé",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Max Sabbatani",
+              "team": "Bossini Fontana Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Gaspare Caffiero",
+              "team": "Bossini Fontana Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Casey Stoner",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Arnaud Vincent",
+              "team": "Team Fomma",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Eric Bataille",
+              "team": "Axo Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Marco Petrini",
+              "team": "Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Adrián Araujo",
+              "team": "Liégeois Compétition",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Raúl Jara",
+              "team": "MS Aprilia LCR",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Noboru Ueda",
+              "team": "F.C.C. - TSR",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "German Grand Prix",
+      "date": "2001-07-22",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Simone Sanna",
+              "team": "Safilo Oxydo Race",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Toni Elías",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Manuel Poggiali",
+              "team": "Gilera Racing Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Masao Azuma",
+              "team": "Liégeois Compétition",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Lucio Cecchinello",
+              "team": "MS Aprilia LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Jaroslav Huleš",
+              "team": "Matteoni Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Max Sabbatani",
+              "team": "Bossini Fontana Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ángel Rodríguez",
+              "team": "Valência Circuit - Aspar Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar Hanusch",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Steve Jenkner",
+              "team": "Team LAE - UGT 3000",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alex de Angelis",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Viceroy Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Mirko Giansanti",
+              "team": "Axo Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Joan Olivé",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Stefano Perugini",
+              "team": "Italjet Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Alessandro Brannetti",
+              "team": "Team Crae",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Gábor Talmácsi",
+              "team": "Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Youichi Ui",
+              "team": "L&M Derbi Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Eric Bataille",
+              "team": "Axo Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Marco Petrini",
+              "team": "Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Gianluigi Scalvini",
+              "team": "Italjet Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Raúl Jara",
+              "team": "MS Aprilia LCR",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Andreas Hahn",
+              "team": "Team Hahn",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Claudius Klein",
+              "team": "ADAC Junior Team Germany",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Tobias Kirmeier",
+              "team": "Ivetra-Seel Racing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "René Knöfler",
+              "team": "HKS Racing Team Moto Meinig",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Czech Republic Grand Prix",
+      "date": "2001-08-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Toni Elías",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Lucio Cecchinello",
+              "team": "MS Aprilia LCR",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Steve Jenkner",
+              "team": "Team LAE - UGT 3000",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Youichi Ui",
+              "team": "L&M Derbi Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Max Sabbatani",
+              "team": "Bossini Fontana Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar Hanusch",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Jaroslav Huleš",
+              "team": "Matteoni Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gábor Talmácsi",
+              "team": "Racing Service",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Simone Sanna",
+              "team": "Safilo Oxydo Race",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Noboru Ueda",
+              "team": "F.C.C. - TSR",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alex de Angelis",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Masao Azuma",
+              "team": "Liégeois Compétition",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Joan Olivé",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Eric Bataille",
+              "team": "Axo Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Mirko Giansanti",
+              "team": "Axo Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Ángel Rodríguez",
+              "team": "Valência Circuit - Aspar Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Pablo Nieto",
+              "team": "L&M Derbi Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Viceroy Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Alessandro Brannetti",
+              "team": "Team Crae",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Gaspare Caffiero",
+              "team": "Bossini Fontana Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Adrián Araujo",
+              "team": "Liégeois Compétition",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Gino Borsoi",
+              "team": "Team LAE - UGT 3000",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Jascha Büch",
+              "team": "PEV-Spalt-Moto ADAC Sachsen",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Tobias Kirmeier",
+              "team": "Ivetra-Seel Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Igor Kaláb",
+              "team": "ELF Revena Team",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Matěj Smrž",
+              "team": "Sonax Racing Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Václav Bittman",
+              "team": "BRC Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Tomáš Mikšovský",
+              "team": "Klub R.J.T.",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Portuguese Grand Prix",
+      "date": "2001-09-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Manuel Poggiali",
+              "team": "Gilera Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Youichi Ui",
+              "team": "L&M Derbi Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Toni Elías",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Simone Sanna",
+              "team": "Safilo Oxydo Race",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar Hanusch",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Jaroslav Huleš",
+              "team": "Matteoni Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Mirko Giansanti",
+              "team": "Axo Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Max Sabbatani",
+              "team": "Bossini Fontana Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Arnaud Vincent",
+              "team": "Team Fomma",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Alessandro Brannetti",
+              "team": "Team Crae",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Gábor Talmácsi",
+              "team": "Racing Service",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Gaspare Caffiero",
+              "team": "Bossini Fontana Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Raúl Jara",
+              "team": "MS Aprilia LCR",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Gino Borsoi",
+              "team": "Team LAE - UGT 3000",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Lucio Cecchinello",
+              "team": "MS Aprilia LCR",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Adrián Araujo",
+              "team": "Liégeois Compétition",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Gianluigi Scalvini",
+              "team": "Italjet Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jascha Büch",
+              "team": "PEV-Spalt-Moto ADAC Sachsen",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "José Leite",
+              "team": "AFL Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Valencian Community Grand Prix",
+      "date": "2001-09-23",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Manuel Poggiali",
+              "team": "Gilera Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Toni Elías",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Youichi Ui",
+              "team": "L&M Derbi Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Gino Borsoi",
+              "team": "Team LAE - UGT 3000",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Simone Sanna",
+              "team": "Safilo Oxydo Race",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Steve Jenkner",
+              "team": "Team LAE - UGT 3000",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Lucio Cecchinello",
+              "team": "MS Aprilia LCR",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Max Sabbatani",
+              "team": "Bossini Fontana Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Joan Olivé",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Gábor Talmácsi",
+              "team": "Racing Service",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Stefano Perugini",
+              "team": "Italjet Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Mirko Giansanti",
+              "team": "Axo Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Pablo Nieto",
+              "team": "L&M Derbi Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Ángel Rodríguez",
+              "team": "Valência Circuit - Aspar Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Viceroy Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Eric Bataille",
+              "team": "Axo Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Arnaud Vincent",
+              "team": "Team Fomma",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Gaspare Caffiero",
+              "team": "Bossini Fontana Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Alessandro Brannetti",
+              "team": "Team Crae",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar Hanusch",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Gianluigi Scalvini",
+              "team": "Italjet Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Masao Azuma",
+              "team": "Liégeois Compétition",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Adrián Araujo",
+              "team": "Liégeois Compétition",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Raúl Jara",
+              "team": "MS Aprilia LCR",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Jascha Büch",
+              "team": "PEV-Spalt-Moto ADAC Sachsen",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Pacific Grand Prix",
+      "date": "2001-10-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Youichi Ui",
+              "team": "L&M Derbi Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Manuel Poggiali",
+              "team": "Gilera Racing Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Lucio Cecchinello",
+              "team": "MS Aprilia LCR",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Masao Azuma",
+              "team": "Liégeois Compétition",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Gábor Talmácsi",
+              "team": "Racing Service",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mirko Giansanti",
+              "team": "Axo Racing Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gino Borsoi",
+              "team": "Team LAE - UGT 3000",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gianluigi Scalvini",
+              "team": "Italjet Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Alessandro Brannetti",
+              "team": "Team Crae",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Raúl Jara",
+              "team": "MS Aprilia LCR",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Joan Olivé",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Viceroy Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jaroslav Huleš",
+              "team": "Matteoni Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Ángel Rodríguez",
+              "team": "Valência Circuit - Aspar Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Pablo Nieto",
+              "team": "L&M Derbi Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Gaspare Caffiero",
+              "team": "Bossini Fontana Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Toshihisa Kuzuhara",
+              "team": "Kumamoto Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jarno Müller",
+              "team": "PEV-Spalt-Moto ADAC Sachsen",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "William de Angelis",
+              "team": "Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Adrián Araujo",
+              "team": "Liégeois Compétition",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Australian Grand Prix",
+      "date": "2001-10-14",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Youichi Ui",
+              "team": "L&M Derbi Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Manuel Poggiali",
+              "team": "Gilera Racing Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Toni Elías",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Masao Azuma",
+              "team": "Liégeois Compétition",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Lucio Cecchinello",
+              "team": "MS Aprilia LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Alex de Angelis",
+              "team": "Matteoni Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Max Sabbatani",
+              "team": "Bossini Fontana Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Eric Bataille",
+              "team": "Axo Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Gino Borsoi",
+              "team": "Team LAE - UGT 3000",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Noboru Ueda",
+              "team": "F.C.C. - TSR",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Casey Stoner",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Viceroy Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jaroslav Huleš",
+              "team": "Matteoni Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Gaspare Caffiero",
+              "team": "Bossini Fontana Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Stefano Perugini",
+              "team": "Italjet Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Steve Jenkner",
+              "team": "Team LAE - UGT 3000",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Gianluigi Scalvini",
+              "team": "Italjet Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar Hanusch",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Pablo Nieto",
+              "team": "L&M Derbi Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Arnaud Vincent",
+              "team": "Team Fomma",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Alessandro Brannetti",
+              "team": "Team Crae",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Ángel Rodríguez",
+              "team": "Valência Circuit - Aspar Team",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Raúl Jara",
+              "team": "MS Aprilia LCR",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Jarno Müller",
+              "team": "PEV-Spalt-Moto ADAC Sachsen",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Jay Taylor",
+              "team": "Taylor Racing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Joan Olivé",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Gábor Talmácsi",
+              "team": "Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "William de Angelis",
+              "team": "Racing Service",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Malaysian Grand Prix",
+      "date": "2001-10-21",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Youichi Ui",
+              "team": "L&M Derbi Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Manuel Poggiali",
+              "team": "Gilera Racing Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Lucio Cecchinello",
+              "team": "MS Aprilia LCR",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Gino Borsoi",
+              "team": "Team LAE - UGT 3000",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Toni Elías",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Arnaud Vincent",
+              "team": "Team Fomma",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Masao Azuma",
+              "team": "Liégeois Compétition",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Mirko Giansanti",
+              "team": "Axo Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Max Sabbatani",
+              "team": "Bossini Fontana Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Noboru Ueda",
+              "team": "F.C.C. - TSR",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Joan Olivé",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Stefano Perugini",
+              "team": "Italjet Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Alex de Angelis",
+              "team": "Matteoni Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jaroslav Huleš",
+              "team": "Matteoni Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Simone Sanna",
+              "team": "Safilo Oxydo Race",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Ángel Rodríguez",
+              "team": "Valência Circuit - Aspar Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Raúl Jara",
+              "team": "MS Aprilia LCR",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Gaspare Caffiero",
+              "team": "Bossini Fontana Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Gábor Talmácsi",
+              "team": "Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Jarno Müller",
+              "team": "PEV-Spalt-Moto ADAC Sachsen",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "William de Angelis",
+              "team": "Racing Service",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Adrián Araujo",
+              "team": "Liégeois Compétition",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Rio de Janeiro Grand Prix",
+      "date": "2001-11-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Youichi Ui",
+              "team": "L&M Derbi Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Simone Sanna",
+              "team": "Safilo Oxydo Race",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Arnaud Vincent",
+              "team": "Team Fomma",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Toni Elías",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Manuel Poggiali",
+              "team": "Gilera Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Alex de Angelis",
+              "team": "Matteoni Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Masao Azuma",
+              "team": "Liégeois Compétition",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar Hanusch",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Gianluigi Scalvini",
+              "team": "Italjet Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Jaroslav Huleš",
+              "team": "Matteoni Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Joan Olivé",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jarno Müller",
+              "team": "PEV-Spalt-Moto ADAC Sachsen",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Noboru Ueda",
+              "team": "F.C.C. - TSR",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Pablo Nieto",
+              "team": "L&M Derbi Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Alessandro Brannetti",
+              "team": "Team Crae",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Adrián Araujo",
+              "team": "Liégeois Compétition",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Steve Jenkner",
+              "team": "Team LAE - UGT 3000",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Raúl Jara",
+              "team": "MS Aprilia LCR",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Leandro Panadés",
+              "team": "Racing Team Panades",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Gino Borsoi",
+              "team": "Team LAE - UGT 3000",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Manuel Poggiali",
+              "team": "Gilera Racing Team",
+              "points": 241
+            },
+            {
+              "pos": 2,
+              "driver": "Youichi Ui",
+              "team": "L&M Derbi Team",
+              "points": 232
+            },
+            {
+              "pos": 3,
+              "driver": "Toni Elías",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 217
+            },
+            {
+              "pos": 4,
+              "driver": "Lucio Cecchinello",
+              "team": "MS Aprilia LCR",
+              "points": 156
+            },
+            {
+              "pos": 5,
+              "driver": "Masao Azuma",
+              "team": "Liégeois Compétition",
+              "points": 142
+            },
+            {
+              "pos": 6,
+              "driver": "Gino Borsoi",
+              "team": "Team LAE - UGT 3000",
+              "points": 130
+            },
+            {
+              "pos": 7,
+              "driver": "Simone Sanna",
+              "team": "Safilo Oxydo Race",
+              "points": 125
+            },
+            {
+              "pos": 8,
+              "driver": "Daniel Pedrosa",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 100
+            },
+            {
+              "pos": 9,
+              "driver": "Noboru Ueda",
+              "team": "F.C.C. - TSR",
+              "points": 94
+            },
+            {
+              "pos": 10,
+              "driver": "Arnaud Vincent",
+              "team": "Team Fomma",
+              "points": 94
+            },
+            {
+              "pos": 11,
+              "driver": "Steve Jenkner",
+              "team": "Team LAE - UGT 3000",
+              "points": 94
+            },
+            {
+              "pos": 12,
+              "driver": "Mirko Giansanti",
+              "team": "Axo Racing Team",
+              "points": 75
+            },
+            {
+              "pos": 13,
+              "driver": "Max Sabbatani",
+              "team": "Bossini Fontana Racing",
+              "points": 72
+            },
+            {
+              "pos": 14,
+              "driver": "Alex de Angelis",
+              "team": "Matteoni Racing",
+              "points": 63
+            },
+            {
+              "pos": 15,
+              "driver": "Jaroslav Huleš",
+              "team": "Matteoni Racing",
+              "points": 62
+            },
+            {
+              "pos": 16,
+              "driver": "Ángel Nieto Jr.",
+              "team": "Viceroy Team",
+              "points": 56
+            },
+            {
+              "pos": 17,
+              "driver": "Jakub Smrž",
+              "team": "Budweiser Budvar Hanusch",
+              "points": 50
+            },
+            {
+              "pos": 18,
+              "driver": "Gábor Talmácsi",
+              "team": "Racing Service",
+              "points": 34
+            },
+            {
+              "pos": 19,
+              "driver": "Joan Olivé",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 34
+            },
+            {
+              "pos": 20,
+              "driver": "Ángel Rodríguez",
+              "team": "Valência Circuit - Aspar Team",
+              "points": 27
+            },
+            {
+              "pos": 21,
+              "driver": "Stefano Perugini",
+              "team": "Italjet Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 22,
+              "driver": "Gianluigi Scalvini",
+              "team": "Italjet Racing Team",
+              "points": 22
+            },
+            {
+              "pos": 23,
+              "driver": "Alessandro Brannetti",
+              "team": "Team Crae",
+              "points": 22
+            },
+            {
+              "pos": 24,
+              "driver": "Pablo Nieto",
+              "team": "L&M Derbi Team",
+              "points": 21
+            },
+            {
+              "pos": 25,
+              "driver": "Jarno Müller",
+              "team": "PEV-Spalt-Moto ADAC Sachsen",
+              "points": 18
+            },
+            {
+              "pos": 26,
+              "driver": "Raúl Jara",
+              "team": "MS Aprilia LCR",
+              "points": 9
+            },
+            {
+              "pos": 27,
+              "driver": "Eric Bataille",
+              "team": "Axo Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 28,
+              "driver": "Andrea Ballerini",
+              "team": "Bossini Fontana Racing",
+              "points": 5
+            },
+            {
+              "pos": 29,
+              "driver": "Casey Stoner",
+              "team": "Telefónica MoviStar Jnr. Team",
+              "points": 4
+            },
+            {
+              "pos": 30,
+              "driver": "Gaspare Caffiero",
+              "team": "Bossini Fontana Racing",
+              "points": 4
+            },
+            {
+              "pos": 31,
+              "driver": "Adrián Araujo",
+              "team": "Liégeois Compétition",
+              "points": 3
+            },
+            {
+              "pos": 32,
+              "driver": "Hiroyuki Kikuchi",
+              "team": "Wanpaku - Team Wheelie",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

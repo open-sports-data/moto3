@@ -1,0 +1,1834 @@
+{
+  "season": 1995,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1995_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian Grand Prix",
+      "date": "1995-03-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Haruchika Aoki",
+              "team": "Blumex Rheos Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona Aprilia",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Tomomi Manako",
+              "team": "F.C.C. Technical Sports",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Emilio Alzamora",
+              "team": "Scot-San Patrignano",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Noboru Ueda",
+              "team": "Givi Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Stefano Perugini",
+              "team": "Team IPA Aprilia",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Hideyuki Nakajoh",
+              "team": null,
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team IPA Aprilia",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Loek Bodelier",
+              "team": "L.B. Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Aspar Cepsa",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Masaki Tokudome",
+              "team": "GP Team Ditter Plastic",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jorge Martinez",
+              "team": "Team Aspar Cepsa",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Tomoko Igata",
+              "team": "F.C.C. Technical Sports",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Oliver Koch",
+              "team": "GP Team Ditter Plastic",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ken Miyasaka",
+              "team": "Jha Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Stefan Prein",
+              "team": "Energizer Elf/Prein",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Stefan Kurfiss",
+              "team": "Scott-Attac! Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Malaysian Grand Prix",
+      "date": "1995-04-02",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Garry McCoy",
+              "team": "Team Europa Zwafink",
+              "points": 12.5
+            },
+            {
+              "pos": 2,
+              "driver": "Stefano Perugini",
+              "team": "Team IPA Aprilia",
+              "points": 10
+            },
+            {
+              "pos": 3,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 8
+            },
+            {
+              "pos": 4,
+              "driver": "Herri Torrontegui",
+              "team": "Pit Lane Racing",
+              "points": 6.5
+            },
+            {
+              "pos": 5,
+              "driver": "Andrea Ballerini",
+              "team": "Team Krona Aprilia",
+              "points": 5.5
+            },
+            {
+              "pos": 6,
+              "driver": "Takehiro Yamamoto",
+              "team": "Moto Bum Team Harc Pro",
+              "points": 5
+            },
+            {
+              "pos": 7,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 4.5
+            },
+            {
+              "pos": 8,
+              "driver": "Tomoko Igata",
+              "team": "F.C.C. Technical Sports",
+              "points": 4
+            },
+            {
+              "pos": 9,
+              "driver": "Gabriele Debbia",
+              "team": "Debbia Team Semprucci",
+              "points": 3.5
+            },
+            {
+              "pos": 10,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 11,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team IPA Aprilia",
+              "points": 2.5
+            },
+            {
+              "pos": 12,
+              "driver": "Hideyuki Nakajoh",
+              "team": null,
+              "points": 2
+            },
+            {
+              "pos": 13,
+              "driver": "Ken Miyasaka",
+              "team": "Jha Racing",
+              "points": 1.5
+            },
+            {
+              "pos": 14,
+              "driver": "Stefan Prein",
+              "team": "Energizer Elf/Prein",
+              "points": 1
+            },
+            {
+              "pos": 15,
+              "driver": "Masaki Tokudome",
+              "team": "GP Team Ditter Plastic",
+              "points": 0.5
+            },
+            {
+              "pos": 17,
+              "driver": "Peter Öttl",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Haruchika Aoki",
+              "team": "Blumex Rheos Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Oliver Koch",
+              "team": "GP Team Ditter Plastic",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Jorge Martinez",
+              "team": "Team Aspar Cepsa",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Noboru Ueda",
+              "team": "Givi Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Emilio Alzamora",
+              "team": "Scot-San Patrignano",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Tomomi Manako",
+              "team": "F.C.C. Technical Sports",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "1995-04-23",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Haruchika Aoki",
+              "team": "Blumex Rheos Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona Aprilia",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Hideyuki Nakajoh",
+              "team": null,
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Shigeru Ibaraki",
+              "team": "Techno Motor Engineering",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Aspar Cepsa",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Emilio Alzamora",
+              "team": "Scot-San Patrignano",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ken Miyasaka",
+              "team": "Jha Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Herri Torrontegui",
+              "team": "Pit Lane Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Tomomi Manako",
+              "team": "F.C.C. Technical Sports",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Peter Öttl",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Yoshiyuki Sugai",
+              "team": "Racing Supply",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Noboru Ueda",
+              "team": "Givi Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Youichi Ui",
+              "team": "Techno Motor Engineering",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Takehiro Yamamoto",
+              "team": "Moto Bum Team Harc Pro",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Tomoko Igata",
+              "team": "F.C.C. Technical Sports",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Loek Bodelier",
+              "team": "L.B. Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Gabriele Debbia",
+              "team": "Debbia Team Semprucci",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Stefan Kurfiss",
+              "team": "Scott-Attac! Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1995-05-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Haruchika Aoki",
+              "team": "Blumex Rheos Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Stefano Perugini",
+              "team": "Team IPA Aprilia",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Peter Öttl",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Noboru Ueda",
+              "team": "Givi Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona Aprilia",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Emilio Alzamora",
+              "team": "Scot-San Patrignano",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Tomomi Manako",
+              "team": "F.C.C. Technical Sports",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Herri Torrontegui",
+              "team": "Pit Lane Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team IPA Aprilia",
+              "points": 5
+            },
+            {
+              "pos": 13,
+              "driver": "Jorge Martinez",
+              "team": "Team Aspar Cepsa",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Oliver Koch",
+              "team": "GP Team Ditter Plastic",
+              "points": 2
+            },
+            {
+              "pos": 14,
+              "driver": "Garry McCoy",
+              "team": "Team Europa Zwafink",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Masaki Tokudome",
+              "team": "GP Team Ditter Plastic",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Aspar Cepsa",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Hideyuki Nakajoh",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Takehiro Yamamoto",
+              "team": "Moto Bum Team Harc Pro",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Andrea Ballerini",
+              "team": "Team Krona Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Josep Sarda",
+              "team": "Team Europa Zwafink",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Yoshiyuki Sugai",
+              "team": "Racing Supply",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Tomoko Igata",
+              "team": "F.C.C. Technical Sports",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Gabriele Debbia",
+              "team": "Debbia Team Semprucci",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "German Grand Prix",
+      "date": "1995-05-21",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Haruchika Aoki",
+              "team": "Blumex Rheos Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Noboru Ueda",
+              "team": "Givi Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Emilio Alzamora",
+              "team": "Scot-San Patrignano",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Stefano Perugini",
+              "team": "Team IPA Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Hideyuki Nakajoh",
+              "team": null,
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ken Miyasaka",
+              "team": "Jha Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Tomomi Manako",
+              "team": "F.C.C. Technical Sports",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team IPA Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Aspar Cepsa",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Luigi Ancona",
+              "team": "Scot-San Patrignano",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Takehiro Yamamoto",
+              "team": "Moto Bum Team Harc Pro",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Yoshiyuki Sugai",
+              "team": "Racing Supply",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Stefan Kurfiss",
+              "team": "Scott-Attac! Team",
+              "points": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Italian Grand Prix",
+      "date": "1995-06-11",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Haruchika Aoki",
+              "team": "Blumex Rheos Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Stefano Perugini",
+              "team": "Team IPA Aprilia",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Masaki Tokudome",
+              "team": "GP Team Ditter Plastic",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Peter Öttl",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona Aprilia",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Tomomi Manako",
+              "team": "F.C.C. Technical Sports",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Aspar Cepsa",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Ken Miyasaka",
+              "team": "Jha Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Hideyuki Nakajoh",
+              "team": null,
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team IPA Aprilia",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Andrea Ballerini",
+              "team": "Team Krona Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Takehiro Yamamoto",
+              "team": "Moto Bum Team Harc Pro",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Josep Sarda",
+              "team": "Team Europa Zwafink",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Tomoko Igata",
+              "team": "F.C.C. Technical Sports",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Stefan Prein",
+              "team": "Energizer Elf/Prein",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Yoshiyuki Sugai",
+              "team": "Racing Supply",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Gabriele Debbia",
+              "team": "Debbia Team Semprucci",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "date": "1995-06-24",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Peter Öttl",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Haruchika Aoki",
+              "team": "Blumex Rheos Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Herri Torrontegui",
+              "team": "Pit Lane Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Stefano Perugini",
+              "team": "Team IPA Aprilia",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Hideyuki Nakajoh",
+              "team": null,
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Tomomi Manako",
+              "team": "F.C.C. Technical Sports",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team IPA Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Tomoko Igata",
+              "team": "F.C.C. Technical Sports",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Aspar Cepsa",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Luigi Ancona",
+              "team": "Scot-San Patrignano",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Josep Sarda",
+              "team": "Team Europa Zwafink",
+              "points": 1
+            },
+            {
+              "pos": 18,
+              "driver": "Gabriele Debbia",
+              "team": "Debbia Team Semprucci",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Stefan Prein",
+              "team": "Energizer Elf/Prein",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "French Grand Prix",
+      "date": "1995-07-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Haruchika Aoki",
+              "team": "Blumex Rheos Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Peter Öttl",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Tomomi Manako",
+              "team": "F.C.C. Technical Sports",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Stefano Perugini",
+              "team": "Team IPA Aprilia",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Emilio Alzamora",
+              "team": "Scot-San Patrignano",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Masaki Tokudome",
+              "team": "GP Team Ditter Plastic",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Aspar Cepsa",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Herri Torrontegui",
+              "team": "Pit Lane Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Hideyuki Nakajoh",
+              "team": null,
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona Aprilia",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Noboru Ueda",
+              "team": "Givi Racing",
+              "points": 3
+            },
+            {
+              "pos": 13,
+              "driver": "Tomoko Igata",
+              "team": "F.C.C. Technical Sports",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Oliver Koch",
+              "team": "GP Team Ditter Plastic",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Gabriele Debbia",
+              "team": "Debbia Team Semprucci",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Luigi Ancona",
+              "team": "Scot-San Patrignano",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Takehiro Yamamoto",
+              "team": "Moto Bum Team Harc Pro",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Stefan Kurfiss",
+              "team": "Scott-Attac! Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "British Grand Prix",
+      "date": "1995-07-23",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Stefano Perugini",
+              "team": "Team IPA Aprilia",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Emilio Alzamora",
+              "team": "Scot-San Patrignano",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Hideyuki Nakajoh",
+              "team": null,
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Masaki Tokudome",
+              "team": "GP Team Ditter Plastic",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jorge Martinez",
+              "team": "Team Aspar Cepsa",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Darren Barton",
+              "team": "Scott-Attac! Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Takehiro Yamamoto",
+              "team": "Moto Bum Team Harc Pro",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Oliver Koch",
+              "team": "GP Team Ditter Plastic",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Herri Torrontegui",
+              "team": "Pit Lane Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Gabriele Debbia",
+              "team": "Debbia Team Semprucci",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Ken Miyasaka",
+              "team": "Jha Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Luigi Ancona",
+              "team": "Scot-San Patrignano",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Tomoko Igata",
+              "team": "F.C.C. Technical Sports",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Yoshiyuki Sugai",
+              "team": "Racing Supply",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Stefan Kurfiss",
+              "team": "Scott-Attac! Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Czech Republic Grand Prix",
+      "date": "1995-08-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Haruchika Aoki",
+              "team": "Blumex Rheos Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Masaki Tokudome",
+              "team": "GP Team Ditter Plastic",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Hideyuki Nakajoh",
+              "team": null,
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team IPA Aprilia",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Tomoko Igata",
+              "team": "F.C.C. Technical Sports",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Tomomi Manako",
+              "team": "F.C.C. Technical Sports",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Noboru Ueda",
+              "team": "Givi Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Emilio Alzamora",
+              "team": "Scot-San Patrignano",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Herri Torrontegui",
+              "team": "Pit Lane Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ken Miyasaka",
+              "team": "Jha Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Oliver Koch",
+              "team": "GP Team Ditter Plastic",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Yoshiyuki Sugai",
+              "team": "Racing Supply",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Josep Sarda",
+              "team": "Team Europa Zwafink",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Luigi Ancona",
+              "team": "Scot-San Patrignano",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jorge Martinez",
+              "team": "Team Aspar Cepsa",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Andrea Ballerini",
+              "team": "Team Krona Aprilia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Rio de Janeiro Grand Prix",
+      "date": "1995-09-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Masaki Tokudome",
+              "team": "GP Team Ditter Plastic",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team IPA Aprilia",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Haruchika Aoki",
+              "team": "Blumex Rheos Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Herri Torrontegui",
+              "team": "Pit Lane Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Noboru Ueda",
+              "team": "Givi Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Darren Barton",
+              "team": "Scott-Attac! Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Tomomi Manako",
+              "team": "F.C.C. Technical Sports",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Emilio Alzamora",
+              "team": "Scot-San Patrignano",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Jorge Martinez",
+              "team": "Team Aspar Cepsa",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Hideyuki Nakajoh",
+              "team": null,
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Takehiro Yamamoto",
+              "team": "Moto Bum Team Harc Pro",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Stefan Prein",
+              "team": "Energizer Elf/Prein",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Aspar Cepsa",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Josep Sarda",
+              "team": "Team Europa Zwafink",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Tomoko Igata",
+              "team": "F.C.C. Technical Sports",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Peter Öttl",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Ken Miyasaka",
+              "team": "Jha Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Yoshiyuki Sugai",
+              "team": "Racing Supply",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Argentine Grand Prix",
+      "date": "1995-09-24",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Emilio Alzamora",
+              "team": "Scot-San Patrignano",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Masaki Tokudome",
+              "team": "GP Team Ditter Plastic",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Oliver Koch",
+              "team": "GP Team Ditter Plastic",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Herri Torrontegui",
+              "team": "Pit Lane Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Peter Öttl",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jorge Martinez",
+              "team": "Team Aspar Cepsa",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Tomomi Manako",
+              "team": "F.C.C. Technical Sports",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Hideyuki Nakajoh",
+              "team": null,
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Takehiro Yamamoto",
+              "team": "Moto Bum Team Harc Pro",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Aspar Cepsa",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Noboru Ueda",
+              "team": "Givi Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Haruchika Aoki",
+              "team": "Blumex Rheos Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Yoshiyuki Sugai",
+              "team": "Racing Supply",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Stefan Prein",
+              "team": "Energizer Elf/Prein",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Gabriele Debbia",
+              "team": "Debbia Team Semprucci",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "European Grand Prix",
+      "date": "1995-10-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Haruchika Aoki",
+              "team": "Blumex Rheos Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Emilio Alzamora",
+              "team": "Scot-San Patrignano",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Tomomi Manako",
+              "team": "F.C.C. Technical Sports",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Aspar Cepsa",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Masaki Tokudome",
+              "team": "GP Team Ditter Plastic",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Darren Barton",
+              "team": "Scott-Attac! Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Stefano Perugini",
+              "team": "Team IPA Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Oliver Koch",
+              "team": "GP Team Ditter Plastic",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Hideyuki Nakajoh",
+              "team": null,
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Luigi Ancona",
+              "team": "Scot-San Patrignano",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Andrea Ballerini",
+              "team": "Team Krona Aprilia",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Stefan Prein",
+              "team": "Energizer Elf/Prein",
+              "points": 1
+            },
+            {
+              "pos": 17,
+              "driver": "Gabriele Debbia",
+              "team": "Debbia Team Semprucci",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Ken Miyasaka",
+              "team": "Jha Racing",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Haruchika Aoki",
+              "team": "Blumex Rheos Racing",
+              "points": 224
+            },
+            {
+              "pos": 2,
+              "driver": "Kazuto Sakata",
+              "team": "Team Krona Aprilia",
+              "points": 140
+            },
+            {
+              "pos": 3,
+              "driver": "Emilio Alzamora",
+              "team": "Scot-San Patrignano",
+              "points": 129
+            },
+            {
+              "pos": 4,
+              "driver": "Akira Saito",
+              "team": "Docshop Racing",
+              "points": 127
+            },
+            {
+              "pos": 5,
+              "driver": "Dirk Raudies",
+              "team": "HB Team Raudies",
+              "points": 124.5
+            },
+            {
+              "pos": 6,
+              "driver": "Stefano Perugini",
+              "team": "Team IPA Aprilia",
+              "points": 118
+            },
+            {
+              "pos": 7,
+              "driver": "Masaki Tokudome",
+              "team": "GP Team Ditter Plastic",
+              "points": 105.5
+            },
+            {
+              "pos": 8,
+              "driver": "Tomomi Manako",
+              "team": "F.C.C. Technical Sports",
+              "points": 102
+            },
+            {
+              "pos": 9,
+              "driver": "Hideyuki Nakajoh",
+              "team": null,
+              "points": 88
+            },
+            {
+              "pos": 10,
+              "driver": "Peter Öttl",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 76
+            },
+            {
+              "pos": 11,
+              "driver": "Herri Torrontegui",
+              "team": "Pit Lane Racing",
+              "points": 66.5
+            },
+            {
+              "pos": 12,
+              "driver": "Noboru Ueda",
+              "team": "Givi Racing",
+              "points": 65
+            },
+            {
+              "pos": 13,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team IPA Aprilia",
+              "points": 61.5
+            },
+            {
+              "pos": 14,
+              "driver": "Yoshiaki Katoh",
+              "team": "Team Aspar Cepsa",
+              "points": 55
+            },
+            {
+              "pos": 15,
+              "driver": "Manfred Geissler",
+              "team": "Marlboro Aprilia Eckl",
+              "points": 35
+            },
+            {
+              "pos": 16,
+              "driver": "Ken Miyasaka",
+              "team": "Jha Racing",
+              "points": 29.5
+            },
+            {
+              "pos": 17,
+              "driver": "Oliver Koch",
+              "team": "GP Team Ditter Plastic",
+              "points": 28
+            },
+            {
+              "pos": 18,
+              "driver": "Jorge Martinez",
+              "team": "Team Aspar Cepsa",
+              "points": 27
+            },
+            {
+              "pos": 19,
+              "driver": "Takehiro Yamamoto",
+              "team": "Moto Bum Team Harc Pro",
+              "points": 24
+            },
+            {
+              "pos": 20,
+              "driver": "Darren Barton",
+              "team": "Scott-Attac! Team",
+              "points": 23
+            },
+            {
+              "pos": 21,
+              "driver": "Tomoko Igata",
+              "team": "F.C.C. Technical Sports",
+              "points": 23
+            },
+            {
+              "pos": 22,
+              "driver": "Garry McCoy",
+              "team": "Team Europa Zwafink",
+              "points": 16.5
+            },
+            {
+              "pos": 23,
+              "driver": "Shigeru Ibaraki",
+              "team": "Techno Motor Engineering",
+              "points": 11
+            },
+            {
+              "pos": 24,
+              "driver": "Andrea Ballerini",
+              "team": "Team Krona Aprilia",
+              "points": 10.5
+            },
+            {
+              "pos": 25,
+              "driver": "Luigi Ancona",
+              "team": "Scot-San Patrignano",
+              "points": 10
+            },
+            {
+              "pos": 26,
+              "driver": "Yoshiyuki Sugai",
+              "team": "Racing Supply",
+              "points": 8
+            },
+            {
+              "pos": 27,
+              "driver": "Gabriele Debbia",
+              "team": "Debbia Team Semprucci",
+              "points": 7.5
+            },
+            {
+              "pos": 28,
+              "driver": "Loek Bodelier",
+              "team": "L.B. Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 29,
+              "driver": "Stefan Prein",
+              "team": "Energizer Elf/Prein",
+              "points": 4
+            },
+            {
+              "pos": 29,
+              "driver": "Stefan Prein",
+              "team": "Energizer Elf/Prein",
+              "points": 4
+            },
+            {
+              "pos": 30,
+              "driver": "Josep Sarda",
+              "team": "Team Europa Zwafink",
+              "points": 2
+            },
+            {
+              "pos": 31,
+              "driver": "Youichi Ui",
+              "team": "Techno Motor Engineering",
+              "points": 1
+            },
+            {
+              "pos": 31,
+              "driver": "Stefan Kurfiss",
+              "team": "Scott-Attac! Team",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

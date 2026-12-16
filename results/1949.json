@@ -1,0 +1,184 @@
+{
+  "season": 1949,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1949_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Swiss Grand Prix",
+      "date": "1949-07-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Nello Pagani",
+              "team": "Mondial"
+            },
+            {
+              "pos": 2,
+              "driver": "Renato Magi",
+              "team": "Morini"
+            },
+            {
+              "pos": 3,
+              "driver": "Celeste Cavaciuti",
+              "team": "Mondial"
+            },
+            {
+              "pos": 4,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Umberto Masetti",
+              "team": "Morini"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Dutch TT",
+      "date": "1949-07-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Nello Pagani",
+              "team": "Mondial"
+            },
+            {
+              "pos": 2,
+              "driver": "Oscar Clemencich",
+              "team": "Mondial"
+            },
+            {
+              "pos": 3,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Franco Bertoni",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Giuseppe Matucci",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": "DSQ",
+              "driver": "Umberto Masetti",
+              "team": "Morini"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1949-09-04",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Gianni Leoni",
+              "team": "Mondial"
+            },
+            {
+              "pos": 2,
+              "driver": "Umberto Masetti",
+              "team": "Morini"
+            },
+            {
+              "pos": 3,
+              "driver": "Umberto Braga",
+              "team": "Mondial"
+            },
+            {
+              "pos": 4,
+              "driver": "Renato Magi",
+              "team": "Morini"
+            },
+            {
+              "pos": 5,
+              "driver": "Nello Pagani",
+              "team": "Mondial"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Nello Pagani",
+              "team": "Mondial",
+              "points": 27
+            },
+            {
+              "pos": 2,
+              "driver": "Renato Magi",
+              "team": "Morini",
+              "points": 14
+            },
+            {
+              "pos": 3,
+              "driver": "Umberto Masetti",
+              "team": "Morini",
+              "points": 13
+            },
+            {
+              "pos": 4,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Gianni Leoni",
+              "team": "Mondial",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Oscar Clemencich",
+              "team": "Mondial",
+              "points": 8
+            },
+            {
+              "pos": 7,
+              "driver": "Umberto Braga",
+              "team": "Mondial",
+              "points": 7
+            },
+            {
+              "pos": 7,
+              "driver": "Celeste Cavaciuti",
+              "team": "Mondial",
+              "points": 7
+            },
+            {
+              "pos": 9,
+              "driver": "Franco Bertoni",
+              "team": "MV Agusta",
+              "points": 6
+            },
+            {
+              "pos": 10,
+              "driver": "Giuseppe Matucci",
+              "team": "MV Agusta",
+              "points": 5
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

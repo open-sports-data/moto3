@@ -1,0 +1,652 @@
+{
+  "season": 1964,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1964_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "United States Grand Prix",
+      "date": "1964-02-02",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Mitsuo Itoh",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Bert Schneider",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Isao Morishita",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Jean-Pierre Beltoise",
+              "team": "Bultaco"
+            },
+            {
+              "pos": 6,
+              "driver": "Gary Dickinson",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1964-05-10",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Rex Avery",
+              "team": "EMC"
+            },
+            {
+              "pos": 4,
+              "driver": "Bert Schneider",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 6,
+              "driver": "Chris Vincent",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "French Grand Prix",
+      "date": "1964-05-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Bert Schneider",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Jean-Pierre Beltoise",
+              "team": "Bultaco"
+            },
+            {
+              "pos": 6,
+              "driver": "Roland Föll",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Isle of Man TT",
+      "date": "1964-06-12",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Ralph Bryans",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Stanislav Malina",
+              "team": "ČZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Walter Scheimann",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Bruce Beale",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Dutch TT",
+      "date": "1964-06-27",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Ralph Bryans",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Bert Schneider",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 6,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "West German Grand Prix",
+      "date": "1964-07-19",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Walter Scheimann",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Bert Schneider",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Richard Thomas",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Peter Eser",
+              "team": "Honda"
+            },
+            {
+              "pos": "NC",
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "East German Grand Prix",
+      "date": "1964-07-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Heinz Rosner",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Friedhelm Kohlar",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Bruce Beale",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Ulster Grand Prix",
+      "date": "1964-08-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Ralph Bryans",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Bert Schneider",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 6,
+              "driver": "Ramón Torras",
+              "team": "Bultaco"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Finnish Grand Prix",
+      "date": "1964-08-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Ralph Bryans",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            },
+            {
+              "pos": 4,
+              "driver": "Bert Schneider",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Klaus Enderlein",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "Dieter Krumpholz",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1964-09-13",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 2,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Ernst Degner",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Ralph Bryans",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Frank Perris",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 6,
+              "driver": "Jim Redman",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "1964-11-01",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ernst Degner",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Luigi Taveri",
+              "team": "Honda"
+            },
+            {
+              "pos": 3,
+              "driver": "Yoshimi Katayama",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Teisuke Tanaka",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Hiroki Matsushima",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 6,
+              "driver": "Akiyasu Motohashi",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "NC",
+              "driver": "Hugh Anderson",
+              "team": "Suzuki"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Luigi Taveri",
+              "team": "Honda",
+              "points": 46
+            },
+            {
+              "pos": 2,
+              "driver": "Jim Redman",
+              "team": "Honda",
+              "points": 36
+            },
+            {
+              "pos": 3,
+              "driver": "Hugh Anderson",
+              "team": "Suzuki",
+              "points": 35
+            },
+            {
+              "pos": 4,
+              "driver": "Bert Schneider",
+              "team": "Suzuki",
+              "points": 22
+            },
+            {
+              "pos": 5,
+              "driver": "Ralph Bryans",
+              "team": "Honda",
+              "points": 21
+            },
+            {
+              "pos": 6,
+              "driver": "Ernst Degner",
+              "team": "Suzuki",
+              "points": 12
+            },
+            {
+              "pos": 7,
+              "driver": "Frank Perris",
+              "team": "Suzuki",
+              "points": 10
+            },
+            {
+              "pos": 8,
+              "driver": "Mitsuo Itoh",
+              "team": "Suzuki",
+              "points": 6
+            },
+            {
+              "pos": 8,
+              "driver": "Phil Read",
+              "team": "Yamaha",
+              "points": 6
+            },
+            {
+              "pos": 10,
+              "driver": "Walter Scheimann",
+              "team": "Honda",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Rex Avery",
+              "team": "EMC",
+              "points": 4
+            },
+            {
+              "pos": 11,
+              "driver": "Yoshimi Katayama",
+              "team": "Suzuki",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jean-Pierre Beltoise",
+              "team": "Bultaco",
+              "points": 4
+            },
+            {
+              "pos": 14,
+              "driver": "Isao Morishita",
+              "team": "Suzuki",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Kunimitsu Takahashi",
+              "team": "Honda",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Stanislav Malina",
+              "team": "ČZ",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Heinz Rosner",
+              "team": "MZ",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Teisuke Tanaka",
+              "team": "Suzuki",
+              "points": 3
+            },
+            {
+              "pos": 19,
+              "driver": "Richard Thomas",
+              "team": "Honda",
+              "points": 2
+            },
+            {
+              "pos": 19,
+              "driver": "Friedhelm Kohlar",
+              "team": "MZ",
+              "points": 2
+            },
+            {
+              "pos": 19,
+              "driver": "Klaus Enderlein",
+              "team": "MZ",
+              "points": 2
+            },
+            {
+              "pos": 19,
+              "driver": "Hiroki Matsushima",
+              "team": "Yamaha",
+              "points": 2
+            },
+            {
+              "pos": 23,
+              "driver": "Bruce Beale",
+              "team": "Honda",
+              "points": 2
+            },
+            {
+              "pos": 24,
+              "driver": "Gary Dickinson",
+              "team": "Honda",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Chris Vincent",
+              "team": "Honda",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Roland Föll",
+              "team": "Honda",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Peter Eser",
+              "team": "Honda",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Ramón Torras",
+              "team": "Bultaco",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Dieter Krumpholz",
+              "team": "MZ",
+              "points": 1
+            },
+            {
+              "pos": 24,
+              "driver": "Akiyasu Motohashi",
+              "team": "Yamaha",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

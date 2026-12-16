@@ -1,0 +1,84 @@
+# 2006 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio betandwin.com de España | Class: 125cc
+2006-03-24 TBD | Practice
+2006-03-25 TBD | Qualifying
+2006-03-26 TBD | Race | Winner: Álvaro Bautista | Team: Master - MVA Aspar
+
+Round 2 | Qatar Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Commercialbank Grand Prix of Qatar | Class: 125cc
+2006-04-06 TBD | Practice
+2006-04-07 TBD | Qualifying
+2006-04-08 TBD | Race | Winner: Álvaro Bautista | Team: Master - MVA Aspar
+
+Round 3 | Turkish Grand Prix | Istanbul Park | Tuzla | Country: TR | Official: Grand Prix of Turkey | Class: 125cc
+2006-04-28 TBD | Practice
+2006-04-29 TBD | Qualifying
+2006-04-30 TBD | Race | Winner: Héctor Faubel | Team: Master - MVA Aspar
+
+Round 4 | Chinese Grand Prix | Shanghai International Circuit | Jiading | Country: CN | Official: Polini Grand Prix of China | Class: 125cc
+2006-05-12 TBD | Practice
+2006-05-13 TBD | Qualifying
+2006-05-14 TBD | Race | Winner: Mika Kallio | Team: Red Bull KTM GP 125
+
+Round 5 | French Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Alice Grand Prix de France | Class: 125cc
+2006-05-19 TBD | Practice
+2006-05-20 TBD | Qualifying
+2006-05-21 TBD | Race | Winner: Thomas Lüthi | Team: Elit - Caffé Latte
+
+Round 6 | Italian Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio d'Italia Alice | Class: 125cc
+2006-06-02 TBD | Practice
+2006-06-03 TBD | Qualifying
+2006-06-04 TBD | Race | Winner: Mattia Pasini | Team: Master - MVA Aspar
+
+Round 7 | Catalan Grand Prix | Circuit de Catalunya | Montmeló | Country: ES | Official: Gran Premi Cinzano de Catalunya | Class: 125cc
+2006-06-16 TBD | Practice
+2006-06-17 TBD | Qualifying
+2006-06-18 TBD | Race | Winner: Álvaro Bautista | Team: Master - MVA Aspar
+
+Round 8 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: A-Style TT Assen | Class: 125cc
+2006-06-22 TBD | Practice
+2006-06-23 TBD | Qualifying
+2006-06-24 TBD | Race | Winner: Mika Kallio | Team: Red Bull KTM GP 125
+
+Round 9 | British Grand Prix | Donington Park | Castle Donington | Country: GB | Official: Gas British Grand Prix | Class: 125cc
+2006-06-30 TBD | Practice
+2006-07-01 TBD | Qualifying
+2006-07-02 TBD | Race | Winner: Álvaro Bautista | Team: Master - MVA Aspar
+
+Round 10 | German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: betandwin.com Motorrad Grand Prix Deutschland | Class: 125cc
+2006-07-14 TBD | Practice
+2006-07-15 TBD | Qualifying
+2006-07-16 TBD | Race | Winner: Mattia Pasini | Team: Master - MVA Aspar
+
+Round 11 | Czech Republic Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Gauloises Grand Prix České republiky | Class: 125cc
+2006-08-18 TBD | Practice
+2006-08-19 TBD | Qualifying
+2006-08-20 TBD | Race | Winner: Álvaro Bautista | Team: Master - MVA Aspar
+
+Round 12 | Malaysian Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Marlboro Malaysian Motorcycle Grand Prix | Class: 125cc
+2006-09-08 TBD | Practice
+2006-09-09 TBD | Qualifying
+2006-09-10 TBD | Race | Winner: Álvaro Bautista | Team: Master - MVA Aspar
+
+Round 13 | Australian Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: GMC Australian Grand Prix | Class: 125cc
+2006-09-15 TBD | Practice
+2006-09-16 TBD | Qualifying
+2006-09-17 TBD | Race | Winner: Álvaro Bautista | Team: Master - MVA Aspar
+
+Round 14 | Japanese Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: A-Style Grand Prix of Japan | Class: 125cc
+2006-09-22 TBD | Practice
+2006-09-23 TBD | Qualifying
+2006-09-24 TBD | Race | Winner: Mika Kallio | Team: Red Bull KTM GP 125
+
+Round 15 | Portuguese Grand Prix | Autódromo do Estoril | Alcabideche | Country: PT | Official: bwin.com Grande Prémio de Portugal | Class: 125cc
+2006-10-13 TBD | Practice
+2006-10-14 TBD | Qualifying
+2006-10-15 TBD | Race | Winner: Álvaro Bautista | Team: Master - MVA Aspar
+
+Round 16 | Valencian Community Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio bwin.com de la Comunitat Valenciana | Class: 125cc
+2006-10-27 TBD | Practice
+2006-10-28 TBD | Qualifying
+2006-10-29 TBD | Race | Winner: Héctor Faubel | Team: Master - MVA Aspar

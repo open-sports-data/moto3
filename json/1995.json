@@ -1,0 +1,501 @@
+{
+  "competition": "Moto3",
+  "season": 1995,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Eastern Creek Raceway",
+      "location": "Eastern Creek",
+      "country": "AU",
+      "official_name": "Australian Motorcycle Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1995-03-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1995-03-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-03-26",
+          "time": null,
+          "result": {
+            "winner": "Haruchika Aoki",
+            "team": "Blumex Rheos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Haruchika Aoki",
+        "team": "Blumex Rheos Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Shah Alam Circuit",
+      "location": "Shah Alam",
+      "country": "MY",
+      "official_name": "Marlboro Malaysian Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1995-03-31",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1995-04-01",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-04-02",
+          "time": null,
+          "result": {
+            "winner": "Garry McCoy",
+            "team": "Team Europa Zwafink"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Garry McCoy",
+        "team": "Team Europa Zwafink"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "country": "JP",
+      "official_name": "Marlboro Grand Prix of Japan",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1995-04-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1995-04-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-04-23",
+          "time": null,
+          "result": {
+            "winner": "Haruchika Aoki",
+            "team": "Blumex Rheos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Haruchika Aoki",
+        "team": "Blumex Rheos Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Gran Premio de España MX Onda",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1995-05-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1995-05-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-05-07",
+          "time": null,
+          "result": {
+            "winner": "Haruchika Aoki",
+            "team": "Blumex Rheos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Haruchika Aoki",
+        "team": "Blumex Rheos Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "country": "DE",
+      "official_name": "Grand Prix Deutschland",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1995-05-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1995-05-20",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-05-21",
+          "time": null,
+          "result": {
+            "winner": "Haruchika Aoki",
+            "team": "Blumex Rheos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Haruchika Aoki",
+        "team": "Blumex Rheos Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Mugello Circuit",
+      "location": "Scarperia e San Piero",
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1995-06-09",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1995-06-10",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-06-11",
+          "time": null,
+          "result": {
+            "winner": "Haruchika Aoki",
+            "team": "Blumex Rheos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Haruchika Aoki",
+        "team": "Blumex Rheos Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Lucky Strike Dutch Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1995-06-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1995-06-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-06-24",
+          "time": null,
+          "result": {
+            "winner": "Dirk Raudies",
+            "team": "HB Team Raudies"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dirk Raudies",
+        "team": "HB Team Raudies"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Bugatti Circuit",
+      "location": "Le Mans",
+      "country": "FR",
+      "official_name": "Grand Prix de France",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1995-07-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1995-07-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-07-09",
+          "time": null,
+          "result": {
+            "winner": "Haruchika Aoki",
+            "team": "Blumex Rheos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Haruchika Aoki",
+        "team": "Blumex Rheos Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Donington Park",
+      "location": "Castle Donington",
+      "country": "GB",
+      "official_name": "British Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1995-07-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1995-07-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-07-23",
+          "time": null,
+          "result": {
+            "winner": "Kazuto Sakata",
+            "team": "Team Krona Aprilia"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kazuto Sakata",
+        "team": "Team Krona Aprilia"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Czech Republic Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CZ",
+      "official_name": "Grand Prix České republiky",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1995-08-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1995-08-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-08-20",
+          "time": null,
+          "result": {
+            "winner": "Kazuto Sakata",
+            "team": "Team Krona Aprilia"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Kazuto Sakata",
+        "team": "Team Krona Aprilia"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Rio de Janeiro Grand Prix",
+      "circuit": "Autódromo Internacional Nelson Piquet",
+      "location": "Rio de Janeiro",
+      "country": "BR",
+      "official_name": "Lucky Strike Rio Grand Prix",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1995-09-15",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1995-09-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-09-17",
+          "time": null,
+          "result": {
+            "winner": "Masaki Tokudome",
+            "team": "GP Team Ditter Plastic"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Masaki Tokudome",
+        "team": "GP Team Ditter Plastic"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autódromo Oscar Alfredo Gálvez",
+      "location": "Buenos Aires",
+      "country": "AR",
+      "official_name": "Grand Prix Marlboro Argentina",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1995-09-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1995-09-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-09-24",
+          "time": null,
+          "result": {
+            "winner": "Emilio Alzamora",
+            "team": "Scot-San Patrignano"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Emilio Alzamora",
+        "team": "Scot-San Patrignano"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "Gran Premio Marlboro de Catalunya",
+      "class_label": "125cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1995-10-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1995-10-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-10-08",
+          "time": null,
+          "result": {
+            "winner": "Haruchika Aoki",
+            "team": "Blumex Rheos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Haruchika Aoki",
+        "team": "Blumex Rheos Racing"
+      },
+      "sprint_result": null
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+# 1979 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Venezuelan Grand Prix | San Carlos | San Carlos | Country: VE | Official: Venezuelan Grand Prix | Class: 125cc
+1979-03-16 TBD | Practice
+1979-03-17 TBD | Qualifying
+1979-03-18 TBD | Race | Winner: Angel Nieto | Team: Minarelli
+
+Round 2 | Austrian Grand Prix | Salzburgring | Koppl | Country: AT | Official: Austrian Grand Prix | Class: 125cc
+1979-04-27 TBD | Practice
+1979-04-28 TBD | Qualifying
+1979-04-29 TBD | Race | Winner: Angel Nieto | Team: Minarelli
+
+Round 3 | German Grand Prix | Hockenheimring | Hockenheim | Country: DE | Official: German Grand Prix | Class: 125cc
+1979-05-04 TBD | Practice
+1979-05-05 TBD | Qualifying
+1979-05-06 TBD | Race | Winner: Angel Nieto | Team: Minarelli
+
+Round 4 | Nations Grand Prix | Imola | Imola | Country: IT | Official: Nations Grand Prix | Class: 125cc
+1979-05-11 TBD | Practice
+1979-05-12 TBD | Qualifying
+1979-05-13 TBD | Race | Winner: Angel Nieto | Team: Minarelli
+
+Round 5 | Spanish Grand Prix | Circuito Permanente del Jarama | San Sebastián de los Reyes | Country: ES | Official: Spanish Grand Prix | Class: 125cc
+1979-05-18 TBD | Practice
+1979-05-19 TBD | Qualifying
+1979-05-20 TBD | Race | Winner: Angel Nieto | Team: Minarelli
+
+Round 6 | Yugoslavian Grand Prix | Automotodrom Rijeka | Rijeka | Country: YU | Official: Yugoslavian Grand Prix | Class: 125cc
+1979-06-08 TBD | Practice
+1979-06-09 TBD | Qualifying
+1979-06-10 TBD | Race | Winner: Angel Nieto | Team: Minarelli
+
+Round 7 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Dutch TT | Class: 125cc
+1979-06-21 TBD | Practice
+1979-06-22 TBD | Qualifying
+1979-06-23 TBD | Race | Winner: Angel Nieto | Team: Minarelli
+
+Round 8 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Spa | Country: BE | Official: Belgian Grand Prix | Class: 125cc
+1979-06-29 TBD | Practice
+1979-06-30 TBD | Qualifying
+1979-07-01 TBD | Race | Winner: Barry Smith | Team: 
+
+Round 9 | Swedish Grand Prix | Karlskoga | Karlskoga | Country: SE | Official: Swedish Grand Prix | Class: 125cc
+1979-07-20 TBD | Practice
+1979-07-21 TBD | Qualifying
+1979-07-22 TBD | Race | Winner: Pier Paolo Bianchi | Team: Minarelli
+
+Round 10 | Finnish Grand Prix | Imatra Circuit | Imatra | Country: FI | Official: Finnish Grand Prix | Class: 125cc
+1979-07-27 TBD | Practice
+1979-07-28 TBD | Qualifying
+1979-07-29 TBD | Race | Winner: Ricardo Tormo | Team: Bultaco
+
+Round 11 | British Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: British Grand Prix | Class: 125cc
+1979-08-10 TBD | Practice
+1979-08-11 TBD | Qualifying
+1979-08-12 TBD | Race | Winner: Angel Nieto | Team: Minarelli
+
+Round 12 | Czechoslovak Grand Prix | Brno Circuit | Brno | Country: CS | Official: Czechoslovak Grand Prix | Class: 125cc
+1979-08-17 TBD | Practice
+1979-08-18 TBD | Qualifying
+1979-08-19 TBD | Race | Winner: Guy Bertin | Team: Motobécane
+
+Round 13 | French Grand Prix | Le Mans Bugatti | Le Mans | Country: FR | Official: French Grand Prix | Class: 125cc
+1979-08-31 TBD | Practice
+1979-09-01 TBD | Qualifying
+1979-09-02 TBD | Race | Winner: Guy Bertin | Team: Motobécane

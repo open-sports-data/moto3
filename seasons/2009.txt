@@ -1,0 +1,84 @@
+# 2009 125cc World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Qatar Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Commercialbank Grand Prix of Qatar | Class: 125cc
+2009-04-11 TBD | Practice
+2009-04-12 TBD | Qualifying
+2009-04-13 TBD | Race | Winner: Andrea Iannone | Team: Ongetta Team I.S.P.A.
+
+Round 2 | Japanese Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Polini Grand Prix of Japan | Class: 125cc
+2009-04-24 TBD | Practice
+2009-04-25 TBD | Qualifying
+2009-04-26 TBD | Race | Winner: Andrea Iannone | Team: Ongetta Team I.S.P.A.
+
+Round 3 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio bwin.com de España | Class: 125cc
+2009-05-01 TBD | Practice
+2009-05-02 TBD | Qualifying
+2009-05-03 TBD | Race | Winner: Bradley Smith | Team: Bancaja Aspar Team 125cc
+
+Round 4 | French Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Grand Prix de France | Class: 125cc
+2009-05-15 TBD | Practice
+2009-05-16 TBD | Qualifying
+2009-05-17 TBD | Race | Winner: Julián Simón | Team: Bancaja Aspar Team 125cc
+
+Round 5 | Italian Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio d'Italia Alice | Class: 125cc
+2009-05-29 TBD | Practice
+2009-05-30 TBD | Qualifying
+2009-05-31 TBD | Race | Winner: Bradley Smith | Team: Bancaja Aspar Team 125cc
+
+Round 6 | Catalan Grand Prix | Circuit de Catalunya | Montmeló | Country: ES | Official: Gran Premi Cinzano de Catalunya | Class: 125cc
+2009-06-12 TBD | Practice
+2009-06-13 TBD | Qualifying
+2009-06-14 TBD | Race | Winner: Andrea Iannone | Team: Ongetta Team I.S.P.A.
+
+Round 7 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Alice TT Assen | Class: 125cc
+2009-06-25 TBD | Practice
+2009-06-26 TBD | Qualifying
+2009-06-27 TBD | Race | Winner: Sergio Gadea | Team: Bancaja Aspar Team 125cc
+
+Round 8 | German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: Alice Motorrad Grand Prix Deutschland | Class: 125cc
+2009-07-17 TBD | Practice
+2009-07-18 TBD | Qualifying
+2009-07-19 TBD | Race | Winner: Julián Simón | Team: Bancaja Aspar Team 125cc
+
+Round 9 | British Grand Prix | Donington Park | Castle Donington | Country: GB | Official: British Grand Prix | Class: 125cc
+2009-07-24 TBD | Practice
+2009-07-25 TBD | Qualifying
+2009-07-26 TBD | Race | Winner: Julián Simón | Team: Bancaja Aspar Team 125cc
+
+Round 10 | Czech Republic Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Cardion ab Grand Prix České republiky | Class: 125cc
+2009-08-14 TBD | Practice
+2009-08-15 TBD | Qualifying
+2009-08-16 TBD | Race | Winner: Nicolás Terol | Team: Jack&Jones Team
+
+Round 11 | Indianapolis Grand Prix | Indianapolis Motor Speedway | Speedway | Country: US | Official: Red Bull Indianapolis Grand Prix | Class: 125cc
+2009-08-28 TBD | Practice
+2009-08-29 TBD | Qualifying
+2009-08-30 TBD | Race | Winner: Pol Espargaró | Team: Derbi Racing Team
+
+Round 12 | San Marino and Rimini Riviera Grand Prix | Misano World Circuit | Misano Adriatico | Country: SM | Official: Gran Premio Cinzano di San Marino e Della Riviera di Rimini | Class: 125cc
+2009-09-04 TBD | Practice
+2009-09-05 TBD | Qualifying
+2009-09-06 TBD | Race | Winner: Julián Simón | Team: Bancaja Aspar Team 125cc
+
+Round 13 | Portuguese Grand Prix | Autódromo do Estoril | Alcabideche | Country: PT | Official: bwin.com Grande Prémio de Portugal | Class: 125cc
+2009-10-02 TBD | Practice
+2009-10-03 TBD | Qualifying
+2009-10-04 TBD | Race | Winner: Pol Espargaró | Team: Derbi Racing Team
+
+Round 14 | Australian Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: Iveco Australian Grand Prix | Class: 125cc
+2009-10-16 TBD | Practice
+2009-10-17 TBD | Qualifying
+2009-10-18 TBD | Race | Winner: Julián Simón | Team: Bancaja Aspar Team 125cc
+
+Round 15 | Malaysian Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Shell Advance Malaysian Motorcycle Grand Prix | Class: 125cc
+2009-10-23 TBD | Practice
+2009-10-24 TBD | Qualifying
+2009-10-25 TBD | Race | Winner: Julián Simón | Team: Bancaja Aspar Team 125cc
+
+Round 16 | Valencian Community Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: GP Generali de la Comunitat Valenciana | Class: 125cc
+2009-11-06 TBD | Practice
+2009-11-07 TBD | Qualifying
+2009-11-08 TBD | Race | Winner: Julián Simón | Team: Bancaja Aspar Team 125cc

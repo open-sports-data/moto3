@@ -1,0 +1,723 @@
+{
+  "season": 1967,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1967_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1967-04-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Yoshimi Katayama",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Stuart Graham",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Francesco Villa",
+              "team": "Montesa"
+            },
+            {
+              "pos": 6,
+              "driver": "José Medrano",
+              "team": "Bultaco"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "West German Grand Prix",
+      "date": "1967-05-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Yoshimi Katayama",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Hans-Georg Anscheidt",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "László Szabó",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Walter Villa",
+              "team": "Montesa"
+            },
+            {
+              "pos": 5,
+              "driver": "José Maria Busquets",
+              "team": "Montesa"
+            },
+            {
+              "pos": 6,
+              "driver": "Herbert Mann",
+              "team": "MZ"
+            },
+            {
+              "pos": "NC",
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "French Grand Prix",
+      "date": "1967-05-21",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Yoshimi Katayama",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Stuart Graham",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Dave Simmonds",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 6,
+              "driver": "Jean-Louis Vergnais",
+              "team": "Bultaco"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Isle of Man TT",
+      "date": "1967-06-16",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Stuart Graham",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Akiyasu Motohashi",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Dave Simmonds",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 5,
+              "driver": "Kel Carruthers",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Jim Curry",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Dutch TT",
+      "date": "1967-06-24",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Stuart Graham",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Yoshimi Katayama",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Cees van Dongen",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Rex Avery",
+              "team": "EMC"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "East German Grand Prix",
+      "date": "1967-07-16",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Stuart Graham",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Klaus Enderlein",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Thomas Heuschkel",
+              "team": "MZ"
+            },
+            {
+              "pos": 6,
+              "driver": "László Szabó",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Czechoslovak Grand Prix",
+      "date": "1967-07-23",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Stuart Graham",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "László Szabó",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Thomas Heuschkel",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Walter Scheimann",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Jim Curry",
+              "team": "Honda"
+            },
+            {
+              "pos": "NC",
+              "driver": "Yoshimi Katayama",
+              "team": "Suzuki"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Finnish Grand Prix",
+      "date": "1967-08-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Stuart Graham",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 2,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Dave Simmonds",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 4,
+              "driver": "Jürgen Lenk",
+              "team": "MZ"
+            },
+            {
+              "pos": 5,
+              "driver": "Kel Carruthers",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Hartmut Bischoff",
+              "team": "MZ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Ulster Grand Prix",
+      "date": "1967-08-19",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Phil Read",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Stuart Graham",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 4,
+              "driver": "Kel Carruthers",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Kevin Cass",
+              "team": "Bultaco"
+            },
+            {
+              "pos": 6,
+              "driver": "Ginger Molloy",
+              "team": "Bultaco"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1967-09-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Hans-Georg Anscheidt",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "László Szabó",
+              "team": "MZ"
+            },
+            {
+              "pos": 4,
+              "driver": "Walter Scheimann",
+              "team": "Honda"
+            },
+            {
+              "pos": 5,
+              "driver": "Giovanni Burlando",
+              "team": "Honda"
+            },
+            {
+              "pos": 6,
+              "driver": "Jim Curry",
+              "team": "Honda"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Canadian Grand Prix",
+      "date": "1967-09-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Tim Coopey",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Robert Lusk",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Jean-Guy Duval",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 5,
+              "driver": "Ralph Swegan",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 6,
+              "driver": "Robert Messina",
+              "team": "Yamaha"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "1967-10-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bill Ivy",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Stuart Graham",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 3,
+              "driver": "Hideo Kanaya",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 4,
+              "driver": "Isao Morishita",
+              "team": "Suzuki"
+            },
+            {
+              "pos": 5,
+              "driver": "Yasuho Shigeno",
+              "team": "Bridgestone"
+            },
+            {
+              "pos": 6,
+              "driver": "Barry Smith",
+              "team": "Bultaco"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Bill Ivy",
+              "team": "Yamaha",
+              "points": 56
+            },
+            {
+              "pos": 2,
+              "driver": "Phil Read",
+              "team": "Yamaha",
+              "points": 40
+            },
+            {
+              "pos": 3,
+              "driver": "Stuart Graham",
+              "team": "Suzuki",
+              "points": 38
+            },
+            {
+              "pos": 4,
+              "driver": "Yoshimi Katayama",
+              "team": "Suzuki",
+              "points": 19
+            },
+            {
+              "pos": 5,
+              "driver": "László Szabó",
+              "team": "MZ",
+              "points": 13
+            },
+            {
+              "pos": 6,
+              "driver": "Hans-Georg Anscheidt",
+              "team": "Suzuki",
+              "points": 12
+            },
+            {
+              "pos": 7,
+              "driver": "Dave Simmonds",
+              "team": "Kawasaki",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Kel Carruthers",
+              "team": "Honda",
+              "points": 7
+            },
+            {
+              "pos": 9,
+              "driver": "Tim Coopey",
+              "team": "Yamaha",
+              "points": 6
+            },
+            {
+              "pos": 10,
+              "driver": "Thomas Heuschkel",
+              "team": "MZ",
+              "points": 5
+            },
+            {
+              "pos": 10,
+              "driver": "Walter Scheimann",
+              "team": "Honda",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Akiyasu Motohashi",
+              "team": "Yamaha",
+              "points": 4
+            },
+            {
+              "pos": 12,
+              "driver": "Robert Lusk",
+              "team": "Yamaha",
+              "points": 4
+            },
+            {
+              "pos": 12,
+              "driver": "Hideo Kanaya",
+              "team": "Kawasaki",
+              "points": 4
+            },
+            {
+              "pos": 15,
+              "driver": "Walter Villa",
+              "team": "Montesa",
+              "points": 3
+            },
+            {
+              "pos": 15,
+              "driver": "Klaus Enderlein",
+              "team": "MZ",
+              "points": 3
+            },
+            {
+              "pos": 15,
+              "driver": "Jürgen Lenk",
+              "team": "MZ",
+              "points": 3
+            },
+            {
+              "pos": 15,
+              "driver": "Jean-Guy Duval",
+              "team": "Yamaha",
+              "points": 3
+            },
+            {
+              "pos": 15,
+              "driver": "Isao Morishita",
+              "team": "Suzuki",
+              "points": 3
+            },
+            {
+              "pos": 20,
+              "driver": "Jim Curry",
+              "team": "Honda",
+              "points": 3
+            },
+            {
+              "pos": 21,
+              "driver": "Francesco Villa",
+              "team": "Montesa",
+              "points": 2
+            },
+            {
+              "pos": 21,
+              "driver": "José Maria Busquets",
+              "team": "Montesa",
+              "points": 2
+            },
+            {
+              "pos": 21,
+              "driver": "Cees van Dongen",
+              "team": "Honda",
+              "points": 2
+            },
+            {
+              "pos": 21,
+              "driver": "Kevin Cass",
+              "team": "Bultaco",
+              "points": 2
+            },
+            {
+              "pos": 21,
+              "driver": "Giovanni Burlando",
+              "team": "Honda",
+              "points": 2
+            },
+            {
+              "pos": 21,
+              "driver": "Ralph Swegan",
+              "team": "Yamaha",
+              "points": 2
+            },
+            {
+              "pos": 21,
+              "driver": "Yasuho Shigeno",
+              "team": "Bridgestone",
+              "points": 2
+            },
+            {
+              "pos": 28,
+              "driver": "José Medrano",
+              "team": "Bultaco",
+              "points": 1
+            },
+            {
+              "pos": 28,
+              "driver": "Herbert Mann",
+              "team": "MZ",
+              "points": 1
+            },
+            {
+              "pos": 28,
+              "driver": "Jean-Louis Vergnais",
+              "team": "Bultaco",
+              "points": 1
+            },
+            {
+              "pos": 28,
+              "driver": "Rex Avery",
+              "team": "EMC",
+              "points": 1
+            },
+            {
+              "pos": 28,
+              "driver": "Hartmut Bischoff",
+              "team": "MZ",
+              "points": 1
+            },
+            {
+              "pos": 28,
+              "driver": "Ginger Molloy",
+              "team": "Bultaco",
+              "points": 1
+            },
+            {
+              "pos": 28,
+              "driver": "Robert Messina",
+              "team": "Yamaha",
+              "points": 1
+            },
+            {
+              "pos": 28,
+              "driver": "Barry Smith",
+              "team": "Bultaco",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

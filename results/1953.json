@@ -1,0 +1,394 @@
+{
+  "season": 1953,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1953_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Isle of Man TT",
+      "date": "1953-06-12",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Leslie Graham",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Werner Haas",
+              "team": "NSU"
+            },
+            {
+              "pos": 3,
+              "driver": "Cecil Sandford",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Angelo Copeta",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Arnold Jones",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Bill Webster",
+              "team": "MV Agusta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Dutch TT",
+      "date": "1953-06-27",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Werner Haas",
+              "team": "NSU"
+            },
+            {
+              "pos": 2,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Cecil Sandford",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Luigi Zinzani",
+              "team": "Morini"
+            },
+            {
+              "pos": 5,
+              "driver": "Drikus Veer",
+              "team": "Morini"
+            },
+            {
+              "pos": 6,
+              "driver": "Lo Simons",
+              "team": "MV Agusta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "German Grand Prix",
+      "date": "1953-07-19",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Werner Haas",
+              "team": "NSU"
+            },
+            {
+              "pos": 3,
+              "driver": "Otto Daiker",
+              "team": "NSU"
+            },
+            {
+              "pos": 3,
+              "driver": "Reg Armstrong",
+              "team": "NSU"
+            },
+            {
+              "pos": 4,
+              "driver": "Angelo Copeta",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Walter Reichert",
+              "team": "NSU"
+            },
+            {
+              "pos": 6,
+              "driver": "Karl Lottes",
+              "team": "MV Agusta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Ulster Grand Prix",
+      "date": "1953-08-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Werner Haas",
+              "team": "NSU"
+            },
+            {
+              "pos": 2,
+              "driver": "Cecil Sandford",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Otto Daiker",
+              "team": "NSU"
+            },
+            {
+              "pos": 5,
+              "driver": "Tito Forconi",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Fron Purslow",
+              "team": "MV Agusta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1953-09-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Werner Haas",
+              "team": "NSU"
+            },
+            {
+              "pos": 2,
+              "driver": "Emilio Mendogni",
+              "team": "Morini"
+            },
+            {
+              "pos": 3,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Angelo Copeta",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Wolfgang Brandt",
+              "team": "NSU"
+            },
+            {
+              "pos": 6,
+              "driver": "Paolo Campanelli",
+              "team": "MV Agusta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1953-10-04",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Angelo Copeta",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Cecil Sandford",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Rupert Hollaus",
+              "team": "NSU"
+            },
+            {
+              "pos": 4,
+              "driver": "Wolfgang Brandt",
+              "team": "NSU"
+            },
+            {
+              "pos": 5,
+              "driver": "Marcelo Cama",
+              "team": "Montesa"
+            },
+            {
+              "pos": 6,
+              "driver": "Georg Braun",
+              "team": "Mondial"
+            },
+            {
+              "pos": "NC",
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Werner Haas",
+              "team": "NSU",
+              "points": 30
+            },
+            {
+              "pos": 2,
+              "driver": "Cecil Sandford",
+              "team": "MV Agusta",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Carlo Ubbiali",
+              "team": "MV Agusta",
+              "points": 18
+            },
+            {
+              "pos": 4,
+              "driver": "Angelo Copeta",
+              "team": "MV Agusta",
+              "points": 17
+            },
+            {
+              "pos": 5,
+              "driver": "Leslie Graham",
+              "team": "MV Agusta",
+              "points": 8
+            },
+            {
+              "pos": 6,
+              "driver": "Otto Daiker",
+              "team": "NSU",
+              "points": 7
+            },
+            {
+              "pos": 7,
+              "driver": "Emilio Mendogni",
+              "team": "Morini",
+              "points": 6
+            },
+            {
+              "pos": 8,
+              "driver": "Wolfgang Brandt",
+              "team": "NSU",
+              "points": 5
+            },
+            {
+              "pos": 9,
+              "driver": "Reg Armstrong",
+              "team": "NSU",
+              "points": 4
+            },
+            {
+              "pos": 9,
+              "driver": "Rupert Hollaus",
+              "team": "NSU",
+              "points": 4
+            },
+            {
+              "pos": 11,
+              "driver": "Luigi Zinzani",
+              "team": "Morini",
+              "points": 3
+            },
+            {
+              "pos": 12,
+              "driver": "Arnold Jones",
+              "team": "MV Agusta",
+              "points": 2
+            },
+            {
+              "pos": 12,
+              "driver": "Drikus Veer",
+              "team": "Morini",
+              "points": 2
+            },
+            {
+              "pos": 12,
+              "driver": "Walter Reichert",
+              "team": "NSU",
+              "points": 2
+            },
+            {
+              "pos": 12,
+              "driver": "Tito Forconi",
+              "team": "MV Agusta",
+              "points": 2
+            },
+            {
+              "pos": 12,
+              "driver": "Marcelo Cama",
+              "team": "Montesa",
+              "points": 2
+            },
+            {
+              "pos": 17,
+              "driver": "Bill Webster",
+              "team": "MV Agusta",
+              "points": 1
+            },
+            {
+              "pos": 17,
+              "driver": "Lo Simons",
+              "team": "MV Agusta",
+              "points": 1
+            },
+            {
+              "pos": 17,
+              "driver": "Karl Lottes",
+              "team": "MV Agusta",
+              "points": 1
+            },
+            {
+              "pos": 17,
+              "driver": "Fron Purslow",
+              "team": "MV Agusta",
+              "points": 1
+            },
+            {
+              "pos": 17,
+              "driver": "Paolo Campanelli",
+              "team": "MV Agusta",
+              "points": 1
+            },
+            {
+              "pos": 17,
+              "driver": "Georg Braun",
+              "team": "Mondial",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

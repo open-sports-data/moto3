@@ -1,0 +1,344 @@
+{
+  "season": 1952,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1952_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Isle of Man TT",
+      "date": "1952-06-13",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Cecil Sandford",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Carlo Ubbiali",
+              "team": "Mondial"
+            },
+            {
+              "pos": 3,
+              "driver": "Len Parry",
+              "team": "Mondial"
+            },
+            {
+              "pos": 4,
+              "driver": "Cromie McCandless",
+              "team": "Mondial"
+            },
+            {
+              "pos": 5,
+              "driver": "Angelo Copeta",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Frank Burman",
+              "team": "EMC-Puch"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Dutch TT",
+      "date": "1952-06-28",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Cecil Sandford",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Carlo Ubbiali",
+              "team": "Mondial"
+            },
+            {
+              "pos": 3,
+              "driver": "Luigi Zinzani",
+              "team": "Morini"
+            },
+            {
+              "pos": 4,
+              "driver": "Guido Sala",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Angelo Copeta",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Lo Simons",
+              "team": "Mondial"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "German Grand Prix",
+      "date": "1952-07-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Werner Haas",
+              "team": "NSU"
+            },
+            {
+              "pos": 2,
+              "driver": "Carlo Ubbiali",
+              "team": "Mondial"
+            },
+            {
+              "pos": 3,
+              "driver": "Cecil Sandford",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Angelo Copeta",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 5,
+              "driver": "Hubert Luttenberger",
+              "team": "NSU"
+            },
+            {
+              "pos": 6,
+              "driver": "Luigi Zinzani",
+              "team": "Morini"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Ulster Grand Prix",
+      "date": "1952-08-16",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Cecil Sandford",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 2,
+              "driver": "Bill Lomas",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Charlie Salt",
+              "team": "MV Agusta"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1952-09-14",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Emilio Mendogni",
+              "team": "Morini"
+            },
+            {
+              "pos": 2,
+              "driver": "Carlo Ubbiali",
+              "team": "Mondial"
+            },
+            {
+              "pos": 3,
+              "driver": "Leslie Graham",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Luigi Zinzani",
+              "team": "Morini"
+            },
+            {
+              "pos": 5,
+              "driver": "Guido Sala",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 6,
+              "driver": "Hubert Luttenberger",
+              "team": "NSU"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1952-10-05",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Emilio Mendogni",
+              "team": "Morini"
+            },
+            {
+              "pos": 2,
+              "driver": "Leslie Graham",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 3,
+              "driver": "Cecil Sandford",
+              "team": "MV Agusta"
+            },
+            {
+              "pos": 4,
+              "driver": "Romolo Ferri",
+              "team": "Morini"
+            },
+            {
+              "pos": 5,
+              "driver": "Hermann Paul Müller",
+              "team": "Mondial"
+            },
+            {
+              "pos": 6,
+              "driver": "Luigi Zinzani",
+              "team": "Morini"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Cecil Sandford",
+              "team": "MV Agusta",
+              "points": 28
+            },
+            {
+              "pos": 2,
+              "driver": "Carlo Ubbiali",
+              "team": "Mondial",
+              "points": 24
+            },
+            {
+              "pos": 3,
+              "driver": "Emilio Mendogni",
+              "team": "Morini",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Leslie Graham",
+              "team": "MV Agusta",
+              "points": 10
+            },
+            {
+              "pos": 5,
+              "driver": "Luigi Zinzani",
+              "team": "Morini",
+              "points": 9
+            },
+            {
+              "pos": 6,
+              "driver": "Werner Haas",
+              "team": "NSU",
+              "points": 8
+            },
+            {
+              "pos": 7,
+              "driver": "Angelo Copeta",
+              "team": "MV Agusta",
+              "points": 7
+            },
+            {
+              "pos": 8,
+              "driver": "Bill Lomas",
+              "team": "MV Agusta",
+              "points": 6
+            },
+            {
+              "pos": 9,
+              "driver": "Guido Sala",
+              "team": "MV Agusta",
+              "points": 5
+            },
+            {
+              "pos": 10,
+              "driver": "Len Parry",
+              "team": "Mondial",
+              "points": 4
+            },
+            {
+              "pos": 10,
+              "driver": "Charlie Salt",
+              "team": "MV Agusta",
+              "points": 4
+            },
+            {
+              "pos": 12,
+              "driver": "Cromie McCandless",
+              "team": "Mondial",
+              "points": 3
+            },
+            {
+              "pos": 12,
+              "driver": "Romolo Ferri",
+              "team": "Morini",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Hubert Luttenberger",
+              "team": "NSU",
+              "points": 3
+            },
+            {
+              "pos": 15,
+              "driver": "Hermann Paul Müller",
+              "team": "Mondial",
+              "points": 2
+            },
+            {
+              "pos": 16,
+              "driver": "Frank Burman",
+              "team": "EMC-Puch",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Lo Simons",
+              "team": "Mondial",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
