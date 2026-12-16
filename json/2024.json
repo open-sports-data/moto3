@@ -1,0 +1,1127 @@
+{
+  "competition": "Moto3",
+  "season": 2024,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Qatar motorcycle Grand Prix",
+      "circuit": "Lusail International Circuit",
+      "location": "Lusail",
+      "country": "QA",
+      "official_name": "Qatar Airways Grand Prix of Qatar",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-03-08",
+          "time": "11:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-03-08",
+          "time": "15:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-03-09",
+          "time": "09:30"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-03-09",
+          "time": "13:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-03-09",
+          "time": "14:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-03-10",
+          "time": "14:00",
+          "result": {
+            "winner": "David Alonso",
+            "team": "CFMoto Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "David Alonso",
+        "team": "CFMoto Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Portuguese motorcycle Grand Prix",
+      "circuit": "Autódromo Internacional do Algarve",
+      "location": "Portimão",
+      "country": "PT",
+      "official_name": "Grande Prémio Tissot de Portugal",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-03-22",
+          "time": "09:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-03-22",
+          "time": "13:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-03-23",
+          "time": "08:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-03-23",
+          "time": "12:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-03-23",
+          "time": "13:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-03-24",
+          "time": "11:00",
+          "result": {
+            "winner": "Daniel Holgado",
+            "team": "Red Bull GasGas Tech3"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Daniel Holgado",
+        "team": "Red Bull GasGas Tech3"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Motorcycle Grand Prix of the Americas",
+      "circuit": "Circuit of the Americas",
+      "location": "Austin",
+      "country": "US",
+      "official_name": "Red Bull Grand Prix of the Americas",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-04-12",
+          "time": "14:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-04-12",
+          "time": "18:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-04-13",
+          "time": "13:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-04-13",
+          "time": "17:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-04-13",
+          "time": "18:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-04-14",
+          "time": "16:00",
+          "result": {
+            "winner": "David Alonso",
+            "team": "CFMoto Valresa Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "David Alonso",
+        "team": "CFMoto Valresa Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish motorcycle Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Gran Premio Estrella Galicia 0,0 de España",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-04-26",
+          "time": "07:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-04-26",
+          "time": "11:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-04-27",
+          "time": "06:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-04-27",
+          "time": "10:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-04-27",
+          "time": "11:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-04-28",
+          "time": "09:00",
+          "result": {
+            "winner": "Collin Veijer",
+            "team": "Liqui Moly Husqvarna Intact GP"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Collin Veijer",
+        "team": "Liqui Moly Husqvarna Intact GP"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "French motorcycle Grand Prix",
+      "circuit": "Bugatti Circuit",
+      "location": "Le Mans",
+      "country": "FR",
+      "official_name": "Michelin Grand Prix de France",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-05-10",
+          "time": "07:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-05-10",
+          "time": "11:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-05-11",
+          "time": "06:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-05-11",
+          "time": "10:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-05-11",
+          "time": "11:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-05-12",
+          "time": "09:00",
+          "result": {
+            "winner": "David Alonso",
+            "team": "CFMoto Gaviota Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "David Alonso",
+        "team": "CFMoto Gaviota Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Catalan motorcycle Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "Gran Premi Monster Energy de Catalunya",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-05-24",
+          "time": "07:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-05-24",
+          "time": "11:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-05-25",
+          "time": "06:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-05-25",
+          "time": "10:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-05-25",
+          "time": "11:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-05-26",
+          "time": "09:00",
+          "result": {
+            "winner": "David Alonso",
+            "team": "CFMoto Gaviota Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "David Alonso",
+        "team": "CFMoto Gaviota Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Italian motorcycle Grand Prix",
+      "circuit": "Mugello Circuit",
+      "location": "Scarperia",
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia Brembo",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-05-31",
+          "time": "07:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-05-31",
+          "time": "11:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-06-01",
+          "time": "06:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-06-01",
+          "time": "10:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-06-01",
+          "time": "11:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-06-02",
+          "time": "09:00",
+          "result": {
+            "winner": "David Alonso",
+            "team": "CFMoto Valresa Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "David Alonso",
+        "team": "CFMoto Valresa Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Motul TT Assen",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-06-28",
+          "time": "07:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-06-28",
+          "time": "11:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-06-29",
+          "time": "06:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-06-29",
+          "time": "10:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-06-29",
+          "time": "11:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-06-30",
+          "time": "09:00",
+          "result": {
+            "winner": "Iván Ortolá",
+            "team": "MT Helmets – MSi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Iván Ortolá",
+        "team": "MT Helmets – MSi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "German motorcycle Grand Prix",
+      "circuit": "Sachsenring",
+      "location": "Hohenstein-Ernstthal",
+      "country": "DE",
+      "official_name": "Liqui Moly Motorrad Grand Prix Deutschland",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-07-05",
+          "time": "07:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-07-05",
+          "time": "11:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-07-06",
+          "time": "06:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-07-06",
+          "time": "10:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-07-06",
+          "time": "11:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-07-07",
+          "time": "09:00",
+          "result": {
+            "winner": "David Alonso",
+            "team": "CFMoto Gaviota Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "David Alonso",
+        "team": "CFMoto Gaviota Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "British motorcycle Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "country": "GB",
+      "official_name": "Monster Energy British Grand Prix",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-08-02",
+          "time": "08:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-08-02",
+          "time": "12:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-08-03",
+          "time": "07:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-08-03",
+          "time": "11:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-08-03",
+          "time": "12:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-08-04",
+          "time": "10:15",
+          "result": {
+            "winner": "Iván Ortolá",
+            "team": "MT Helmets – MSi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Iván Ortolá",
+        "team": "MT Helmets – MSi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Austrian motorcycle Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "country": "AT",
+      "official_name": "Motorrad Grand Prix von Österreich",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-08-16",
+          "time": "07:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-08-16",
+          "time": "11:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-08-17",
+          "time": "06:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-08-17",
+          "time": "10:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-08-17",
+          "time": "11:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-08-18",
+          "time": "09:00",
+          "result": {
+            "winner": "David Alonso",
+            "team": "CFMoto Gaviota Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "David Alonso",
+        "team": "CFMoto Gaviota Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Aragon motorcycle Grand Prix",
+      "circuit": "MotorLand Aragón",
+      "location": "Alcañiz",
+      "country": "ES",
+      "official_name": "Gran Premio GoPro de Aragón",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-08-30",
+          "time": "07:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-08-30",
+          "time": "11:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-08-31",
+          "time": "06:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-08-31",
+          "time": "10:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-08-31",
+          "time": "11:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-09-01",
+          "time": "09:00",
+          "result": {
+            "winner": "José Antonio Rueda",
+            "team": "Red Bull KTM Ajo"
+          }
+        }
+      ],
+      "result": {
+        "winner": "José Antonio Rueda",
+        "team": "Red Bull KTM Ajo"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "San Marino and Rimini Riviera motorcycle Grand Prix",
+      "circuit": "Misano World Circuit",
+      "location": "Misano Adriatico",
+      "country": "IT",
+      "official_name": "Gran Premio Red Bull di San Marino e della Riviera di Rimini",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-09-06",
+          "time": "07:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-09-06",
+          "time": "11:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-09-07",
+          "time": "06:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-09-07",
+          "time": "10:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-09-07",
+          "time": "11:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-09-08",
+          "time": "09:00",
+          "result": {
+            "winner": "Ángel Piqueras",
+            "team": "Leopard Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ángel Piqueras",
+        "team": "Leopard Racing"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 14,
+      "grand_prix": "Emilia Romagna motorcycle Grand Prix",
+      "circuit": "Misano World Circuit",
+      "location": "Misano Adriatico",
+      "country": "IT",
+      "official_name": "Gran Premio Pramac dell'Emilia-Romagna",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-09-20",
+          "time": "07:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-09-20",
+          "time": "11:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-09-21",
+          "time": "06:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-09-21",
+          "time": "10:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-09-21",
+          "time": "11:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-09-22",
+          "time": "08:00",
+          "result": {
+            "winner": "David Alonso",
+            "team": "CFMoto Gaviota Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "David Alonso",
+        "team": "CFMoto Gaviota Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 15,
+      "grand_prix": "Indonesian motorcycle Grand Prix",
+      "circuit": "Mandalika International Street Circuit",
+      "location": "Mandalika",
+      "country": "ID",
+      "official_name": "Pertamina Grand Prix of Indonesia",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-09-27",
+          "time": "01:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-09-27",
+          "time": "05:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-09-28",
+          "time": "00:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-09-28",
+          "time": "04:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-09-28",
+          "time": "05:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-09-29",
+          "time": "04:00",
+          "result": {
+            "winner": "David Alonso",
+            "team": "CFMoto Gaviota Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "David Alonso",
+        "team": "CFMoto Gaviota Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 16,
+      "grand_prix": "Japanese motorcycle Grand Prix",
+      "circuit": "Twin Ring Motegi",
+      "location": "Motegi",
+      "country": "JP",
+      "official_name": "Motul Grand Prix of Japan",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-10-04",
+          "time": "00:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-10-04",
+          "time": "04:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-10-04",
+          "time": "23:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-10-05",
+          "time": "03:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-10-05",
+          "time": "04:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-10-06",
+          "time": "02:00",
+          "result": {
+            "winner": "David Alonso",
+            "team": "CFMoto Gaviota Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "David Alonso",
+        "team": "CFMoto Gaviota Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 17,
+      "grand_prix": "Australian motorcycle Grand Prix",
+      "circuit": "Phillip Island Grand Prix Circuit",
+      "location": "Cowes",
+      "country": "AU",
+      "official_name": "Qatar Airways Australian Motorcycle Grand Prix",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-10-17",
+          "time": "21:45"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-10-18",
+          "time": "02:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-10-18",
+          "time": "21:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-10-19",
+          "time": "01:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-10-19",
+          "time": "02:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-10-20",
+          "time": "00:00",
+          "result": {
+            "winner": "David Alonso",
+            "team": "CFMoto Gaviota Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "David Alonso",
+        "team": "CFMoto Gaviota Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 18,
+      "grand_prix": "Thailand motorcycle Grand Prix",
+      "circuit": "Buriram International Circuit",
+      "location": "Buriram",
+      "country": "TH",
+      "official_name": "PT Grand Prix of Thailand",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-10-25",
+          "time": "02:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-10-25",
+          "time": "06:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-10-26",
+          "time": "01:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-10-26",
+          "time": "05:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-10-26",
+          "time": "06:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-10-27",
+          "time": "05:00",
+          "result": {
+            "winner": "David Alonso",
+            "team": "CFMoto Gaviota Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "David Alonso",
+        "team": "CFMoto Gaviota Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 19,
+      "grand_prix": "Malaysian motorcycle Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Sepang",
+      "country": "MY",
+      "official_name": "Petronas Grand Prix of Malaysia",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-11-01",
+          "time": "01:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-11-01",
+          "time": "05:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-11-02",
+          "time": "00:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-11-02",
+          "time": "04:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-11-02",
+          "time": "05:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-11-03",
+          "time": "04:00",
+          "result": {
+            "winner": "David Alonso",
+            "team": "CFMoto Gaviota Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "David Alonso",
+        "team": "CFMoto Gaviota Aspar Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 20,
+      "grand_prix": "Solidarity motorcycle Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "country": "ES",
+      "official_name": "Motul Solidarity Grand Prix of Barcelona",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP",
+          "display": "Free Practice",
+          "date": "2024-11-15",
+          "time": "08:00"
+        },
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2024-11-15",
+          "time": "12:15"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2024-11-16",
+          "time": "07:40"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2024-11-16",
+          "time": "11:50"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2024-11-16",
+          "time": "12:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2024-11-17",
+          "time": "10:00",
+          "result": {
+            "winner": "David Alonso",
+            "team": "CFMoto Valresa Aspar Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "David Alonso",
+        "team": "CFMoto Valresa Aspar Team"
+      },
+      "sprint_result": null
+    }
+  ]
+}

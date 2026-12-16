@@ -1,0 +1,1879 @@
+{
+  "season": 2024,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2024_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Qatar motorcycle Grand Prix",
+      "date": "2024-03-10",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Daniel Holgado",
+              "team": "Red Bull GasGas Tech3",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Taiyo Furusato",
+              "team": "Honda Team Asia",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Riccardo Rossi",
+              "team": "CIP Green Power",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Collin Veijer",
+              "team": "Liqui Moly Husqvarna Intact GP",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Stefano Nepa",
+              "team": "LevelUp – MTA",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Tatsuki Suzuki",
+              "team": "Liqui Moly Husqvarna Intact GP",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Joel Kelso",
+              "team": "Boé Motorsports",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Iván Ortolá",
+              "team": "MT Helmets – MSi",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Jacob Roulstone",
+              "team": "Red Bull GasGas Tech3",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Joel Esteban",
+              "team": "CFMoto Aspar Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Ángel Piqueras",
+              "team": "Leopard Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Scott Ogden",
+              "team": "MLav Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Nicola Carraro",
+              "team": "LevelUp – MTA",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Luca Lunetta",
+              "team": "Sic58 Squadra Corse",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "David Muñoz",
+              "team": "Boé Motorsports",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Noah Dettwiler",
+              "team": "CIP Green Power",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Joshua Whatley",
+              "team": "MLav Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Tatchakorn Buasri",
+              "team": "Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Vicente Pérez",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Adrián Fernández",
+              "team": "Leopard Racing",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Ryusei Yamanaka",
+              "team": "MT Helmets – MSi",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Filippo Farioli",
+              "team": "Sic58 Squadra Corse",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Matteo Bertelle",
+              "team": "Rivacold Snipers Team",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": "wd",
+              "driver": "David Almansa",
+              "team": "Rivacold Snipers Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Portuguese motorcycle Grand Prix",
+      "date": "2024-03-24",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Daniel Holgado",
+              "team": "Red Bull GASGAS Tech3",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Iván Ortolá",
+              "team": "MT Helmets - MSI",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "David Alonso",
+              "team": "CFMOTO Gaviota Aspar Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Joel Kelso",
+              "team": "BOE Motorsports",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Collin Veijer",
+              "team": "Liqui Moly Husqvarna Intact GP",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Stefano Nepa",
+              "team": "LEVELUP - MTA",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Joel Esteban",
+              "team": "CFMOTO Gaviota Aspar Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "David Muñoz",
+              "team": "BOE Motorsports",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Adrián Fernández",
+              "team": "Leopard Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Jacob Roulstone",
+              "team": "Red Bull GASGAS Tech3",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Tatsuki Suzuki",
+              "team": "Liqui Moly Husqvarna Intact GP",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Vicente Pérez",
+              "team": "Red Bull KTM Ajo",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Scott Ogden",
+              "team": "MLav Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Nicola Carraro",
+              "team": "LEVELUP - MTA",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Filippo Farioli",
+              "team": "SIC58 Squadra Corse",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Taiyo Furusato",
+              "team": "Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Joshua Whatley",
+              "team": "MLav Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Noah Dettwiler",
+              "team": "CIP Green Power",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Tatchakorn Buasri",
+              "team": "Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Hamad Al Sahouti",
+              "team": "Rivacold Snipers Team",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Luca Lunetta",
+              "team": "SIC58 Squadra Corse",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Riccardo Rossi",
+              "team": "CIP Green Power",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Ryusei Yamanaka",
+              "team": "MT Helmets - MSI",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Ángel Piqueras",
+              "team": "Leopard Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Motorcycle Grand Prix of the Americas",
+      "date": "2024-04-14",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "David Alonso",
+              "team": "CFMOTO Gaviota Aspar Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Daniel Holgado",
+              "team": "Red Bull GASGAS Tech3",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Ángel Piqueras",
+              "team": "Leopard Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Ryusei Yamanaka",
+              "team": "MT Helmets - MSI",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "David Muñoz",
+              "team": "BOE Motorsports",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Tatsuki Suzuki",
+              "team": "Liqui Moly Husqvarna Intact GP",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Joel Kelso",
+              "team": "BOE Motorsports",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jacob Roulstone",
+              "team": "Red Bull GASGAS Tech3",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Joel Esteban",
+              "team": "CFMOTO Valresa Aspar Team",
+              "points": 4
+            },
+            {
+              "pos": 10,
+              "driver": "Matteo Bertelle",
+              "team": "Rivacold Snipers Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Adrián Fernández",
+              "team": "Leopard Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Nicola Carraro",
+              "team": "LEVELUP - MTA",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Xabi Zurutuza",
+              "team": "Red Bull KTM Ajo",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Noah Dettwiler",
+              "team": "CIP Green Power",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Filippo Farioli",
+              "team": "SIC58 Squadra Corse",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Riccardo Rossi",
+              "team": "CIP Green Power",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Joshua Whatley",
+              "team": "MLav Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Stefano Nepa",
+              "team": "LEVELUP - MTA",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Luca Lunetta",
+              "team": "SIC58 Squadra Corse",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Collin Veijer",
+              "team": "Liqui Moly Husqvarna Intact GP",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Iván Ortolá",
+              "team": "MT Helmets - MSI",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Taiyo Furusato",
+              "team": "Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Scott Ogden",
+              "team": "MLav Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish motorcycle Grand Prix",
+      "date": "2024-04-28",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Collin Veijer",
+              "team": "Liqui Moly Husqvarna Intact GP",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "David Muñoz",
+              "team": "BOE Motorsports",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Iván Ortolá",
+              "team": "MT Helmets - MSI",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Ryusei Yamanaka",
+              "team": "MT Helmets - MSI",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Joel Kelso",
+              "team": "BOE Motorsports",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Adrián Fernández",
+              "team": "Leopard Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Daniel Holgado",
+              "team": "Red Bull GASGAS Tech3",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Nicola Carraro",
+              "team": "LEVELUP - MTA",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Stefano Nepa",
+              "team": "LEVELUP - MTA",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Ángel Piqueras",
+              "team": "Leopard Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "David Alonso",
+              "team": "CFMOTO Gaviota Aspar Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jacob Roulstone",
+              "team": "Red Bull GASGAS Tech3",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Filippo Farioli",
+              "team": "SIC58 Squadra Corse",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Matteo Bertelle",
+              "team": "Rivacold Snipers Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "David Almansa",
+              "team": "Rivacold Snipers Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Vicente Pérez",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Taiyo Furusato",
+              "team": "Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Riccardo Rossi",
+              "team": "CIP Green Power",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Scott Ogden",
+              "team": "MLav Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Luca Lunetta",
+              "team": "SIC58 Squadra Corse",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Noah Dettwiler",
+              "team": "CIP Green Power",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Xabi Zurutuza",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Joshua Whatley",
+              "team": "MLav Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Tatchakorn Buasri",
+              "team": "Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Tatsuki Suzuki",
+              "team": "Liqui Moly Husqvarna Intact GP",
+              "points": 0
+            },
+            {
+              "pos": "nc",
+              "driver": "Joel Esteban",
+              "team": "CFMOTO Valresa Aspar Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "French motorcycle Grand Prix",
+      "date": "2024-05-12",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "David Alonso",
+              "team": "CFMoto",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Daniel Holgado",
+              "team": "Gas Gas",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Collin Veijer",
+              "team": "Husqvarna",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Joel Esteban",
+              "team": "CFMoto",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Iván Ortolá",
+              "team": "KTM",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Adrián Fernández",
+              "team": "Honda",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Ryusei Yamanaka",
+              "team": "KTM",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "José Antonio Rueda",
+              "team": "KTM",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Tatsuki Suzuki",
+              "team": "Husqvarna",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Ángel Piqueras",
+              "team": "Honda",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Luca Lunetta",
+              "team": "Honda",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jacob Roulstone",
+              "team": "Gas Gas",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Joel Kelso",
+              "team": "KTM",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Taiyo Furusato",
+              "team": "Honda",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "David Almansa",
+              "team": "Honda",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Xabi Zurutuza",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Stefano Nepa",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Noah Dettwiler",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Nicola Carraro",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Tatchakorn Buasri",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Joshua Whatley",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "David Muñoz",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Matteo Bertelle",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Scott Ogden",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Riccardo Rossi",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Filippo Farioli",
+              "team": "Honda",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Catalan motorcycle Grand Prix",
+      "date": "2024-05-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "David Alonso",
+              "team": "CFMoto",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Iván Ortolá",
+              "team": "KTM",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "José Antonio Rueda",
+              "team": "KTM",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Collin Veijer",
+              "team": "Husqvarna",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "David Muñoz",
+              "team": "KTM",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Daniel Holgado",
+              "team": "Gas Gas",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Luca Lunetta",
+              "team": "Honda",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jacob Roulstone",
+              "team": "Gas Gas",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Filippo Farioli",
+              "team": "Honda",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Adrián Fernández",
+              "team": "Honda",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ryusei Yamanaka",
+              "team": "KTM",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Ángel Piqueras",
+              "team": "Honda",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Stefano Nepa",
+              "team": "KTM",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Joel Esteban",
+              "team": "CFMoto",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Tatsuki Suzuki",
+              "team": "Husqvarna",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Scott Ogden",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Matteo Bertelle",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Nicola Carraro",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Xabi Zurutuza",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Joshua Whatley",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Noah Dettwiler",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Tatchakorn Buasri",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Fadillah Arbi Aditama",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "David Almansa",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Joel Kelso",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Taiyo Furusato",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Riccardo Rossi",
+              "team": "KTM",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Italian motorcycle Grand Prix",
+      "date": "2024-06-02",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "David Alonso",
+              "team": "CFMoto",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Collin Veijer",
+              "team": "Husqvarna",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Ryusei Yamanaka",
+              "team": "KTM",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Taiyo Furusato",
+              "team": "Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "David Muñoz",
+              "team": "KTM",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Iván Ortolá",
+              "team": "KTM",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Luca Lunetta",
+              "team": "Honda",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Adrián Fernández",
+              "team": "Honda",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jacob Roulstone",
+              "team": "Gas Gas",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Matteo Bertelle",
+              "team": "Honda",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ángel Piqueras",
+              "team": "Honda",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Joel Kelso",
+              "team": "KTM",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Riccardo Rossi",
+              "team": "KTM",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Daniel Holgado",
+              "team": "Gas Gas",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "José Antonio Rueda",
+              "team": "KTM",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Nicola Carraro",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Scott Ogden",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Joel Esteban",
+              "team": "CFMoto",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Filippo Farioli",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Noah Dettwiler",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "David Almansa",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Tatchakorn Buasri",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Joshua Whatley",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Stefano Nepa",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Tatsuki Suzuki",
+              "team": "Husqvarna",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Xabi Zurutuza",
+              "team": "KTM",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Dutch TT",
+      "date": "2024-06-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Iván Ortolá",
+              "team": "KTM",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Collin Veijer",
+              "team": "Husqvarna",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "David Muñoz",
+              "team": "KTM",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "José Antonio Rueda",
+              "team": "KTM",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "David Alonso",
+              "team": "CFMoto",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Luca Lunetta",
+              "team": "Honda",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Adrián Fernández",
+              "team": "Honda",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ángel Piqueras",
+              "team": "Honda",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Stefano Nepa",
+              "team": "KTM",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Ryusei Yamanaka",
+              "team": "KTM",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Daniel Holgado",
+              "team": "Gas Gas",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Joel Kelso",
+              "team": "KTM",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Taiyo Furusato",
+              "team": "Honda",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jacob Roulstone",
+              "team": "Gas Gas",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Joel Esteban",
+              "team": "CFMoto",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Nicola Carraro",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Scott Ogden",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Riccardo Rossi",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Xabi Zurutuza",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Tatchakorn Buasri",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Matteo Bertelle",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Filippo Farioli",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Noah Dettwiler",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Joshua Whatley",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "David Almansa",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Tatsuki Suzuki",
+              "team": "Husqvarna",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "San Marino and Rimini Riviera motorcycle Grand Prix",
+      "date": "2024-09-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ángel Piqueras",
+              "team": "Leopard Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Daniel Holgado",
+              "team": "Red Bull GASGAS Tech3",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Iván Ortolá",
+              "team": "MT Helmets - MSi",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Taiyo Furusato",
+              "team": "Honda Team Asia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Collin Veijer",
+              "team": "Liqui Moly Husqvarna Intact GP",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Joel Kelso",
+              "team": "BOE Motorsports",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "David Alonso",
+              "team": "CFMoto Gaviota Aspar Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Tatsuki Suzuki",
+              "team": "Liqui Moly Husqvarna Intact GP",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Luca Lunetta",
+              "team": "SIC58 Squadra Corse",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Filippo Farioli",
+              "team": "SIC58 Squadra Corse",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "David Almansa",
+              "team": "Kopron Rivacold Snipers Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jacob Roulstone",
+              "team": "'''Red Bull GASGAS Tech3'''",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Adrián Fernández",
+              "team": "Leopard Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Stefano Nepa",
+              "team": "LevelUp - MTA",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Scott Ogden",
+              "team": "FleetSafe Honda - MLav Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Nicola Carraro",
+              "team": "LevelUp - MTA",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Ryusei Yamanaka",
+              "team": "MT Helmets - MSi",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Xabi Zurutuza",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jakob Rosenthaler",
+              "team": "Liqui Moly Husqvarna Intact GP",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Noah Dettwiler",
+              "team": "CIP Green Power",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Tatchakorn Buasri",
+              "team": "Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Joel Esteban",
+              "team": "CFMoto Gaviota Aspar Team",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Matteo Bertelle",
+              "team": "Kopron Rivacold Snipers Team",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Vicente Pérez",
+              "team": "FleetSafe Honda - MLav Racing",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "David Muñoz",
+              "team": "BOE Motorsports",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Riccardo Rossi",
+              "team": "CIP Green Power",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Indonesian motorcycle Grand Prix",
+      "date": "2024-09-29",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "David Alonso",
+              "team": "CFMoto",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Adrián Fernández",
+              "team": "Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "David Muñoz",
+              "team": "KTM",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Ángel Piqueras",
+              "team": "Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Luca Lunetta",
+              "team": "Honda",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Daniel Holgado",
+              "team": "Gas Gas",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Tatsuki Suzuki",
+              "team": "Husqvarna",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Joel Kelso",
+              "team": "KTM",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Iván Ortolá",
+              "team": "KTM",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Nicola Carraro",
+              "team": "KTM",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "José Antonio Rueda",
+              "team": "KTM",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Matteo Bertelle",
+              "team": "Honda",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Scott Ogden",
+              "team": "Honda",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Joel Esteban",
+              "team": "CFMoto",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Stefano Nepa",
+              "team": "KTM",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Jacob Roulstone",
+              "team": "Gas Gas",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Ryusei Yamanaka",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Noah Dettwiler",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Taiyo Furusato",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Collin Veijer",
+              "team": "Husqvarna",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Riccardo Rossi",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Xabi Zurutuza",
+              "team": "KTM",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Tatchakorn Buasri",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Fadillah Arbi Aditama",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Filippo Farioli",
+              "team": "Honda",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "David Almansa",
+              "team": "Honda",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 421
+            },
+            {
+              "pos": 2,
+              "driver": "Daniel Holgado",
+              "team": "Red Bull GasGas Tech3",
+              "points": 256
+            },
+            {
+              "pos": 3,
+              "driver": "Collin Veijer",
+              "team": "Liqui Moly Husqvarna Intact GP",
+              "points": 242
+            },
+            {
+              "pos": 4,
+              "driver": "Iván Ortolá",
+              "team": "MT Helmets – MSi",
+              "points": 224
+            },
+            {
+              "pos": 5,
+              "driver": "David Muñoz",
+              "team": "Boé Motorsports",
+              "points": 172
+            },
+            {
+              "pos": 6,
+              "driver": "Adrián Fernández",
+              "team": "Leopard Racing",
+              "points": 158
+            },
+            {
+              "pos": 7,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 157
+            },
+            {
+              "pos": 8,
+              "driver": "Ángel Piqueras",
+              "team": "Leopard Racing",
+              "points": 153
+            },
+            {
+              "pos": 9,
+              "driver": "Joel Kelso",
+              "team": "Boé Motorsports",
+              "points": 138
+            },
+            {
+              "pos": 10,
+              "driver": "Taiyo Furusato",
+              "team": "Honda Team Asia",
+              "points": 137
+            },
+            {
+              "pos": 11,
+              "driver": "Ryusei Yamanaka",
+              "team": "MT Helmets – MSi",
+              "points": 131
+            },
+            {
+              "pos": 12,
+              "driver": "Luca Lunetta",
+              "team": "Sic58 Squadra Corse",
+              "points": 112
+            },
+            {
+              "pos": 13,
+              "driver": "Stefano Nepa",
+              "team": "LevelUp – MTA",
+              "points": 93
+            },
+            {
+              "pos": 14,
+              "driver": "Tatsuki Suzuki",
+              "team": "Liqui Moly Husqvarna Intact GP",
+              "points": 91
+            },
+            {
+              "pos": 15,
+              "driver": "Jacob Roulstone",
+              "team": "Red Bull GasGas Tech3",
+              "points": 66
+            },
+            {
+              "pos": 16,
+              "driver": "Matteo Bertelle",
+              "team": "Rivacold Snipers Team",
+              "points": 57
+            },
+            {
+              "pos": 17,
+              "driver": "Joel Esteban",
+              "team": "CFMoto Aspar Team",
+              "points": 45
+            },
+            {
+              "pos": 18,
+              "driver": "Riccardo Rossi",
+              "team": "CIP Green Power",
+              "points": 33
+            },
+            {
+              "pos": 19,
+              "driver": "Filippo Farioli",
+              "team": "Sic58 Squadra Corse",
+              "points": 32
+            },
+            {
+              "pos": 20,
+              "driver": "Scott Ogden",
+              "team": "MLav Racing",
+              "points": 23
+            },
+            {
+              "pos": 21,
+              "driver": "Nicola Carraro",
+              "team": "LevelUp – MTA",
+              "points": 22
+            },
+            {
+              "pos": 22,
+              "driver": "David Almansa",
+              "team": "Rivacold Snipers Team",
+              "points": 18
+            },
+            {
+              "pos": 23,
+              "driver": "Xabi Zurutuza",
+              "team": "Red Bull KTM Ajo",
+              "points": 13
+            },
+            {
+              "pos": 24,
+              "driver": "Vicente Pérez",
+              "team": "Red Bull KTM Ajo",
+              "points": 3
+            },
+            {
+              "pos": 25,
+              "driver": "Noah Dettwiler",
+              "team": "CIP Green Power",
+              "points": 2
+            },
+            {
+              "pos": 26,
+              "driver": "Tatchakorn Buasri",
+              "team": "Honda Team Asia",
+              "points": 1
+            },
+            {
+              "pos": 27,
+              "driver": "Eddie O'Shea",
+              "team": "MLav Racing",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Joshua Whatley",
+              "team": "MLav Racing",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Jakob Rosenthaler",
+              "team": "Liqui Moly Husqvarna Intact GP",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Álvaro Carpe",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Rei Wakamatsu",
+              "team": "MLav Racing",
+              "points": 0
+            },
+            {
+              "pos": 32,
+              "driver": "Danial Shahril",
+              "team": "Sic58 Squadra Corse",
+              "points": 0
+            },
+            {
+              "pos": 33,
+              "driver": "Hamad Al Sahouti",
+              "team": "Rivacold Snipers Team",
+              "points": 0
+            },
+            {
+              "pos": 34,
+              "driver": "Fadillah Arbi Aditama",
+              "team": "Astra Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 35,
+              "driver": "Marcos Uriarte",
+              "team": "CFMoto Aspar Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

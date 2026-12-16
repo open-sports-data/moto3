@@ -1,0 +1,164 @@
+# 2023 Moto3 World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Portuguese motorcycle Grand Prix | Autódromo Internacional do Algarve | Portimão | Country: PT | Official: Grande Prémio Tissot de Portugal | Class: Moto3
+2023-03-24 09:00 UTC | Practice 1
+2023-03-24 13:15 UTC | Practice 2
+2023-03-25 08:40 UTC | Practice 3
+2023-03-25 12:50 UTC | Qualifying 1
+2023-03-25 13:15 UTC | Qualifying 2
+2023-03-26 10:00 UTC | Race | Winner: Daniel Holgado | Team: Red Bull KTM Tech3
+
+Round 2 | Argentine Republic motorcycle Grand Prix | Autódromo Termas de Río Hondo | Termas de Río Hondo | Country: AR | Official: Gran Premio Michelin de la República Argentina | Class: Moto3
+2023-03-31 12:00 UTC | Practice 1
+2023-03-31 16:15 UTC | Practice 2
+2023-04-01 11:40 UTC | Practice 3
+2023-04-01 15:50 UTC | Qualifying 1
+2023-04-01 16:15 UTC | Qualifying 2
+2023-04-02 14:00 UTC | Race | Winner: Tatsuki Suzuki | Team: Leopard Racing
+
+Round 3 | Motorcycle Grand Prix of the Americas | Circuit of the Americas | Austin | Country: US | Official: Red Bull Grand Prix of the Americas | Class: Moto3
+2023-04-14 14:00 UTC | Practice 1
+2023-04-14 18:15 UTC | Practice 2
+2023-04-15 13:40 UTC | Practice 3
+2023-04-15 17:50 UTC | Qualifying 1
+2023-04-15 18:15 UTC | Qualifying 2
+2023-04-16 16:00 UTC | Race | Winner: Iván Ortolá | Team: Angeluss MTA Team
+
+Round 4 | Spanish motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio MotoGP Guru by Gryfyn de España | Class: Moto3
+2023-04-28 07:00 UTC | Practice 1
+2023-04-28 11:15 UTC | Practice 2
+2023-04-29 06:40 UTC | Practice 3
+2023-04-29 10:50 UTC | Qualifying 1
+2023-04-29 11:15 UTC | Qualifying 2
+2023-04-30 10:00 UTC | Race | Winner: Iván Ortolá | Team: Angeluss MTA Team
+
+Round 5 | French motorcycle Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Shark Grand Prix de France | Class: Moto3
+2023-05-12 07:00 UTC | Practice 1
+2023-05-12 11:15 UTC | Practice 2
+2023-05-13 06:40 UTC | Practice 3
+2023-05-13 10:50 UTC | Qualifying 1
+2023-05-13 11:15 UTC | Qualifying 2
+2023-05-14 09:00 UTC | Race | Winner: Daniel Holgado | Team: Red Bull KTM Tech3
+
+Round 6 | Italian motorcycle Grand Prix | Mugello Circuit | Scarperia | Country: IT | Official: Gran Premio d'Italia Oakley | Class: Moto3
+2023-06-09 07:00 UTC | Practice 1
+2023-06-09 11:15 UTC | Practice 2
+2023-06-10 06:40 UTC | Practice 3
+2023-06-10 10:50 UTC | Qualifying 1
+2023-06-10 11:15 UTC | Qualifying 2
+2023-06-11 09:00 UTC | Race | Winner: Daniel Holgado | Team: Red Bull KTM Tech3
+
+Round 7 | German motorcycle Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: Liqui Moly Motorrad Grand Prix Deutschland | Class: Moto3
+2023-06-16 07:00 UTC | Practice 1
+2023-06-16 11:15 UTC | Practice 2
+2023-06-17 06:40 UTC | Practice 3
+2023-06-17 10:50 UTC | Qualifying 1
+2023-06-17 11:15 UTC | Qualifying 2
+2023-06-18 09:00 UTC | Race | Winner: Deniz Öncü | Team: Red Bull KTM Ajo
+
+Round 8 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Motul TT Assen | Class: Moto3
+2023-06-23 07:00 UTC | Practice 1
+2023-06-23 11:15 UTC | Practice 2
+2023-06-24 06:40 UTC | Practice 3
+2023-06-24 10:50 UTC | Qualifying 1
+2023-06-24 11:15 UTC | Qualifying 2
+2023-06-25 09:00 UTC | Race | Winner: Jaume Masià | Team: Leopard Racing
+
+Round 9 | British motorcycle Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: Monster Energy British Grand Prix | Class: Moto3
+2023-08-04 08:00 UTC | Practice 1
+2023-08-04 12:15 UTC | Practice 2
+2023-08-05 07:40 UTC | Practice 3
+2023-08-05 11:50 UTC | Qualifying 1
+2023-08-05 12:15 UTC | Qualifying 2
+2023-08-06 10:15 UTC | Race | Winner: David Alonso | Team: Gaviota GasGas Aspar M3
+
+Round 10 | Austrian motorcycle Grand Prix | Red Bull Ring | Spielberg | Country: AT | Official: CryptoData Motorrad Grand Prix von Österreich | Class: Moto3
+2023-08-18 07:00 UTC | Practice 1
+2023-08-18 11:15 UTC | Practice 2
+2023-08-19 06:40 UTC | Practice 3
+2023-08-19 10:50 UTC | Qualifying 1
+2023-08-19 11:15 UTC | Qualifying 2
+2023-08-20 09:00 UTC | Race | Winner: Deniz Öncü | Team: Red Bull KTM Ajo
+
+Round 11 | Catalan motorcycle Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Gran Premi Monster Energy de Catalunya | Class: Moto3
+2023-09-01 07:00 UTC | Practice 1
+2023-09-01 11:15 UTC | Practice 2
+2023-09-02 06:40 UTC | Practice 3
+2023-09-02 10:50 UTC | Qualifying 1
+2023-09-02 11:15 UTC | Qualifying 2
+2023-09-03 09:00 UTC | Race | Winner: David Alonso | Team: Gaviota GasGas Aspar Team
+
+Round 12 | San Marino and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio Red Bull di San Marino e della Riviera di Rimini | Class: Moto3
+2023-09-08 07:00 UTC | Practice 1
+2023-09-08 11:15 UTC | Practice 2
+2023-09-09 06:40 UTC | Practice 3
+2023-09-09 10:50 UTC | Qualifying 1
+2023-09-09 11:15 UTC | Qualifying 2
+2023-09-10 09:00 UTC | Race | Winner: David Alonso | Team: Gaviota GasGas Aspar Team
+
+Round 13 | Indian motorcycle Grand Prix | Buddh International Circuit | Greater Noida | Country: IN | Official: IndianOil Grand Prix of India | Class: Moto3
+2023-09-22 03:30 UTC | Practice 1
+2023-09-22 07:45 UTC | Practice 2
+2023-09-23 03:40 UTC | Practice 3
+2023-09-23 07:50 UTC | Qualifying 1
+2023-09-23 09:05 UTC | Qualifying 2
+2023-09-24 07:00 UTC | Race | Winner: Jaume Masià | Team: Leopard Racing
+
+Round 14 | Japanese motorcycle Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Motul Grand Prix of Japan | Class: Moto3
+2023-09-29 00:00 UTC | Practice 1
+2023-09-29 04:15 UTC | Practice 2
+2023-09-29 23:40 UTC | Practice 3
+2023-09-30 03:50 UTC | Qualifying 1
+2023-09-30 04:15 UTC | Qualifying 2
+2023-10-01 03:00 UTC | Race | Winner: Jaume Masià | Team: Leopard Racing
+
+Round 15 | Indonesian motorcycle Grand Prix | Mandalika International Street Circuit | Mandalika | Country: ID | Official: Pertamina Grand Prix of Indonesia | Class: Moto3
+2023-10-13 01:00 UTC | Practice 1
+2023-10-13 05:15 UTC | Practice 2
+2023-10-14 00:40 UTC | Practice 3
+2023-10-14 04:50 UTC | Qualifying 1
+2023-10-14 05:15 UTC | Qualifying 2
+2023-10-15 04:00 UTC | Race | Winner: Diogo Moreira | Team: MT Helmets – MSi
+
+Round 16 | Australian motorcycle Grand Prix | Phillip Island Grand Prix Circuit | Cowes | Country: AU | Official: MotoGP Guru by Gryfyn Australian Motorcycle Grand Prix | Class: Moto3
+2023-10-19 22:00 UTC | Practice 1
+2023-10-20 02:15 UTC | Practice 2
+2023-10-20 21:40 UTC | Practice 3
+2023-10-21 01:50 UTC | Qualifying 1
+2023-10-21 02:15 UTC | Qualifying 2
+2023-10-21 23:00 UTC | Race | Winner: Deniz Öncü | Team: Red Bull KTM Ajo
+
+Round 17 | Thailand motorcycle Grand Prix | Buriram International Circuit | Buriram | Country: TH | Official: OR Thailand Grand Prix | Class: Moto3
+2023-10-27 02:00 UTC | Practice 1
+2023-10-27 06:15 UTC | Practice 2
+2023-10-28 01:40 UTC | Practice 3
+2023-10-28 05:50 UTC | Qualifying 1
+2023-10-28 06:15 UTC | Qualifying 2
+2023-10-29 05:00 UTC | Race | Winner: David Alonso | Team: Gaviota GasGas Aspar Team
+
+Round 18 | Malaysian motorcycle Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Petronas Grand Prix of Malaysia | Class: Moto3
+2023-11-10 01:00 UTC | Practice 1
+2023-11-10 05:15 UTC | Practice 2
+2023-11-11 00:40 UTC | Practice 3
+2023-11-11 04:50 UTC | Qualifying 1
+2023-11-11 05:15 UTC | Qualifying 2
+2023-11-12 04:00 UTC | Race | Winner: Collin Veijer | Team: Liqui Moly Husqvarna Intact GP
+
+Round 19 | Qatar motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Qatar Airways Grand Prix of Qatar | Class: Moto3
+2023-11-17 11:00 UTC | Practice 1
+2023-11-17 15:15 UTC | Practice 2
+2023-11-18 10:30 UTC | Practice 3
+2023-11-18 14:50 UTC | Qualifying 1
+2023-11-18 15:15 UTC | Qualifying 2
+2023-11-19 14:00 UTC | Race | Winner: Jaume Masià | Team: Leopard Racing
+
+Round 20 | Valencian Community motorcycle Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Motul de la Comunitat Valenciana | Class: Moto3
+2023-11-24 08:00 UTC | Practice 1
+2023-11-24 12:15 UTC | Practice 2
+2023-11-25 07:40 UTC | Practice 3
+2023-11-25 11:50 UTC | Qualifying 1
+2023-11-25 12:15 UTC | Qualifying 2
+2023-11-26 10:00 UTC | Race | Winner: Ayumu Sasaki | Team: Liqui Moly Husqvarna Intact GP

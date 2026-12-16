@@ -1,0 +1,139 @@
+# 2020 Moto3 World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Qatar motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: QNB Grand Prix of Qatar | Class: Moto3
+2020-03-06 TBD | Free Practice 1
+2020-03-06 TBD | Free Practice 2
+2020-03-07 TBD | Free Practice 3
+2020-03-07 TBD | Qualifying 1
+2020-03-07 TBD | Qualifying 2
+2020-03-08 TBD | Warm Up
+2020-03-08 TBD | Race | Winner: Albert Arenas | Team: Aspar Team Gaviota
+
+Round 2 | Spanish motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio Red Bull de España | Class: Moto3
+2020-07-17 TBD | Free Practice 1
+2020-07-17 TBD | Free Practice 2
+2020-07-18 TBD | Free Practice 3
+2020-07-18 TBD | Qualifying 1
+2020-07-18 TBD | Qualifying 2
+2020-07-19 TBD | Warm Up
+2020-07-19 TBD | Race | Winner: Albert Arenas | Team: Gaviota Aspar Team Moto3
+
+Round 3 | Andalusian motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio Red Bull de Andalucía | Class: Moto3
+2020-07-24 TBD | Free Practice 1
+2020-07-24 TBD | Free Practice 2
+2020-07-25 TBD | Free Practice 3
+2020-07-25 TBD | Qualifying 1
+2020-07-25 TBD | Qualifying 2
+2020-07-26 TBD | Warm Up
+2020-07-26 TBD | Race | Winner: Tatsuki Suzuki | Team: Sic58 Squadra Corse
+
+Round 4 | Czech Republic motorcycle Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Monster Energy Grand Prix České republiky | Class: Moto3
+2020-08-07 TBD | Free Practice 1
+2020-08-07 TBD | Free Practice 2
+2020-08-08 TBD | Free Practice 3
+2020-08-08 TBD | Qualifying 1
+2020-08-08 TBD | Qualifying 2
+2020-08-09 TBD | Warm Up
+2020-08-09 TBD | Race | Winner: Dennis Foggia | Team: Leopard Racing
+
+Round 5 | Austrian motorcycle Grand Prix | Red Bull Ring | Spielberg | Country: AT | Official: myWorld Motorrad Grand Prix von Österreich | Class: Moto3
+2020-08-14 TBD | Free Practice 1
+2020-08-14 TBD | Free Practice 2
+2020-08-15 TBD | Free Practice 3
+2020-08-15 TBD | Qualifying 1
+2020-08-15 TBD | Qualifying 2
+2020-08-16 TBD | Warm Up
+2020-08-16 TBD | Race | Winner: Albert Arenas | Team: Valresa Aspar Team
+
+Round 6 | Styrian motorcycle Grand Prix | Red Bull Ring | Spielberg | Country: AT | Official: BMW M Grand Prix of Styria | Class: Moto3
+2020-08-21 TBD | Free Practice 1
+2020-08-21 TBD | Free Practice 2
+2020-08-22 TBD | Free Practice 3
+2020-08-22 TBD | Qualifying 1
+2020-08-22 TBD | Qualifying 2
+2020-08-23 TBD | Warm Up
+2020-08-23 TBD | Race | Winner: Celestino Vietti | Team: Sky Racing Team VR46
+
+Round 7 | San Marino and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio Lenovo di San Marino e della Riviera di Rimini | Class: Moto3
+2020-09-11 TBD | Free Practice 1
+2020-09-11 TBD | Free Practice 2
+2020-09-12 TBD | Free Practice 3
+2020-09-12 TBD | Qualifying 1
+2020-09-12 TBD | Qualifying 2
+2020-09-13 TBD | Warm Up
+2020-09-13 TBD | Race | Winner: John McPhee | Team: Petronas Sprinta Racing
+
+Round 8 | Emilia Romagna and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio Tissot dell'Emilia Romagna e della Riviera di Rimini | Class: Moto3
+2020-09-18 TBD | Free Practice 1
+2020-09-18 TBD | Free Practice 2
+2020-09-19 TBD | Free Practice 3
+2020-09-19 TBD | Qualifying 1
+2020-09-19 TBD | Qualifying 2
+2020-09-20 TBD | Warm Up
+2020-09-20 TBD | Race | Winner: Romano Fenati | Team: Sterilgarda Max Racing Team
+
+Round 9 | Catalan motorcycle Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Gran Premi Monster Energy de Catalunya | Class: Moto3
+2020-09-25 TBD | Free Practice 1
+2020-09-25 TBD | Free Practice 2
+2020-09-26 TBD | Free Practice 3
+2020-09-26 TBD | Qualifying 1
+2020-09-26 TBD | Qualifying 2
+2020-09-27 TBD | Warm Up
+2020-09-27 TBD | Race | Winner: Darryn Binder | Team: CIP Green Power
+
+Round 10 | French motorcycle Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Shark Helmets Grand Prix de France | Class: Moto3
+2020-10-09 TBD | Free Practice 1
+2020-10-09 TBD | Free Practice 2
+2020-10-10 TBD | Free Practice 3
+2020-10-10 TBD | Qualifying 1
+2020-10-10 TBD | Qualifying 2
+2020-10-11 TBD | Warm Up
+2020-10-11 TBD | Race | Winner: Celestino Vietti | Team: Sky Racing Team VR46
+
+Round 11 | Aragon motorcycle Grand Prix | MotorLand Aragón | Alcañiz | Country: ES | Official: Gran Premio Michelin de Aragón | Class: Moto3
+2020-10-16 TBD | Free Practice 1
+2020-10-16 TBD | Free Practice 2
+2020-10-17 TBD | Free Practice 3
+2020-10-17 TBD | Qualifying 1
+2020-10-17 TBD | Qualifying 2
+2020-10-18 TBD | Warm Up
+2020-10-18 TBD | Race | Winner: Jaume Masiá | Team: Leopard Racing
+
+Round 12 | Teruel motorcycle Grand Prix | MotorLand Aragón | Alcañiz | Country: ES | Official: Gran Premio Liqui Moly de Teruel | Class: Moto3
+2020-10-23 TBD | Free Practice 1
+2020-10-23 TBD | Free Practice 2
+2020-10-24 TBD | Free Practice 3
+2020-10-24 TBD | Qualifying 1
+2020-10-24 TBD | Qualifying 2
+2020-10-25 TBD | Warm Up
+2020-10-25 TBD | Race | Winner: Jaume Masiá | Team: Leopard Racing
+
+Round 13 | European motorcycle Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio de Europa | Class: Moto3
+2020-11-06 TBD | Free Practice 1
+2020-11-06 TBD | Free Practice 2
+2020-11-07 TBD | Free Practice 3
+2020-11-07 TBD | Qualifying 1
+2020-11-07 TBD | Qualifying 2
+2020-11-08 TBD | Warm Up
+2020-11-08 TBD | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
+
+Round 14 | Valencian Community motorcycle Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Motul de la Comunitat Valenciana | Class: Moto3
+2020-11-13 TBD | Free Practice 1
+2020-11-13 TBD | Free Practice 2
+2020-11-14 TBD | Free Practice 3
+2020-11-14 TBD | Qualifying 1
+2020-11-14 TBD | Qualifying 2
+2020-11-15 TBD | Warm Up
+2020-11-15 TBD | Race | Winner: Tony Arbolino | Team: Rivacold Snipers Team
+
+Round 15 | Portuguese motorcycle Grand Prix | Autódromo Internacional do Algarve | Portimão | Country: PT | Official: Grande Prémio MEO de Portugal | Class: Moto3
+2020-11-20 TBD | Free Practice 1
+2020-11-20 TBD | Free Practice 2
+2020-11-21 TBD | Free Practice 3
+2020-11-21 TBD | Qualifying 1
+2020-11-21 TBD | Qualifying 2
+2020-11-22 TBD | Warm Up
+2020-11-22 TBD | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
