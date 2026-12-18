@@ -622,6 +622,49 @@
     },
     {
       "round": 12,
+      "grand_prix": "British motorcycle Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "country": "GB",
+      "official_name": "GoPro British Grand Prix",
+      "class_label": "Moto3",
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2018-08-24",
+          "time": "08:00"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2018-08-24",
+          "time": "12:10"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2018-08-25",
+          "time": "08:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2018-08-25",
+          "time": "11:35"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2018-08-26",
+          "time": "12:00"
+        }
+      ],
+      "result": null,
+      "sprint_result": null
+    },
+    {
+      "round": 13,
       "grand_prix": "San Marino and Rimini Riviera motorcycle Grand Prix",
       "circuit": "Misano World Circuit",
       "location": "Misano Adriatico",
@@ -677,7 +720,7 @@
       "sprint_result": null
     },
     {
-      "round": 13,
+      "round": 14,
       "grand_prix": "Aragon motorcycle Grand Prix",
       "circuit": "MotorLand Aragón",
       "location": "Alcañiz",
@@ -733,7 +776,7 @@
       "sprint_result": null
     },
     {
-      "round": 14,
+      "round": 15,
       "grand_prix": "Thailand motorcycle Grand Prix",
       "circuit": "Buriram International Circuit",
       "location": "Buriram",
@@ -789,7 +832,7 @@
       "sprint_result": null
     },
     {
-      "round": 15,
+      "round": 16,
       "grand_prix": "Japanese motorcycle Grand Prix",
       "circuit": "Twin Ring Motegi",
       "location": "Motegi",
@@ -846,7 +889,7 @@
       "sprint_result": null
     },
     {
-      "round": 16,
+      "round": 17,
       "grand_prix": "Australian motorcycle Grand Prix",
       "circuit": "Phillip Island Grand Prix Circuit",
       "location": "Ventnor",
@@ -902,7 +945,7 @@
       "sprint_result": null
     },
     {
-      "round": 17,
+      "round": 18,
       "grand_prix": "Malaysian motorcycle Grand Prix",
       "circuit": "Sepang International Circuit",
       "location": "Sepang",
@@ -958,7 +1001,7 @@
       "sprint_result": null
     },
     {
-      "round": 18,
+      "round": 19,
       "grand_prix": "Valencian Community motorcycle Grand Prix",
       "circuit": "Circuit Ricardo Tormo",
       "location": "Cheste",
