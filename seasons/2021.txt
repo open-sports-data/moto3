@@ -4,163 +4,163 @@
 # Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
 
 Round 1 | Qatar motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Barwa Grand Prix of Qatar | Class: Moto3
-2021-03-26 TBD | Free Practice 1
-2021-03-26 TBD | Free Practice 2
-2021-03-27 TBD | Free Practice 3
-2021-03-27 TBD | Qualifying 1
-2021-03-27 TBD | Qualifying 2
-2021-03-28 TBD | Warm Up
-2021-03-28 TBD | Race | Winner: Jaume Masià | Team: Red Bull KTM Ajo
+2021-03-26 10:50 UTC | Free Practice 1
+2021-03-26 15:10 UTC | Free Practice 2
+2021-03-27 10:25 UTC | Free Practice 3
+2021-03-27 14:30 UTC | Qualifying 1
+2021-03-27 14:55 UTC | Qualifying 2
+2021-03-28 11:40 UTC | Warm Up
+2021-03-28 14:00 UTC | Race | Winner: Jaume Masià | Team: Red Bull KTM Ajo
 
 Round 2 | Doha motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Tissot Grand Prix of Doha | Class: Moto3
-2021-04-02 TBD | Free Practice 1
-2021-04-02 TBD | Free Practice 2
-2021-04-03 TBD | Free Practice 3
-2021-04-03 TBD | Qualifying 1
-2021-04-03 TBD | Qualifying 2
-2021-04-04 TBD | Warm Up
-2021-04-04 TBD | Race | Winner: Pedro Acosta | Team: Red Bull KTM Ajo
+2021-04-02 10:50 UTC | Free Practice 1
+2021-04-02 15:10 UTC | Free Practice 2
+2021-04-03 10:25 UTC | Free Practice 3
+2021-04-03 14:30 UTC | Qualifying 1
+2021-04-03 14:55 UTC | Qualifying 2
+2021-04-04 11:40 UTC | Warm Up
+2021-04-04 14:00 UTC | Race | Winner: Pedro Acosta | Team: Red Bull KTM Ajo
 
 Round 3 | Portuguese motorcycle Grand Prix | Autódromo Internacional do Algarve | Portimão | Country: PT | Official: Grande Prémio 888 de Portugal | Class: Moto3
-2021-04-16 TBD | Free Practice 1
-2021-04-16 TBD | Free Practice 2
-2021-04-17 TBD | Free Practice 3
-2021-04-17 TBD | Qualifying 1
-2021-04-17 TBD | Qualifying 2
-2021-04-18 TBD | Warm Up
-2021-04-18 TBD | Race | Winner: Pedro Acosta | Team: Red Bull KTM Ajo
+2021-04-16 08:00 UTC | Free Practice 1
+2021-04-16 12:15 UTC | Free Practice 2
+2021-04-17 08:00 UTC | Free Practice 3
+2021-04-17 11:35 UTC | Qualifying 1
+2021-04-17 12:00 UTC | Qualifying 2
+2021-04-18 08:00 UTC | Warm Up
+2021-04-18 10:20 UTC | Race | Winner: Pedro Acosta | Team: Red Bull KTM Ajo
 
 Round 4 | Spanish motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio Red Bull de España | Class: Moto3
-2021-04-30 TBD | Free Practice 1
-2021-04-30 TBD | Free Practice 2
-2021-05-01 TBD | Free Practice 3
-2021-05-01 TBD | Qualifying 1
-2021-05-01 TBD | Qualifying 2
-2021-05-02 TBD | Warm Up
-2021-05-02 TBD | Race | Winner: Pedro Acosta | Team: Red Bull KTM Ajo
+2021-04-30 07:00 UTC | Free Practice 1
+2021-04-30 11:15 UTC | Free Practice 2
+2021-05-01 07:00 UTC | Free Practice 3
+2021-05-01 10:35 UTC | Qualifying 1
+2021-05-01 11:00 UTC | Qualifying 2
+2021-05-02 06:20 UTC | Warm Up
+2021-05-02 09:00 UTC | Race | Winner: Pedro Acosta | Team: Red Bull KTM Ajo
 
 Round 5 | French motorcycle Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Shark Grand Prix de France | Class: Moto3
-2021-05-14 TBD | Free Practice 1
-2021-05-14 TBD | Free Practice 2
-2021-05-15 TBD | Free Practice 3
-2021-05-15 TBD | Qualifying 1
-2021-05-15 TBD | Qualifying 2
-2021-05-16 TBD | Warm Up
-2021-05-16 TBD | Race | Winner: Sergio García | Team: Gaviota GasGas Aspar Team
+2021-05-14 07:00 UTC | Free Practice 1
+2021-05-14 11:15 UTC | Free Practice 2
+2021-05-15 07:00 UTC | Free Practice 3
+2021-05-15 10:35 UTC | Qualifying 1
+2021-05-15 11:00 UTC | Qualifying 2
+2021-05-16 07:00 UTC | Warm Up
+2021-05-16 09:00 UTC | Race | Winner: Sergio García | Team: Gaviota GasGas Aspar Team
 
 Round 6 | Italian motorcycle Grand Prix | Mugello Circuit | Scarperia | Country: IT | Official: Gran Premio d'Italia Oakley | Class: Moto3
-2021-05-28 TBD | Free Practice 1
-2021-05-28 TBD | Free Practice 2
-2021-05-29 TBD | Free Practice 3
-2021-05-29 TBD | Qualifying 1
-2021-05-29 TBD | Qualifying 2
-2021-05-30 TBD | Warm Up
-2021-05-30 TBD | Race | Winner: Dennis Foggia | Team: Leopard Racing
+2021-05-28 07:00 UTC | Free Practice 1
+2021-05-28 11:15 UTC | Free Practice 2
+2021-05-29 07:00 UTC | Free Practice 3
+2021-05-29 10:35 UTC | Qualifying 1
+2021-05-29 11:00 UTC | Qualifying 2
+2021-05-30 06:40 UTC | Warm Up
+2021-05-30 09:00 UTC | Race | Winner: Dennis Foggia | Team: Leopard Racing
 
 Round 7 | Catalan motorcycle Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Gran Premi Monster Energy de Catalunya | Class: Moto3
-2021-06-04 TBD | Free Practice 1
-2021-06-04 TBD | Free Practice 2
-2021-06-05 TBD | Free Practice 3
-2021-06-05 TBD | Qualifying 1
-2021-06-05 TBD | Qualifying 2
-2021-06-06 TBD | Warm Up
-2021-06-06 TBD | Race | Winner: Sergio García | Team: Solunion GasGas Aspar Team
+2021-06-04 07:00 UTC | Free Practice 1
+2021-06-04 11:15 UTC | Free Practice 2
+2021-06-05 07:00 UTC | Free Practice 3
+2021-06-05 10:35 UTC | Qualifying 1
+2021-06-05 11:00 UTC | Qualifying 2
+2021-06-06 07:00 UTC | Warm Up
+2021-06-06 09:20 UTC | Race | Winner: Sergio García | Team: Solunion GasGas Aspar Team
 
 Round 8 | German motorcycle Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: Liqui Moly Motorrad Grand Prix Deutschland | Class: Moto3
-2021-06-18 TBD | Free Practice 1
-2021-06-18 TBD | Free Practice 2
-2021-06-19 TBD | Free Practice 3
-2021-06-19 TBD | Qualifying 1
-2021-06-19 TBD | Qualifying 2
-2021-06-20 TBD | Warm Up
-2021-06-20 TBD | Race | Winner: Pedro Acosta | Team: Red Bull KTM Ajo
+2021-06-18 07:00 UTC | Free Practice 1
+2021-06-18 11:15 UTC | Free Practice 2
+2021-06-19 07:00 UTC | Free Practice 3
+2021-06-19 10:35 UTC | Qualifying 1
+2021-06-19 11:00 UTC | Qualifying 2
+2021-06-20 06:40 UTC | Warm Up
+2021-06-20 09:00 UTC | Race | Winner: Pedro Acosta | Team: Red Bull KTM Ajo
 
 Round 9 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Motul TT Assen | Class: Moto3
-2021-06-25 TBD | Free Practice 1
-2021-06-25 TBD | Free Practice 2
-2021-06-26 TBD | Free Practice 3
-2021-06-26 TBD | Qualifying 1
-2021-06-26 TBD | Qualifying 2
-2021-06-27 TBD | Warm Up
-2021-06-27 TBD | Race | Winner: Dennis Foggia | Team: Leopard Racing
+2021-06-25 07:00 UTC | Free Practice 1
+2021-06-25 11:15 UTC | Free Practice 2
+2021-06-26 07:00 UTC | Free Practice 3
+2021-06-26 10:35 UTC | Qualifying 1
+2021-06-26 11:00 UTC | Qualifying 2
+2021-06-27 06:40 UTC | Warm Up
+2021-06-27 09:00 UTC | Race | Winner: Dennis Foggia | Team: Leopard Racing
 
 Round 10 | Styrian motorcycle Grand Prix | Red Bull Ring | Spielberg | Country: AT | Official: Michelin Grand Prix of Styria | Class: Moto3
-2021-08-06 TBD | Free Practice 1
-2021-08-06 TBD | Free Practice 2
-2021-08-07 TBD | Free Practice 3
-2021-08-07 TBD | Qualifying 1
-2021-08-07 TBD | Qualifying 2
-2021-08-08 TBD | Warm Up
-2021-08-08 TBD | Race | Winner: Pedro Acosta | Team: Red Bull KTM Ajo
+2021-08-06 07:00 UTC | Free Practice 1
+2021-08-06 11:15 UTC | Free Practice 2
+2021-08-07 07:00 UTC | Free Practice 3
+2021-08-07 10:35 UTC | Qualifying 1
+2021-08-07 11:00 UTC | Qualifying 2
+2021-08-08 06:40 UTC | Warm Up
+2021-08-08 09:00 UTC | Race | Winner: Pedro Acosta | Team: Red Bull KTM Ajo
 
 Round 11 | Austrian motorcycle Grand Prix | Red Bull Ring | Spielberg | Country: AT | Official: Bitci Motorrad Grand Prix von Österreich | Class: Moto3
-2021-08-13 TBD | Free Practice 1
-2021-08-13 TBD | Free Practice 2
-2021-08-14 TBD | Free Practice 3
-2021-08-14 TBD | Qualifying 1
-2021-08-14 TBD | Qualifying 2
-2021-08-15 TBD | Warm Up
-2021-08-15 TBD | Race | Winner: Sergio García | Team: Santander Consumer GasGas
+2021-08-13 07:00 UTC | Free Practice 1
+2021-08-13 11:15 UTC | Free Practice 2
+2021-08-14 07:00 UTC | Free Practice 3
+2021-08-14 10:35 UTC | Qualifying 1
+2021-08-14 11:00 UTC | Qualifying 2
+2021-08-15 06:20 UTC | Warm Up
+2021-08-15 09:00 UTC | Race | Winner: Sergio García | Team: Santander Consumer GasGas
 
 Round 12 | British motorcycle Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: Monster Energy British Grand Prix | Class: Moto3
-2021-08-27 TBD | Free Practice 1
-2021-08-27 TBD | Free Practice 2
-2021-08-28 TBD | Free Practice 3
-2021-08-28 TBD | Qualifying 1
-2021-08-28 TBD | Qualifying 2
-2021-08-29 TBD | Warm Up
-2021-08-29 TBD | Race | Winner: Romano Fenati | Team: Sterilgarda Max Racing Team
+2021-08-27 08:00 UTC | Free Practice 1
+2021-08-27 12:15 UTC | Free Practice 2
+2021-08-28 08:00 UTC | Free Practice 3
+2021-08-28 11:35 UTC | Qualifying 1
+2021-08-28 12:00 UTC | Qualifying 2
+2021-08-29 08:00 UTC | Warm Up
+2021-08-29 10:20 UTC | Race | Winner: Romano Fenati | Team: Sterilgarda Max Racing Team
 
 Round 13 | Aragon motorcycle Grand Prix | MotorLand Aragón | Alcañiz | Country: ES | Official: Gran Premio Tissot de Aragón | Class: Moto3
-2021-09-10 TBD | Free Practice 1
-2021-09-10 TBD | Free Practice 2
-2021-09-11 TBD | Free Practice 3
-2021-09-11 TBD | Qualifying 1
-2021-09-11 TBD | Qualifying 2
-2021-09-12 TBD | Warm Up
-2021-09-12 TBD | Race | Winner: Dennis Foggia | Team: Leopard Racing
+2021-09-10 07:00 UTC | Free Practice 1
+2021-09-10 11:15 UTC | Free Practice 2
+2021-09-11 07:00 UTC | Free Practice 3
+2021-09-11 10:35 UTC | Qualifying 1
+2021-09-11 11:00 UTC | Qualifying 2
+2021-09-12 06:40 UTC | Warm Up
+2021-09-12 09:00 UTC | Race | Winner: Dennis Foggia | Team: Leopard Racing
 
 Round 14 | San Marino and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio Octo di San Marino e della Riviera di Rimini | Class: Moto3
-2021-09-17 TBD | Free Practice 1
-2021-09-17 TBD | Free Practice 2
-2021-09-18 TBD | Free Practice 3
-2021-09-18 TBD | Qualifying 1
-2021-09-18 TBD | Qualifying 2
-2021-09-19 TBD | Warm Up
-2021-09-19 TBD | Race | Winner: Dennis Foggia | Team: Leopard Racing
+2021-09-17 07:00 UTC | Free Practice 1
+2021-09-17 11:15 UTC | Free Practice 2
+2021-09-18 07:00 UTC | Free Practice 3
+2021-09-18 10:35 UTC | Qualifying 1
+2021-09-18 11:00 UTC | Qualifying 2
+2021-09-19 06:40 UTC | Warm Up
+2021-09-19 09:00 UTC | Race | Winner: Dennis Foggia | Team: Leopard Racing
 
 Round 15 | Motorcycle Grand Prix of the Americas | Circuit of the Americas | Austin | Country: US | Official: Red Bull Grand Prix of the Americas | Class: Moto3
-2021-10-01 TBD | Free Practice 1
-2021-10-01 TBD | Free Practice 2
-2021-10-02 TBD | Free Practice 3
-2021-10-02 TBD | Qualifying 1
-2021-10-02 TBD | Qualifying 2
-2021-10-03 TBD | Warm Up
-2021-10-03 TBD | Race | Winner: Izan Guevara | Team: Solunion GasGas Aspar Team
+2021-10-01 14:00 UTC | Free Practice 1
+2021-10-01 18:15 UTC | Free Practice 2
+2021-10-02 14:00 UTC | Free Practice 3
+2021-10-02 17:35 UTC | Qualifying 1
+2021-10-02 18:00 UTC | Qualifying 2
+2021-10-03 13:40 UTC | Warm Up
+2021-10-03 16:00 UTC | Race | Winner: Izan Guevara | Team: Solunion GasGas Aspar Team
 
 Round 16 | Emilia Romagna motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio Nolan del Made in Italy e dell'Emilia-Romagna | Class: Moto3
-2021-10-22 TBD | Free Practice 1
-2021-10-22 TBD | Free Practice 2
-2021-10-23 TBD | Free Practice 3
-2021-10-23 TBD | Qualifying 1
-2021-10-23 TBD | Qualifying 2
-2021-10-24 TBD | Warm Up
-2021-10-24 TBD | Race | Winner: Dennis Foggia | Team: Leopard Racing
+2021-10-22 07:00 UTC | Free Practice 1
+2021-10-22 11:15 UTC | Free Practice 2
+2021-10-23 07:00 UTC | Free Practice 3
+2021-10-23 10:35 UTC | Qualifying 1
+2021-10-23 11:00 UTC | Qualifying 2
+2021-10-24 07:00 UTC | Warm Up
+2021-10-24 09:00 UTC | Race | Winner: Dennis Foggia | Team: Leopard Racing
 
 Round 17 | Algarve motorcycle Grand Prix | Autódromo Internacional do Algarve | Portimão | Country: PT | Official: Grande Prémio Brembo do Algarve | Class: Moto3
-2021-11-05 TBD | Free Practice 1
-2021-11-05 TBD | Free Practice 2
-2021-11-06 TBD | Free Practice 3
-2021-11-06 TBD | Qualifying 1
-2021-11-06 TBD | Qualifying 2
-2021-11-07 TBD | Warm Up
-2021-11-07 TBD | Race | Winner: Pedro Acosta | Team: Red Bull KTM Ajo
+2021-11-05 09:00 UTC | Free Practice 1
+2021-11-05 13:15 UTC | Free Practice 2
+2021-11-06 09:00 UTC | Free Practice 3
+2021-11-06 12:35 UTC | Qualifying 1
+2021-11-06 13:00 UTC | Qualifying 2
+2021-11-07 09:00 UTC | Warm Up
+2021-11-07 11:20 UTC | Race | Winner: Pedro Acosta | Team: Red Bull KTM Ajo
 
 Round 18 | Valencian Community motorcycle Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Motul de la Comunitat Valenciana | Class: Moto3
-2021-11-12 TBD | Free Practice 1
-2021-11-12 TBD | Free Practice 2
-2021-11-13 TBD | Free Practice 3
-2021-11-13 TBD | Qualifying 1
-2021-11-13 TBD | Qualifying 2
-2021-11-14 TBD | Warm Up
-2021-11-14 TBD | Race | Winner: Xavier Artigas | Team: Leopard Racing
+2021-11-12 08:00 UTC | Free Practice 1
+2021-11-12 12:15 UTC | Free Practice 2
+2021-11-13 08:00 UTC | Free Practice 3
+2021-11-13 11:35 UTC | Qualifying 1
+2021-11-13 12:00 UTC | Qualifying 2
+2021-11-14 07:40 UTC | Warm Up
+2021-11-14 10:00 UTC | Race | Winner: Xavier Artigas | Team: Leopard Racing

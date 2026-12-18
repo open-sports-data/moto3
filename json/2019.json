@@ -16,43 +16,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2019-03-08",
-          "time": null
+          "time": "10:50"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2019-03-08",
-          "time": null
+          "time": "15:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2019-03-09",
-          "time": null
+          "time": "10:25"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-03-09",
-          "time": null
+          "time": "14:30"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-03-09",
-          "time": null
+          "time": "14:55"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2019-03-10",
-          "time": null
+          "time": "11:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-03-10",
-          "time": null,
+          "time": "14:00",
           "result": {
             "winner": "Kaito Toba",
             "team": "Honda"
@@ -78,43 +78,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2019-03-29",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2019-03-29",
-          "time": null
+          "time": "16:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2019-03-30",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-03-30",
-          "time": null
+          "time": "15:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-03-30",
-          "time": null
+          "time": "16:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2019-03-31",
-          "time": null
+          "time": "12:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-03-31",
-          "time": null,
+          "time": "15:00",
           "result": {
             "winner": "Jaume Masiá",
             "team": "KTM"
@@ -158,13 +158,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-04-13",
-          "time": null
+          "time": "17:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-04-13",
-          "time": null
+          "time": "18:00"
         },
         {
           "session": "WUP",
@@ -176,7 +176,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-04-14",
-          "time": null,
+          "time": "16:00",
           "result": {
             "winner": "Arón Canet",
             "team": "KTM"
@@ -202,43 +202,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2019-05-03",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2019-05-03",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2019-05-04",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-05-04",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-05-04",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2019-05-05",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-05-05",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Niccolò Antonelli",
             "team": "Honda"
@@ -264,43 +264,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2019-05-17",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2019-05-17",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2019-05-18",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-05-18",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-05-18",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2019-05-19",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-05-19",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "John McPhee",
             "team": "Honda"
@@ -326,43 +326,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2019-05-31",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2019-05-31",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2019-06-01",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-06-01",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-06-01",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2019-06-02",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-06-02",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Tony Arbolino",
             "team": "Honda"
@@ -388,43 +388,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2019-06-14",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2019-06-14",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2019-06-15",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-06-15",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-06-15",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2019-06-16",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-06-16",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Marcos Ramírez",
             "team": "Honda"
@@ -468,13 +468,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-06-29",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-06-29",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
@@ -486,7 +486,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-06-30",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Tony Arbolino",
             "team": "Honda"
@@ -530,13 +530,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-07-06",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-07-06",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
@@ -548,7 +548,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-07-07",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Lorenzo Dalla Porta",
             "team": "Honda"
@@ -592,13 +592,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-08-03",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-08-03",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
@@ -610,7 +610,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-08-04",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Arón Canet",
             "team": "KTM"
@@ -654,13 +654,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-08-10",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-08-10",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
@@ -672,7 +672,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-08-11",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Romano Fenati",
             "team": "Honda"
@@ -716,13 +716,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-08-24",
-          "time": null
+          "time": "11:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-08-24",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "WUP",
@@ -734,7 +734,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-08-25",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Marcos Ramírez",
             "team": "Honda"
@@ -778,13 +778,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-09-14",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-09-14",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
@@ -796,7 +796,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-09-15",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Tatsuki Suzuki",
             "team": "Honda"
@@ -840,13 +840,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-09-21",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-09-21",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
@@ -858,7 +858,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-09-22",
-          "time": null,
+          "time": "09:20",
           "result": {
             "winner": "Arón Canet",
             "team": "KTM"
@@ -902,13 +902,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-10-05",
-          "time": null
+          "time": "05:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-10-05",
-          "time": null
+          "time": "06:00"
         },
         {
           "session": "WUP",
@@ -920,7 +920,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-10-06",
-          "time": null,
+          "time": "04:00",
           "result": {
             "winner": "Albert Arenas",
             "team": "KTM"
@@ -946,43 +946,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2019-10-18",
-          "time": null
+          "time": "00:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2019-10-18",
-          "time": null
+          "time": "04:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2019-10-19",
-          "time": null
+          "time": "00:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-10-19",
-          "time": null
+          "time": "03:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-10-19",
-          "time": null
+          "time": "04:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
-          "date": "2019-10-20",
-          "time": null
+          "date": "2019-10-19",
+          "time": "23:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-10-20",
-          "time": null,
+          "time": "03:00",
           "result": {
             "winner": "Lorenzo Dalla Porta",
             "team": "Honda"
@@ -1007,44 +1007,44 @@
         {
           "session": "FP1",
           "display": "Free Practice 1",
-          "date": "2019-10-25",
-          "time": null
+          "date": "2019-10-24",
+          "time": "22:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2019-10-25",
-          "time": null
+          "time": "02:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
-          "date": "2019-10-26",
-          "time": null
+          "date": "2019-10-25",
+          "time": "22:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-10-26",
-          "time": null
+          "time": "01:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-10-26",
-          "time": null
+          "time": "02:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
-          "date": "2019-10-27",
-          "time": null
+          "date": "2019-10-26",
+          "time": "21:50"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-10-27",
-          "time": null,
+          "time": "01:00",
           "result": {
             "winner": "Lorenzo Dalla Porta",
             "team": "Honda"
@@ -1088,13 +1088,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-11-02",
-          "time": null
+          "time": "04:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-11-02",
-          "time": null
+          "time": "05:00"
         },
         {
           "session": "WUP",
@@ -1106,7 +1106,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-11-03",
-          "time": null,
+          "time": "04:00",
           "result": {
             "winner": "Lorenzo Dalla Porta",
             "team": "Honda"
@@ -1150,13 +1150,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-11-16",
-          "time": null
+          "time": "11:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-11-16",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "WUP",
@@ -1168,7 +1168,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-11-17",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Sergio García",
             "team": "Honda"

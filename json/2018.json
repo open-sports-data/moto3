@@ -16,37 +16,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2018-03-16",
-          "time": null
+          "time": "09:50"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2018-03-16",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2018-03-17",
-          "time": null
+          "time": "09:40"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-03-17",
-          "time": null
+          "time": "13:45"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2018-03-18",
-          "time": null
+          "time": "10:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2018-03-18",
-          "time": null,
+          "time": "13:00",
           "result": {
             "winner": "Jorge Martín",
             "team": "Honda"
@@ -72,37 +72,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2018-04-06",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2018-04-06",
-          "time": null
+          "time": "16:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2018-04-07",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-04-07",
-          "time": null
+          "time": "15:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2018-04-08",
-          "time": null
+          "time": "12:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2018-04-08",
-          "time": null,
+          "time": "15:00",
           "result": {
             "winner": "Marco Bezzecchi",
             "team": "KTM"
@@ -146,7 +146,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-04-21",
-          "time": null
+          "time": "17:35",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -158,7 +159,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2018-04-22",
-          "time": null,
+          "time": "16:00",
           "result": {
             "winner": "Jorge Martín",
             "team": "Honda"
@@ -184,37 +185,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2018-05-04",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2018-05-04",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2018-05-05",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-05-05",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2018-05-06",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2018-05-06",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Philipp Öttl",
             "team": "KTM"
@@ -240,37 +241,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2018-05-18",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2018-05-18",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2018-05-19",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-05-19",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2018-05-20",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2018-05-20",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Albert Arenas",
             "team": "KTM"
@@ -296,37 +297,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2018-06-01",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2018-06-01",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2018-06-02",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-06-02",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2018-06-03",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2018-06-03",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Jorge Martín",
             "team": "Honda"
@@ -352,37 +353,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2018-06-15",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2018-06-15",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2018-06-16",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-06-16",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2018-06-17",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2018-06-17",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Enea Bastianini",
             "team": "Honda"
@@ -426,7 +427,7 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-06-30",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
@@ -438,7 +439,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2018-07-01",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Jorge Martín",
             "team": "Honda"
@@ -464,37 +465,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2018-07-13",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2018-07-13",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2018-07-14",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-07-14",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2018-07-15",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2018-07-15",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Jorge Martín",
             "team": "Honda"
@@ -538,7 +539,7 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-08-04",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
@@ -550,7 +551,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2018-08-05",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Fabio Di Giannantonio",
             "team": "Honda"
@@ -576,37 +577,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2018-08-10",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2018-08-10",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2018-08-11",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-08-11",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2018-08-12",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2018-08-12",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Marco Bezzecchi",
             "team": "KTM"
@@ -632,37 +633,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2018-09-07",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2018-09-07",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2018-09-08",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-09-08",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2018-09-09",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2018-09-09",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Lorenzo Dalla Porta",
             "team": "Honda"
@@ -688,37 +689,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2018-09-21",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2018-09-21",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2018-09-22",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-09-22",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2018-09-23",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2018-09-23",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Jorge Martín",
             "team": "Honda"
@@ -744,37 +745,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2018-10-05",
-          "time": null
+          "time": "02:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2018-10-05",
-          "time": null
+          "time": "06:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2018-10-06",
-          "time": null
+          "time": "02:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-10-06",
-          "time": null
+          "time": "05:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2018-10-07",
-          "time": null
+          "time": "01:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2018-10-07",
-          "time": null,
+          "time": "04:00",
           "result": {
             "winner": "Fabio Di Giannantonio",
             "team": "Honda"
@@ -818,7 +819,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-10-20",
-          "time": null
+          "time": "04:00",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -830,7 +832,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2018-10-21",
-          "time": null,
+          "time": "02:00",
           "result": {
             "winner": "Marco Bezzecchi",
             "team": "KTM"
@@ -856,37 +858,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2018-10-26",
-          "time": null
+          "time": "01:20"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2018-10-26",
-          "time": null
+          "time": "03:45"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
-          "date": "2018-10-27",
-          "time": null
+          "date": "2018-10-26",
+          "time": "23:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-10-27",
-          "time": null
+          "time": "02:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
-          "date": "2018-10-28",
-          "time": null
+          "date": "2018-10-27",
+          "time": "23:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2018-10-28",
-          "time": null,
+          "time": "02:00",
           "result": {
             "winner": "Albert Arenas",
             "team": "KTM"
@@ -912,37 +914,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2018-11-02",
-          "time": null
+          "time": "01:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2018-11-02",
-          "time": null
+          "time": "05:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2018-11-03",
-          "time": null
+          "time": "01:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-11-03",
-          "time": null
+          "time": "04:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
-          "date": "2018-11-04",
-          "time": null
+          "date": "2018-11-03",
+          "time": "23:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2018-11-04",
-          "time": null,
+          "time": "02:00",
           "result": {
             "winner": "Jorge Martín",
             "team": "Honda"
@@ -968,37 +970,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2018-11-16",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2018-11-16",
-          "time": null
+          "time": "12:05"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2018-11-17",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-11-17",
-          "time": null
+          "time": "11:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2018-11-18",
-          "time": null
+          "time": "07:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2018-11-18",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Can Öncü",
             "team": "KTM"

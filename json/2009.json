@@ -22,13 +22,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-04-12",
-          "time": null
+          "time": "10:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
-          "date": "2009-04-13",
-          "time": null,
+          "date": "2009-04-12",
+          "time": "17:00",
           "result": {
             "winner": "Andrea Iannone",
             "team": "Ongetta Team I.S.P.A."
@@ -60,13 +61,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-04-25",
-          "time": null
+          "time": "04:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-04-26",
-          "time": null,
+          "time": "02:00",
           "result": {
             "winner": "Andrea Iannone",
             "team": "Ongetta Team I.S.P.A."
@@ -98,13 +100,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-05-02",
-          "time": null
+          "time": "11:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-05-03",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Bradley Smith",
             "team": "Bancaja Aspar Team 125cc"
@@ -136,13 +139,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-05-16",
-          "time": null
+          "time": "11:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-05-17",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Julián Simón",
             "team": "Bancaja Aspar Team 125cc"
@@ -174,13 +178,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-05-30",
-          "time": null
+          "time": "11:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-05-31",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Bradley Smith",
             "team": "Bancaja Aspar Team 125cc"
@@ -212,13 +217,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-06-13",
-          "time": null
+          "time": "11:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-06-14",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Andrea Iannone",
             "team": "Ongetta Team I.S.P.A."
@@ -250,13 +256,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-06-26",
-          "time": null
+          "time": "10:35",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-06-27",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Sergio Gadea",
             "team": "Bancaja Aspar Team 125cc"
@@ -288,13 +295,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-07-18",
-          "time": null
+          "time": "11:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-07-19",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Julián Simón",
             "team": "Bancaja Aspar Team 125cc"
@@ -326,13 +334,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-07-25",
-          "time": null
+          "time": "12:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-07-26",
-          "time": null,
+          "time": "11:30",
           "result": {
             "winner": "Julián Simón",
             "team": "Bancaja Aspar Team 125cc"
@@ -364,13 +373,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-08-15",
-          "time": null
+          "time": "11:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-08-16",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Nicolás Terol",
             "team": "Jack&Jones Team"
@@ -402,13 +412,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-08-29",
-          "time": null
+          "time": "17:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-08-30",
-          "time": null,
+          "time": "16:00",
           "result": {
             "winner": "Pol Espargaró",
             "team": "Derbi Racing Team"
@@ -440,13 +451,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-09-05",
-          "time": null
+          "time": "11:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-09-06",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Julián Simón",
             "team": "Bancaja Aspar Team 125cc"
@@ -478,13 +490,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-10-03",
-          "time": null
+          "time": "12:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-10-04",
-          "time": null,
+          "time": "13:30",
           "result": {
             "winner": "Pol Espargaró",
             "team": "Derbi Racing Team"
@@ -516,13 +529,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-10-17",
-          "time": null
+          "time": "02:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-10-18",
-          "time": null,
+          "time": "02:00",
           "result": {
             "winner": "Julián Simón",
             "team": "Bancaja Aspar Team 125cc"
@@ -554,13 +568,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-10-24",
-          "time": null
+          "time": "05:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-10-25",
-          "time": null,
+          "time": "04:00",
           "result": {
             "winner": "Julián Simón",
             "team": "Bancaja Aspar Team 125cc"
@@ -592,13 +607,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-11-07",
-          "time": null
+          "time": "12:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-11-08",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Julián Simón",
             "team": "Bancaja Aspar Team 125cc"

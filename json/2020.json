@@ -16,43 +16,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2020-03-06",
-          "time": null
+          "time": "10:25"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2020-03-06",
-          "time": null
+          "time": "14:05"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2020-03-07",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2020-03-07",
-          "time": null
+          "time": "14:05"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2020-03-07",
-          "time": null
+          "time": "14:30"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2020-03-08",
-          "time": null
+          "time": "10:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2020-03-08",
-          "time": null,
+          "time": "13:20",
           "result": {
             "winner": "Albert Arenas",
             "team": "Aspar Team Gaviota"
@@ -78,43 +78,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2020-07-17",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2020-07-17",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2020-07-18",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2020-07-18",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2020-07-18",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2020-07-19",
-          "time": null
+          "time": "06:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2020-07-19",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Albert Arenas",
             "team": "Gaviota Aspar Team Moto3"
@@ -140,43 +140,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2020-07-24",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2020-07-24",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2020-07-25",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2020-07-25",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2020-07-25",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2020-07-26",
-          "time": null
+          "time": "06:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2020-07-26",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Tatsuki Suzuki",
             "team": "Sic58 Squadra Corse"
@@ -202,43 +202,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2020-08-07",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2020-08-07",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2020-08-08",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2020-08-08",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2020-08-08",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2020-08-09",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2020-08-09",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Dennis Foggia",
             "team": "Leopard Racing"
@@ -264,43 +264,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2020-08-14",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2020-08-14",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2020-08-15",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2020-08-15",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2020-08-15",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2020-08-16",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2020-08-16",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Albert Arenas",
             "team": "Valresa Aspar Team"
@@ -326,43 +326,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2020-08-21",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2020-08-21",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2020-08-22",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2020-08-22",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2020-08-22",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2020-08-23",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2020-08-23",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Celestino Vietti",
             "team": "Sky Racing Team VR46"
@@ -388,43 +388,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2020-09-11",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2020-09-11",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2020-09-12",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2020-09-12",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2020-09-12",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2020-09-13",
-          "time": null
+          "time": "06:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2020-09-13",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "John McPhee",
             "team": "Petronas Sprinta Racing"
@@ -450,43 +450,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2020-09-18",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2020-09-18",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2020-09-19",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2020-09-19",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2020-09-19",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2020-09-20",
-          "time": null
+          "time": "06:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2020-09-20",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Romano Fenati",
             "team": "Sterilgarda Max Racing Team"
@@ -512,43 +512,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2020-09-25",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2020-09-25",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2020-09-26",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2020-09-26",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2020-09-26",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2020-09-27",
-          "time": null
+          "time": "07:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2020-09-27",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Darryn Binder",
             "team": "CIP Green Power"
@@ -574,43 +574,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2020-10-09",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2020-10-09",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2020-10-10",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2020-10-10",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2020-10-10",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2020-10-11",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2020-10-11",
-          "time": null,
+          "time": "09:20",
           "result": {
             "winner": "Celestino Vietti",
             "team": "Sky Racing Team VR46"
@@ -636,43 +636,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2020-10-16",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2020-10-16",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2020-10-17",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2020-10-17",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2020-10-17",
-          "time": null
+          "time": "11:40"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2020-10-18",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2020-10-18",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Jaume Masiá",
             "team": "Leopard Racing"
@@ -698,43 +698,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2020-10-23",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2020-10-23",
-          "time": null
+          "time": "11:35"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2020-10-24",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2020-10-24",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2020-10-24",
-          "time": null
+          "time": "11:40"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2020-10-25",
-          "time": null
+          "time": "08:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2020-10-25",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Jaume Masiá",
             "team": "Leopard Racing"
@@ -760,43 +760,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2020-11-06",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2020-11-06",
-          "time": null
+          "time": "12:35"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2020-11-07",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2020-11-07",
-          "time": null
+          "time": "12:15"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2020-11-07",
-          "time": null
+          "time": "12:40"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2020-11-08",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2020-11-08",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Raúl Fernández",
             "team": "Red Bull KTM Ajo"
@@ -822,43 +822,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2020-11-13",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2020-11-13",
-          "time": null
+          "time": "12:35"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2020-11-14",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2020-11-14",
-          "time": null
+          "time": "12:15"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2020-11-14",
-          "time": null
+          "time": "12:40"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2020-11-15",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2020-11-15",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Tony Arbolino",
             "team": "Rivacold Snipers Team"
@@ -884,43 +884,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2020-11-20",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2020-11-20",
-          "time": null
+          "time": "12:50"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2020-11-21",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2020-11-21",
-          "time": null
+          "time": "12:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2020-11-21",
-          "time": null
+          "time": "13:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2020-11-22",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2020-11-22",
-          "time": null,
+          "time": "11:00",
           "result": {
             "winner": "Raúl Fernández",
             "team": "Red Bull KTM Ajo"

@@ -16,43 +16,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-03-04",
-          "time": null
+          "time": "08:50"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-03-04",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-03-05",
-          "time": null
+          "time": "08:25"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-03-05",
-          "time": null
+          "time": "12:30"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-03-05",
-          "time": null
+          "time": "12:55"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-03-06",
-          "time": null
+          "time": "10:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-03-06",
-          "time": null,
+          "time": "12:00",
           "result": {
             "winner": "Andrea Migno",
             "team": "Rivacold Snipers Team"
@@ -78,43 +78,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-03-18",
-          "time": null
+          "time": "01:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-03-18",
-          "time": null
+          "time": "05:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-03-19",
-          "time": null
+          "time": "01:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-03-19",
-          "time": null
+          "time": "04:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-03-19",
-          "time": null
+          "time": "05:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-03-20",
-          "time": null
+          "time": "02:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-03-20",
-          "time": null,
+          "time": "04:00",
           "result": {
             "winner": "Dennis Foggia",
             "team": "Leopard Racing"
@@ -139,14 +139,14 @@
         {
           "session": "FP1",
           "display": "Free Practice 1",
-          "date": "2022-04-01",
-          "time": null
+          "date": "2022-04-02",
+          "time": "11:15"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2022-04-01",
-          "time": null
+          "date": "2022-04-02",
+          "time": "13:25"
         },
         {
           "session": "FP3",
@@ -158,25 +158,25 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-04-02",
-          "time": null
+          "time": "16:50"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-04-02",
-          "time": null
+          "time": "17:15"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-04-03",
-          "time": null
+          "time": "12:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-04-03",
-          "time": null,
+          "time": "15:00",
           "result": {
             "winner": "Sergio García",
             "team": "Solunion GasGas Aspar Team"
@@ -202,43 +202,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-04-08",
-          "time": null
+          "time": "15:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-04-08",
-          "time": null
+          "time": "20:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-04-09",
-          "time": null
+          "time": "15:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-04-09",
-          "time": null
+          "time": "20:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-04-09",
-          "time": null
+          "time": "20:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-04-10",
-          "time": null
+          "time": "15:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-04-10",
-          "time": null,
+          "time": "19:30",
           "result": {
             "winner": "Jaume Masià",
             "team": "Red Bull KTM Ajo"
@@ -264,43 +264,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-04-22",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-04-22",
-          "time": null
+          "time": "12:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-04-23",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-04-23",
-          "time": null
+          "time": "11:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-04-23",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-04-24",
-          "time": null
+          "time": "08:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-04-24",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Sergio García",
             "team": "Valresa GasGas Aspar Team"
@@ -326,43 +326,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-04-29",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-04-29",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-04-30",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-04-30",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-04-30",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-05-01",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-05-01",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Izan Guevara",
             "team": "Gaviota GasGas Aspar Team"
@@ -388,43 +388,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-05-13",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-05-13",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-05-14",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-05-14",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-05-14",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-05-15",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-05-15",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Jaume Masià",
             "team": "Red Bull KTM Ajo"
@@ -450,43 +450,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-05-27",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-05-27",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-05-28",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-05-28",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-05-28",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-05-29",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-05-29",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Sergio García",
             "team": "Valresa GasGas Aspar Team"
@@ -512,43 +512,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-06-03",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-06-03",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-06-04",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-06-04",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-06-04",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-06-05",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-06-05",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Izan Guevara",
             "team": "Valresa GasGas Aspar Team"
@@ -574,43 +574,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-06-17",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-06-17",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-06-18",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-06-18",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-06-18",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-06-19",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-06-19",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Izan Guevara",
             "team": "GasGas Aspar Team"
@@ -636,43 +636,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-06-24",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-06-24",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-06-25",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-06-25",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-06-25",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-06-26",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-06-26",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Ayumu Sasaki",
             "team": "Sterilgarda Husqvarna Max"
@@ -698,43 +698,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-08-05",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-08-05",
-          "time": null
+          "time": "12:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-08-06",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-08-06",
-          "time": null
+          "time": "11:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-08-06",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-08-07",
-          "time": null
+          "time": "08:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-08-07",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Dennis Foggia",
             "team": "Leopard Racing"
@@ -760,43 +760,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-08-19",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-08-19",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-08-20",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-08-20",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-08-20",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-08-21",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-08-21",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Ayumu Sasaki",
             "team": "Sterilgarda Husqvarna Max"
@@ -822,43 +822,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-09-02",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-09-02",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-09-03",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-09-03",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-09-03",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-09-04",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-09-04",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Dennis Foggia",
             "team": "Leopard Racing"
@@ -884,43 +884,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-09-16",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-09-16",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-09-17",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-09-17",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-09-17",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-09-18",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-09-18",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Izan Guevara",
             "team": "AutoSolar GasGas Aspar Team"
@@ -946,13 +946,13 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-09-23",
-          "time": null
+          "time": "04:15"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2022-09-23",
-          "time": null
+          "date": "2022-09-24",
+          "time": "00:00"
         },
         {
           "session": "FP3",
@@ -964,25 +964,25 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-09-24",
-          "time": null
+          "time": "03:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-09-24",
-          "time": null
+          "time": "04:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-09-25",
-          "time": null
+          "time": "01:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-09-25",
-          "time": null,
+          "time": "03:00",
           "result": {
             "winner": "Izan Guevara",
             "team": "AutoSolar GasGas Aspar Team"
@@ -1008,43 +1008,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-09-30",
-          "time": null
+          "time": "02:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-09-30",
-          "time": null
+          "time": "06:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-10-01",
-          "time": null
+          "time": "02:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-10-01",
-          "time": null
+          "time": "05:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-10-01",
-          "time": null
+          "time": "06:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-10-02",
-          "time": null
+          "time": "03:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-10-02",
-          "time": null,
+          "time": "05:00",
           "result": {
             "winner": "Dennis Foggia",
             "team": "Leopard Racing"
@@ -1069,44 +1069,44 @@
         {
           "session": "FP1",
           "display": "Free Practice 1",
-          "date": "2022-10-14",
-          "time": null
+          "date": "2022-10-13",
+          "time": "22:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-10-14",
-          "time": null
+          "time": "02:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
-          "date": "2022-10-15",
-          "time": null
+          "date": "2022-10-14",
+          "time": "22:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-10-15",
-          "time": null
+          "time": "01:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-10-15",
-          "time": null
+          "time": "02:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
-          "date": "2022-10-16",
-          "time": null
+          "date": "2022-10-15",
+          "time": "22:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-10-16",
-          "time": null,
+          "time": "00:00",
           "result": {
             "winner": "Izan Guevara",
             "team": "Gaviota GasGas Aspar Team"
@@ -1132,43 +1132,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-10-21",
-          "time": null
+          "time": "01:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-10-21",
-          "time": null
+          "time": "05:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-10-22",
-          "time": null
+          "time": "01:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-10-22",
-          "time": null
+          "time": "04:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-10-22",
-          "time": null
+          "time": "05:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-10-23",
-          "time": null
+          "time": "02:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-10-23",
-          "time": null,
+          "time": "04:00",
           "result": {
             "winner": "John McPhee",
             "team": "Sterilgarda Husqvarna Max"
@@ -1194,43 +1194,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-11-04",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-11-04",
-          "time": null
+          "time": "12:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-11-05",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-11-05",
-          "time": null
+          "time": "11:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-11-05",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-11-06",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-11-06",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Izan Guevara",
             "team": "Valresa GasGas Aspar Team"

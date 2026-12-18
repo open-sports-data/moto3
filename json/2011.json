@@ -22,13 +22,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-03-19",
-          "time": null
+          "time": "15:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-03-20",
-          "time": null,
+          "time": "16:00",
           "result": {
             "winner": "Nicolás Terol",
             "team": "Aprilia"
@@ -60,13 +60,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-04-02",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-04-03",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Nicolás Terol",
             "team": "Aprilia"
@@ -98,13 +98,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-04-30",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-05-01",
-          "time": null,
+          "time": "13:30",
           "result": {
             "winner": "Nicolás Terol",
             "team": "Aprilia"
@@ -136,13 +136,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-05-14",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-05-15",
-          "time": null,
+          "time": "09:05",
           "result": {
             "winner": "Maverick Viñales",
             "team": "Aprilia"
@@ -174,13 +174,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-06-04",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-06-05",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Nicolás Terol",
             "team": "Aprilia"
@@ -212,13 +212,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-06-11",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-06-12",
-          "time": null,
+          "time": "13:30",
           "result": {
             "winner": "Jonas Folger",
             "team": "Aprilia"
@@ -250,13 +250,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-06-24",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-06-25",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Maverick Viñales",
             "team": "Aprilia"
@@ -288,13 +288,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-07-02",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-07-03",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Nicolás Terol",
             "team": "Aprilia"
@@ -326,13 +326,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-07-16",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-07-17",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Héctor Faubel",
             "team": "Aprilia"
@@ -364,13 +364,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-08-13",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-08-14",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Sandro Cortese",
             "team": "Aprilia"
@@ -402,13 +402,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-08-27",
-          "time": null
+          "time": "17:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-08-28",
-          "time": null,
+          "time": "15:00",
           "result": {
             "winner": "Nicolás Terol",
             "team": "Aprilia"
@@ -440,13 +440,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-09-03",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-09-04",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Nicolás Terol",
             "team": "Aprilia"
@@ -478,13 +478,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-09-17",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-09-18",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Nicolás Terol",
             "team": "Aprilia"
@@ -516,13 +516,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-10-01",
-          "time": null
+          "time": "04:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-10-02",
-          "time": null,
+          "time": "03:00",
           "result": {
             "winner": "Johann Zarco",
             "team": "Derbi"
@@ -554,13 +554,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-10-15",
-          "time": null
+          "time": "03:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-10-16",
-          "time": null,
+          "time": "02:00",
           "result": {
             "winner": "Sandro Cortese",
             "team": "Aprilia"
@@ -592,13 +592,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-10-22",
-          "time": null
+          "time": "05:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-10-23",
-          "time": null,
+          "time": "05:00",
           "result": {
             "winner": "Maverick Viñales",
             "team": "Aprilia"
@@ -630,13 +630,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-11-05",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-11-06",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Maverick Viñales",
             "team": "Aprilia"

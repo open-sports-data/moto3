@@ -34,7 +34,7 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-03-28",
-          "time": null
+          "time": "15:00"
         },
         {
           "session": "WUP",
@@ -46,7 +46,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-03-29",
-          "time": null,
+          "time": "15:00",
           "result": {
             "winner": "Alexis Masbou",
             "team": "Honda"
@@ -90,7 +90,7 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-04-11",
-          "time": null
+          "time": "17:35"
         },
         {
           "session": "WUP",
@@ -102,7 +102,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-04-12",
-          "time": null,
+          "time": "16:00",
           "result": {
             "winner": "Danny Kent",
             "team": "Honda"
@@ -128,37 +128,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-04-17",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-04-17",
-          "time": null
+          "time": "16:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-04-18",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-04-18",
-          "time": null
+          "time": "15:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-04-19",
-          "time": null
+          "time": "12:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-04-19",
-          "time": null,
+          "time": "16:00",
           "result": {
             "winner": "Danny Kent",
             "team": "Honda"
@@ -184,37 +184,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-05-01",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-05-01",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-05-02",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-05-02",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-05-03",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-05-03",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Danny Kent",
             "team": "Honda"
@@ -258,7 +258,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-05-16",
-          "time": null
+          "time": "10:35",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -270,7 +271,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-05-17",
-          "time": null,
+          "time": "09:00",
+          "approx": true,
           "result": {
             "winner": "Romano Fenati",
             "team": "KTM"
@@ -296,37 +298,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-05-29",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-05-29",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-05-30",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-05-30",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-05-31",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-05-31",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Miguel Oliveira",
             "team": "KTM"
@@ -352,37 +354,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-06-12",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-06-12",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-06-13",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-06-13",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-06-14",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-06-14",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Danny Kent",
             "team": "Honda"
@@ -426,7 +428,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-06-26",
-          "time": null
+          "time": "10:35",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -438,7 +441,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-06-27",
-          "time": null,
+          "time": "09:00",
+          "approx": true,
           "result": {
             "winner": "Miguel Oliveira",
             "team": "KTM"
@@ -482,7 +486,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-07-11",
-          "time": null
+          "time": "10:35",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -494,7 +499,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-07-12",
-          "time": null,
+          "time": "09:00",
+          "approx": true,
           "result": {
             "winner": "Danny Kent",
             "team": "Honda"
@@ -520,37 +526,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-08-07",
-          "time": null
+          "time": "13:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-08-07",
-          "time": null
+          "time": "17:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-08-08",
-          "time": null
+          "time": "13:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-08-08",
-          "time": null
+          "time": "16:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-08-09",
-          "time": null
+          "time": "12:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-08-09",
-          "time": null,
+          "time": "15:00",
           "result": {
             "winner": "Livio Loi",
             "team": "Honda"
@@ -576,37 +582,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-08-14",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-08-14",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-08-15",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-08-15",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-08-16",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-08-16",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Niccolò Antonelli",
             "team": "Honda"
@@ -632,37 +638,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-08-28",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-08-28",
-          "time": null
+          "time": "12:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-08-29",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-08-29",
-          "time": null
+          "time": "11:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-08-30",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-08-30",
-          "time": null,
+          "time": "13:30",
           "result": {
             "winner": "Danny Kent",
             "team": "Honda"
@@ -706,7 +712,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-09-12",
-          "time": null
+          "time": "10:35",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -718,7 +725,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-09-13",
-          "time": null,
+          "time": "09:00",
+          "approx": true,
           "result": {
             "winner": "Enea Bastianini",
             "team": "Honda"
@@ -744,37 +752,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-09-25",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-09-25",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-09-26",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-09-26",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-09-27",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-09-27",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Miguel Oliveira",
             "team": "KTM"
@@ -818,7 +826,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-10-10",
-          "time": null
+          "time": "04:00",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -830,7 +839,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-10-11",
-          "time": null,
+          "time": "02:00",
+          "approx": true,
           "result": {
             "winner": "Niccolò Antonelli",
             "team": "Honda"
@@ -874,7 +884,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-10-17",
-          "time": null
+          "time": "02:35",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -886,7 +897,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-10-18",
-          "time": null,
+          "time": "02:00",
+          "approx": true,
           "result": {
             "winner": "Miguel Oliveira",
             "team": "KTM"
@@ -930,7 +942,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-10-24",
-          "time": null
+          "time": "04:35",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -942,7 +955,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-10-25",
-          "time": null,
+          "time": "04:00",
+          "approx": true,
           "result": {
             "winner": "Miguel Oliveira",
             "team": "KTM"
@@ -968,37 +982,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-11-06",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-11-06",
-          "time": null
+          "time": "12:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-11-07",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-11-07",
-          "time": null
+          "time": "11:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-11-08",
-          "time": null
+          "time": "07:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-11-08",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Miguel Oliveira",
             "team": "KTM"

@@ -4,145 +4,145 @@
 # Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
 
 Round 1 | Qatar motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Commercial Bank Grand Prix of Qatar | Class: Moto3
-2016-03-18 TBD | Free Practice 1
-2016-03-18 TBD | Free Practice 2
-2016-03-19 TBD | Free Practice 3
-2016-03-19 TBD | Qualifying
-2016-03-20 TBD | Warm Up
-2016-03-20 TBD | Race | Winner: Niccolò Antonelli | Team: Honda
+2016-03-17 15:00 UTC | Free Practice 1
+2016-03-17 17:55 UTC | Free Practice 2
+2016-03-18 16:00 UTC | Free Practice 3
+2016-03-19 15:00 UTC | Qualifying
+2016-03-20 12:50 UTC | Warm Up
+2016-03-20 15:00 UTC | Race | Winner: Niccolò Antonelli | Team: Honda
 
 Round 2 | Argentine Republic motorcycle Grand Prix | Autódromo Termas de Río Hondo | Termas de Río Hondo | Country: AR | Official: Gran Premio Motul de la República Argentina | Class: Moto3
-2016-04-01 TBD | Free Practice 1
-2016-04-01 TBD | Free Practice 2
-2016-04-02 TBD | Free Practice 3
-2016-04-02 TBD | Qualifying
-2016-04-03 TBD | Warm Up
-2016-04-03 TBD | Race | Winner: Khairul Idham Pawi | Team: Honda
+2016-04-01 12:00 UTC | Free Practice 1
+2016-04-01 16:10 UTC | Free Practice 2
+2016-04-02 12:00 UTC | Free Practice 3
+2016-04-02 15:35 UTC | Qualifying
+2016-04-03 12:40 UTC | Warm Up
+2016-04-03 16:00 UTC | Race | Winner: Khairul Idham Pawi | Team: Honda
 
 Round 3 | Motorcycle Grand Prix of the Americas | Circuit of the Americas | Austin | Country: US | Official: Red Bull Grand Prix of the Americas | Class: Moto3
 2016-04-08 TBD | Free Practice 1
 2016-04-08 TBD | Free Practice 2
 2016-04-09 TBD | Free Practice 3
-2016-04-09 TBD | Qualifying
+2016-04-09 17:35 UTC | Qualifying | Approx
 2016-04-10 TBD | Warm Up
-2016-04-10 TBD | Race | Winner: Romano Fenati | Team: KTM
+2016-04-10 16:00 UTC | Race | Winner: Romano Fenati | Team: KTM
 
 Round 4 | Spanish motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio Red Bull de España | Class: Moto3
-2016-04-22 TBD | Free Practice 1
-2016-04-22 TBD | Free Practice 2
-2016-04-23 TBD | Free Practice 3
-2016-04-23 TBD | Qualifying
-2016-04-24 TBD | Warm Up
-2016-04-24 TBD | Race | Winner: Brad Binder | Team: KTM
+2016-04-22 07:00 UTC | Free Practice 1
+2016-04-22 11:10 UTC | Free Practice 2
+2016-04-23 07:00 UTC | Free Practice 3
+2016-04-23 10:35 UTC | Qualifying
+2016-04-24 06:40 UTC | Warm Up
+2016-04-24 09:00 UTC | Race | Winner: Brad Binder | Team: KTM
 
 Round 5 | French motorcycle Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Monster Energy Grand Prix de France | Class: Moto3
-2016-05-06 TBD | Free Practice 1
-2016-05-06 TBD | Free Practice 2
-2016-05-07 TBD | Free Practice 3
-2016-05-07 TBD | Qualifying
-2016-05-08 TBD | Warm Up
-2016-05-08 TBD | Race | Winner: Brad Binder | Team: KTM
+2016-05-06 07:00 UTC | Free Practice 1
+2016-05-06 11:10 UTC | Free Practice 2
+2016-05-07 07:00 UTC | Free Practice 3
+2016-05-07 10:35 UTC | Qualifying
+2016-05-08 06:40 UTC | Warm Up
+2016-05-08 09:00 UTC | Race | Winner: Brad Binder | Team: KTM
 
 Round 6 | Italian motorcycle Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio d'Italia TIM | Class: Moto3
-2016-05-20 TBD | Free Practice 1
-2016-05-20 TBD | Free Practice 2
-2016-05-21 TBD | Free Practice 3
-2016-05-21 TBD | Qualifying
-2016-05-22 TBD | Warm Up
-2016-05-22 TBD | Race | Winner: Brad Binder | Team: KTM
+2016-05-20 07:00 UTC | Free Practice 1
+2016-05-20 11:10 UTC | Free Practice 2
+2016-05-21 07:00 UTC | Free Practice 3
+2016-05-21 10:35 UTC | Qualifying
+2016-05-22 06:40 UTC | Warm Up
+2016-05-22 09:00 UTC | Race | Winner: Brad Binder | Team: KTM
 
 Round 7 | Catalan motorcycle Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Gran Premi Monster Energy de Catalunya | Class: Moto3
-2016-06-03 TBD | Free Practice 1
-2016-06-03 TBD | Free Practice 2
-2016-06-04 TBD | Free Practice 3
-2016-06-04 TBD | Qualifying
-2016-06-05 TBD | Warm Up
-2016-06-05 TBD | Race | Winner: Jorge Navarro | Team: Honda
+2016-06-03 07:00 UTC | Free Practice 1
+2016-06-03 11:10 UTC | Free Practice 2
+2016-06-04 07:00 UTC | Free Practice 3
+2016-06-04 10:35 UTC | Qualifying
+2016-06-05 06:40 UTC | Warm Up
+2016-06-05 09:00 UTC | Race | Winner: Jorge Navarro | Team: Honda
 
 Round 8 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Motul TT Assen | Class: Moto3
 2016-06-24 TBD | Free Practice 1
 2016-06-24 TBD | Free Practice 2
 2016-06-25 TBD | Free Practice 3
-2016-06-25 TBD | Qualifying
+2016-06-25 10:35 UTC | Qualifying | Approx
 2016-06-26 TBD | Warm Up
-2016-06-26 TBD | Race | Winner: Francesco Bagnaia | Team: Mahindra
+2016-06-26 09:00 UTC | Race | Winner: Francesco Bagnaia | Team: Mahindra
 
 Round 9 | German motorcycle Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: GoPro Motorrad Grand Prix Deutschland | Class: Moto3
-2016-07-15 TBD | Free Practice 1
-2016-07-15 TBD | Free Practice 2
-2016-07-16 TBD | Free Practice 3
-2016-07-16 TBD | Qualifying
-2016-07-17 TBD | Warm Up
-2016-07-17 TBD | Race | Winner: Khairul Idham Pawi | Team: Honda
+2016-07-15 07:00 UTC | Free Practice 1
+2016-07-15 11:10 UTC | Free Practice 2
+2016-07-16 07:00 UTC | Free Practice 3
+2016-07-16 10:35 UTC | Qualifying
+2016-07-17 06:40 UTC | Warm Up
+2016-07-17 09:00 UTC | Race | Winner: Khairul Idham Pawi | Team: Honda
 
 Round 10 | Austrian motorcycle Grand Prix | Red Bull Ring | Spielberg | Country: AT | Official: NeroGiardini Motorrad Grand Prix von Österreich | Class: Moto3
-2016-08-12 TBD | Free Practice 1
-2016-08-12 TBD | Free Practice 2
-2016-08-13 TBD | Free Practice 3
-2016-08-13 TBD | Qualifying
-2016-08-14 TBD | Warm Up
-2016-08-14 TBD | Race | Winner: Joan Mir | Team: KTM
+2016-08-12 07:00 UTC | Free Practice 1
+2016-08-12 11:10 UTC | Free Practice 2
+2016-08-13 07:00 UTC | Free Practice 3
+2016-08-13 10:35 UTC | Qualifying
+2016-08-14 06:40 UTC | Warm Up
+2016-08-14 09:00 UTC | Race | Winner: Joan Mir | Team: KTM
 
 Round 11 | Czech Republic motorcycle Grand Prix | Brno Circuit | Brno | Country: CZ | Official: HJC Helmets Grand Prix České republiky | Class: Moto3
-2016-08-19 TBD | Free Practice 1
-2016-08-19 TBD | Free Practice 2
-2016-08-20 TBD | Free Practice 3
-2016-08-20 TBD | Qualifying
-2016-08-21 TBD | Warm Up
-2016-08-21 TBD | Race | Winner: John McPhee | Team: Peugeot
+2016-08-19 07:00 UTC | Free Practice 1
+2016-08-19 11:10 UTC | Free Practice 2
+2016-08-20 07:00 UTC | Free Practice 3
+2016-08-20 10:35 UTC | Qualifying
+2016-08-21 06:40 UTC | Warm Up
+2016-08-21 09:00 UTC | Race | Winner: John McPhee | Team: Peugeot
 
 Round 12 | British motorcycle Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: Octo British Grand Prix | Class: Moto3
-2016-09-02 TBD | Free Practice 1
-2016-09-02 TBD | Free Practice 2
-2016-09-03 TBD | Free Practice 3
-2016-09-03 TBD | Qualifying
-2016-09-04 TBD | Warm Up
-2016-09-04 TBD | Race | Winner: Brad Binder | Team: KTM
+2016-09-02 08:00 UTC | Free Practice 1
+2016-09-02 12:10 UTC | Free Practice 2
+2016-09-03 08:00 UTC | Free Practice 3
+2016-09-03 11:35 UTC | Qualifying
+2016-09-04 08:00 UTC | Warm Up
+2016-09-04 11:30 UTC | Race | Winner: Brad Binder | Team: KTM
 
 Round 13 | San Marino and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio TIM di San Marino e della Riviera di Rimini | Class: Moto3
-2016-09-09 TBD | Free Practice 1
-2016-09-09 TBD | Free Practice 2
-2016-09-10 TBD | Free Practice 3
-2016-09-10 TBD | Qualifying
-2016-09-11 TBD | Warm Up
-2016-09-11 TBD | Race | Winner: Brad Binder | Team: KTM
+2016-09-09 07:00 UTC | Free Practice 1
+2016-09-09 11:10 UTC | Free Practice 2
+2016-09-10 07:00 UTC | Free Practice 3
+2016-09-10 10:35 UTC | Qualifying
+2016-09-11 06:40 UTC | Warm Up
+2016-09-11 09:00 UTC | Race | Winner: Brad Binder | Team: KTM
 
 Round 14 | Aragon motorcycle Grand Prix | MotorLand Aragón | Alcañiz | Country: ES | Official: Gran Premio Movistar de Aragón | Class: Moto3
-2016-09-23 TBD | Free Practice 1
-2016-09-23 TBD | Free Practice 2
-2016-09-24 TBD | Free Practice 3
-2016-09-24 TBD | Qualifying
-2016-09-25 TBD | Warm Up
-2016-09-25 TBD | Race | Winner: Jorge Navarro | Team: Honda
+2016-09-23 07:00 UTC | Free Practice 1
+2016-09-23 11:10 UTC | Free Practice 2
+2016-09-24 07:00 UTC | Free Practice 3
+2016-09-24 10:35 UTC | Qualifying
+2016-09-25 06:40 UTC | Warm Up
+2016-09-25 09:00 UTC | Race | Winner: Jorge Navarro | Team: Honda
 
 Round 15 | Japanese motorcycle Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Motul Grand Prix of Japan | Class: Moto3
-2016-10-14 TBD | Free Practice 1
-2016-10-14 TBD | Free Practice 2
-2016-10-15 TBD | Free Practice 3
-2016-10-15 TBD | Qualifying
-2016-10-16 TBD | Warm Up
-2016-10-16 TBD | Race | Winner: Enea Bastianini | Team: Honda
+2016-10-14 00:00 UTC | Free Practice 1
+2016-10-14 04:10 UTC | Free Practice 2
+2016-10-15 00:00 UTC | Free Practice 3
+2016-10-15 03:35 UTC | Qualifying
+2016-10-15 23:40 UTC | Warm Up
+2016-10-16 02:00 UTC | Race | Winner: Enea Bastianini | Team: Honda
 
 Round 16 | Australian motorcycle Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: Michelin Australian Motorcycle Grand Prix | Class: Moto3
-2016-10-21 TBD | Free Practice 1
-2016-10-21 TBD | Free Practice 2
-2016-10-22 TBD | Free Practice 3
-2016-10-22 TBD | Qualifying
-2016-10-23 TBD | Warm Up
-2016-10-23 TBD | Race | Winner: Brad Binder | Team: KTM
+2016-10-20 23:00 UTC | Free Practice 1
+2016-10-21 03:10 UTC | Free Practice 2
+2016-10-21 23:00 UTC | Free Practice 3
+2016-10-22 02:35 UTC | Qualifying
+2016-10-22 23:40 UTC | Warm Up
+2016-10-23 02:00 UTC | Race | Winner: Brad Binder | Team: KTM
 
 Round 17 | Malaysian motorcycle Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Shell Malaysia Motorcycle Grand Prix | Class: Moto3
-2016-10-28 TBD | Free Practice 1
-2016-10-28 TBD | Free Practice 2
-2016-10-29 TBD | Free Practice 3
-2016-10-29 TBD | Qualifying
-2016-10-30 TBD | Warm Up
-2016-10-30 TBD | Race | Winner: Francesco Bagnaia | Team: Mahindra
+2016-10-28 01:00 UTC | Free Practice 1
+2016-10-28 05:10 UTC | Free Practice 2
+2016-10-29 01:00 UTC | Free Practice 3
+2016-10-29 04:35 UTC | Qualifying
+2016-10-30 01:40 UTC | Warm Up
+2016-10-30 04:00 UTC | Race | Winner: Francesco Bagnaia | Team: Mahindra
 
 Round 18 | Valencian Community motorcycle Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Motul de la Comunitat Valenciana | Class: Moto3
-2016-11-11 TBD | Free Practice 1
-2016-11-11 TBD | Free Practice 2
-2016-11-12 TBD | Free Practice 3
-2016-11-12 TBD | Qualifying
-2016-11-13 TBD | Warm Up
-2016-11-13 TBD | Race | Winner: Brad Binder | Team: KTM
+2016-11-11 08:00 UTC | Free Practice 1
+2016-11-11 12:10 UTC | Free Practice 2
+2016-11-12 08:00 UTC | Free Practice 3
+2016-11-12 11:35 UTC | Qualifying
+2016-11-13 07:40 UTC | Warm Up
+2016-11-13 10:00 UTC | Race | Winner: Brad Binder | Team: KTM

@@ -4,145 +4,145 @@
 # Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
 
 Round 1 | Qatar motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Grand Prix of Qatar | Class: Moto3
-2017-03-24 TBD | Free Practice 1
-2017-03-24 TBD | Free Practice 2
-2017-03-25 TBD | Free Practice 3
-2017-03-25 TBD | Qualifying
-2017-03-26 TBD | Warm Up
-2017-03-26 TBD | Race | Winner: Joan Mir | Team: Honda
+2017-03-23 15:00 UTC | Free Practice 1
+2017-03-23 17:55 UTC | Free Practice 2
+2017-03-24 16:00 UTC | Free Practice 3
+2017-03-25 15:00 UTC | Qualifying
+2017-03-26 12:50 UTC | Warm Up
+2017-03-26 15:00 UTC | Race | Winner: Joan Mir | Team: Honda
 
 Round 2 | Argentine Republic motorcycle Grand Prix | Autódromo Termas de Río Hondo | Termas de Río Hondo | Country: AR | Official: Gran Premio Motul de la República Argentina | Class: Moto3
-2017-04-07 TBD | Free Practice 1
-2017-04-07 TBD | Free Practice 2
-2017-04-08 TBD | Free Practice 3
-2017-04-08 TBD | Qualifying
-2017-04-09 TBD | Warm Up
-2017-04-09 TBD | Race | Winner: Joan Mir | Team: Honda
+2017-04-07 12:00 UTC | Free Practice 1
+2017-04-07 16:10 UTC | Free Practice 2
+2017-04-08 12:00 UTC | Free Practice 3
+2017-04-08 15:35 UTC | Qualifying
+2017-04-09 12:40 UTC | Warm Up
+2017-04-09 16:00 UTC | Race | Winner: Joan Mir | Team: Honda
 
 Round 3 | Motorcycle Grand Prix of the Americas | Circuit of the Americas | Austin | Country: US | Official: Red Bull Grand Prix of the Americas | Class: Moto3
 2017-04-21 TBD | Free Practice 1
 2017-04-21 TBD | Free Practice 2
 2017-04-22 TBD | Free Practice 3
-2017-04-22 TBD | Qualifying
+2017-04-22 17:35 UTC | Qualifying | Approx
 2017-04-23 TBD | Warm Up
-2017-04-23 TBD | Race | Winner: Romano Fenati | Team: Honda
+2017-04-23 16:00 UTC | Race | Winner: Romano Fenati | Team: Honda
 
 Round 4 | Spanish motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio Red Bull de España | Class: Moto3
-2017-05-05 TBD | Free Practice 1
-2017-05-05 TBD | Free Practice 2
-2017-05-06 TBD | Free Practice 3
-2017-05-06 TBD | Qualifying
-2017-05-07 TBD | Warm Up
-2017-05-07 TBD | Race | Winner: Arón Canet | Team: Honda
+2017-05-05 07:00 UTC | Free Practice 1
+2017-05-05 11:10 UTC | Free Practice 2
+2017-05-06 07:00 UTC | Free Practice 3
+2017-05-06 10:35 UTC | Qualifying
+2017-05-07 06:40 UTC | Warm Up
+2017-05-07 09:00 UTC | Race | Winner: Arón Canet | Team: Honda
 
 Round 5 | French motorcycle Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: HJC Helmets Grand Prix de France | Class: Moto3
 2017-05-19 TBD | Free Practice 1
 2017-05-19 TBD | Free Practice 2
 2017-05-20 TBD | Free Practice 3
-2017-05-20 TBD | Qualifying
+2017-05-20 10:35 UTC | Qualifying | Approx
 2017-05-21 TBD | Warm Up
-2017-05-21 TBD | Race | Winner: Joan Mir | Team: Honda
+2017-05-21 09:00 UTC | Race | Winner: Joan Mir | Team: Honda
 
 Round 6 | Italian motorcycle Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio d'Italia Oakley | Class: Moto3
-2017-06-02 TBD | Free Practice 1
-2017-06-02 TBD | Free Practice 2
-2017-06-03 TBD | Free Practice 3
-2017-06-03 TBD | Qualifying
-2017-06-04 TBD | Warm Up
-2017-06-04 TBD | Race | Winner: Andrea Migno | Team: KTM
+2017-06-02 07:00 UTC | Free Practice 1
+2017-06-02 11:10 UTC | Free Practice 2
+2017-06-03 07:00 UTC | Free Practice 3
+2017-06-03 10:35 UTC | Qualifying
+2017-06-04 06:40 UTC | Warm Up
+2017-06-04 09:00 UTC | Race | Winner: Andrea Migno | Team: KTM
 
 Round 7 | Catalan motorcycle Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Gran Premi Monster Energy de Catalunya | Class: Moto3
-2017-06-09 TBD | Free Practice 1
-2017-06-09 TBD | Free Practice 2
-2017-06-10 TBD | Free Practice 3
-2017-06-10 TBD | Qualifying
-2017-06-11 TBD | Warm Up
-2017-06-11 TBD | Race | Winner: Joan Mir | Team: Honda
+2017-06-09 07:00 UTC | Free Practice 1
+2017-06-09 11:10 UTC | Free Practice 2
+2017-06-10 07:00 UTC | Free Practice 3
+2017-06-10 10:35 UTC | Qualifying
+2017-06-11 06:40 UTC | Warm Up
+2017-06-11 09:00 UTC | Race | Winner: Joan Mir | Team: Honda
 
 Round 8 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Motul TT Assen | Class: Moto3
-2017-06-23 TBD | Free Practice 1
-2017-06-23 TBD | Free Practice 2
-2017-06-24 TBD | Free Practice 3
-2017-06-24 TBD | Qualifying
-2017-06-25 TBD | Warm Up
-2017-06-25 TBD | Race | Winner: Arón Canet | Team: Honda
+2017-06-23 07:00 UTC | Free Practice 1
+2017-06-23 11:10 UTC | Free Practice 2
+2017-06-24 07:00 UTC | Free Practice 3
+2017-06-24 10:35 UTC | Qualifying
+2017-06-25 06:40 UTC | Warm Up
+2017-06-25 09:00 UTC | Race | Winner: Arón Canet | Team: Honda
 
 Round 9 | German motorcycle Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: GoPro Motorrad Grand Prix Deutschland | Class: Moto3
-2017-06-30 TBD | Free Practice 1
-2017-06-30 TBD | Free Practice 2
-2017-07-01 TBD | Free Practice 3
-2017-07-01 TBD | Qualifying
-2017-07-02 TBD | Warm Up
-2017-07-02 TBD | Race | Winner: Joan Mir | Team: Honda
+2017-06-30 07:00 UTC | Free Practice 1
+2017-06-30 11:10 UTC | Free Practice 2
+2017-07-01 07:00 UTC | Free Practice 3
+2017-07-01 10:35 UTC | Qualifying
+2017-07-02 06:40 UTC | Warm Up
+2017-07-02 09:00 UTC | Race | Winner: Joan Mir | Team: Honda
 
 Round 10 | Czech Republic motorcycle Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Monster Energy Grand Prix České republiky | Class: Moto3
-2017-08-04 TBD | Free Practice 1
-2017-08-04 TBD | Free Practice 2
-2017-08-05 TBD | Free Practice 3
-2017-08-05 TBD | Qualifying
-2017-08-06 TBD | Warm Up
-2017-08-06 TBD | Race | Winner: Joan Mir | Team: Honda
+2017-08-04 07:00 UTC | Free Practice 1
+2017-08-04 11:10 UTC | Free Practice 2
+2017-08-05 07:00 UTC | Free Practice 3
+2017-08-05 10:35 UTC | Qualifying
+2017-08-06 06:40 UTC | Warm Up
+2017-08-06 09:00 UTC | Race | Winner: Joan Mir | Team: Honda
 
 Round 11 | Austrian motorcycle Grand Prix | Red Bull Ring | Spielberg | Country: AT | Official: NeroGiardini Motorrad Grand Prix von Österreich | Class: Moto3
 2017-08-11 TBD | Free Practice 1
 2017-08-11 TBD | Free Practice 2
 2017-08-12 TBD | Free Practice 3
-2017-08-12 TBD | Qualifying
+2017-08-12 10:35 UTC | Qualifying | Approx
 2017-08-13 TBD | Warm Up
-2017-08-13 TBD | Race | Winner: Joan Mir | Team: Honda
+2017-08-13 09:00 UTC | Race | Winner: Joan Mir | Team: Honda
 
 Round 12 | British motorcycle Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: Octo British Grand Prix | Class: Moto3
-2017-08-25 TBD | Free Practice 1
-2017-08-25 TBD | Free Practice 2
-2017-08-26 TBD | Free Practice 3
-2017-08-26 TBD | Qualifying
-2017-08-27 TBD | Warm Up
-2017-08-27 TBD | Race | Winner: Arón Canet | Team: Honda
+2017-08-25 08:00 UTC | Free Practice 1
+2017-08-25 12:10 UTC | Free Practice 2
+2017-08-26 08:00 UTC | Free Practice 3
+2017-08-26 11:35 UTC | Qualifying
+2017-08-27 09:00 UTC | Warm Up
+2017-08-27 11:40 UTC | Race | Winner: Arón Canet | Team: Honda
 
 Round 13 | San Marino and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio Tribul MasterCard di San Marino e della Riviera di Rimini | Class: Moto3
-2017-09-08 TBD | Free Practice 1
-2017-09-08 TBD | Free Practice 2
-2017-09-09 TBD | Free Practice 3
-2017-09-09 TBD | Qualifying
-2017-09-10 TBD | Warm Up
-2017-09-10 TBD | Race | Winner: Romano Fenati | Team: Honda
+2017-09-08 07:00 UTC | Free Practice 1
+2017-09-08 11:10 UTC | Free Practice 2
+2017-09-09 07:00 UTC | Free Practice 3
+2017-09-09 10:35 UTC | Qualifying
+2017-09-10 06:40 UTC | Warm Up
+2017-09-10 09:00 UTC | Race | Winner: Romano Fenati | Team: Honda
 
 Round 14 | Aragon motorcycle Grand Prix | MotorLand Aragón | Alcañiz | Country: ES | Official: Gran Premio Movistar de Aragón | Class: Moto3
 2017-09-22 TBD | Free Practice 1
 2017-09-22 TBD | Free Practice 2
 2017-09-23 TBD | Free Practice 3
-2017-09-23 TBD | Qualifying
+2017-09-23 10:35 UTC | Qualifying | Approx
 2017-09-24 TBD | Warm Up
-2017-09-24 TBD | Race | Winner: Joan Mir | Team: Honda
+2017-09-24 09:00 UTC | Race | Winner: Joan Mir | Team: Honda
 
 Round 15 | Japanese motorcycle Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Motul Grand Prix of Japan | Class: Moto3
 2017-10-13 TBD | Free Practice 1
 2017-10-13 TBD | Free Practice 2
 2017-10-14 TBD | Free Practice 3
-2017-10-14 TBD | Qualifying
+2017-10-14 04:00 UTC | Qualifying | Approx
 2017-10-15 TBD | Warm Up
-2017-10-15 TBD | Race | Winner: Romano Fenati | Team: Honda
+2017-10-15 02:00 UTC | Race | Winner: Romano Fenati | Team: Honda
 
 Round 16 | Australian motorcycle Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: Michelin Australian Motorcycle Grand Prix | Class: Moto3
-2017-10-20 TBD | Free Practice 1
-2017-10-20 TBD | Free Practice 2
-2017-10-21 TBD | Free Practice 3
-2017-10-21 TBD | Qualifying
-2017-10-22 TBD | Warm Up
-2017-10-22 TBD | Race | Winner: Joan Mir | Team: Honda
+2017-10-19 23:00 UTC | Free Practice 1
+2017-10-20 03:10 UTC | Free Practice 2
+2017-10-20 23:00 UTC | Free Practice 3
+2017-10-21 02:35 UTC | Qualifying
+2017-10-21 23:40 UTC | Warm Up
+2017-10-22 02:00 UTC | Race | Winner: Joan Mir | Team: Honda
 
 Round 17 | Malaysian motorcycle Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Shell Malaysia Motorcycle Grand Prix | Class: Moto3
 2017-10-27 TBD | Free Practice 1
 2017-10-27 TBD | Free Practice 2
 2017-10-28 TBD | Free Practice 3
-2017-10-28 TBD | Qualifying
+2017-10-28 04:35 UTC | Qualifying
 2017-10-29 TBD | Warm Up
-2017-10-29 TBD | Race | Winner: Joan Mir | Team: Honda
+2017-10-29 04:00 UTC | Race | Winner: Joan Mir | Team: Honda
 
 Round 18 | Valencian Community motorcycle Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Motul de la Comunitat Valenciana | Class: Moto3
-2017-11-10 TBD | Free Practice 1
-2017-11-10 TBD | Free Practice 2
-2017-11-11 TBD | Free Practice 3
-2017-11-11 TBD | Qualifying
-2017-11-12 TBD | Warm Up
-2017-11-12 TBD | Race | Winner: Jorge Martín | Team: Honda
+2017-11-10 08:00 UTC | Free Practice 1
+2017-11-10 12:10 UTC | Free Practice 2
+2017-11-11 08:00 UTC | Free Practice 3
+2017-11-11 11:35 UTC | Qualifying
+2017-11-12 07:40 UTC | Warm Up
+2017-11-12 10:00 UTC | Race | Winner: Jorge Martín | Team: Honda

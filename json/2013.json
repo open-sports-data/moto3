@@ -15,38 +15,38 @@
         {
           "session": "FP1",
           "display": "Free Practice 1",
-          "date": "2013-04-05",
-          "time": null
+          "date": "2013-04-04",
+          "time": "15:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2013-04-05",
-          "time": null
+          "date": "2013-04-04",
+          "time": "17:55"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
-          "date": "2013-04-06",
-          "time": null
+          "date": "2013-04-05",
+          "time": "16:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-04-06",
-          "time": null
+          "time": "15:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
-          "date": "2013-04-07",
-          "time": null
+          "date": "2013-04-06",
+          "time": "18:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2013-04-07",
-          "time": null,
+          "time": "16:00",
           "result": {
             "winner": "Luis Salom",
             "team": "KTM"
@@ -72,37 +72,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2013-04-19",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2013-04-19",
-          "time": null
+          "time": "18:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2013-04-20",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-04-20",
-          "time": null
+          "time": "17:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2013-04-21",
-          "time": null
+          "time": "13:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2013-04-21",
-          "time": null,
+          "time": "16:00",
           "result": {
             "winner": "Álex Rins",
             "team": "KTM"
@@ -128,37 +128,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2013-05-03",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2013-05-03",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2013-05-04",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-05-04",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2013-05-05",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2013-05-05",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Maverick Viñales",
             "team": "KTM"
@@ -184,37 +184,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2013-05-17",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2013-05-17",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2013-05-18",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-05-18",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2013-05-19",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2013-05-19",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Maverick Viñales",
             "team": "KTM"
@@ -240,37 +240,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2013-05-31",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2013-05-31",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2013-06-01",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-06-01",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2013-06-02",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2013-06-02",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Luis Salom",
             "team": "KTM"
@@ -296,37 +296,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2013-06-14",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2013-06-14",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2013-06-15",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-06-15",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2013-06-16",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2013-06-16",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Luis Salom",
             "team": "KTM"
@@ -352,37 +352,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2013-06-27",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2013-06-27",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2013-06-28",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-06-28",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2013-06-29",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2013-06-29",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Luis Salom",
             "team": "KTM"
@@ -408,37 +408,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2013-07-12",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2013-07-12",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2013-07-13",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-07-13",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2013-07-14",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2013-07-14",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Álex Rins",
             "team": "KTM"
@@ -464,37 +464,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2013-08-16",
-          "time": null
+          "time": "13:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2013-08-16",
-          "time": null
+          "time": "17:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2013-08-17",
-          "time": null
+          "time": "13:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-08-17",
-          "time": null
+          "time": "16:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2013-08-18",
-          "time": null
+          "time": "12:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2013-08-18",
-          "time": null,
+          "time": "15:00",
           "result": {
             "winner": "Álex Rins",
             "team": "KTM"
@@ -520,37 +520,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2013-08-23",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2013-08-23",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2013-08-24",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-08-24",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2013-08-25",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2013-08-25",
-          "time": null,
+          "time": "12:30",
           "result": {
             "winner": "Luis Salom",
             "team": "KTM"
@@ -576,37 +576,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2013-08-30",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2013-08-30",
-          "time": null
+          "time": "12:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2013-08-31",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-08-31",
-          "time": null
+          "time": "11:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2013-09-01",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2013-09-01",
-          "time": null,
+          "time": "13:30",
           "result": {
             "winner": "Luis Salom",
             "team": "KTM"
@@ -650,7 +650,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-09-14",
-          "time": null
+          "time": "10:35",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -662,7 +663,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2013-09-15",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Álex Rins",
             "team": "KTM"
@@ -706,7 +707,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-09-28",
-          "time": null
+          "time": "10:35",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -718,7 +720,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2013-09-29",
-          "time": null,
+          "time": "09:00",
+          "approx": true,
           "result": {
             "winner": "Álex Rins",
             "team": "KTM"
@@ -762,7 +765,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-10-12",
-          "time": null
+          "time": "04:35",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -774,7 +778,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2013-10-13",
-          "time": null,
+          "time": "04:00",
+          "approx": true,
           "result": {
             "winner": "Luis Salom",
             "team": "KTM"
@@ -818,7 +823,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-10-19",
-          "time": null
+          "time": "02:35",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -830,7 +836,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2013-10-20",
-          "time": null,
+          "time": "02:00",
+          "approx": true,
           "result": {
             "winner": "Álex Rins",
             "team": "KTM"
@@ -874,7 +881,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-10-26",
-          "time": null
+          "time": "04:00",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -886,7 +894,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2013-10-27",
-          "time": null,
+          "time": "02:00",
+          "approx": true,
           "result": {
             "winner": "Álex Márquez",
             "team": "KTM"
@@ -930,7 +939,7 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2013-11-09",
-          "time": null
+          "time": "11:35"
         },
         {
           "session": "WUP",
@@ -942,7 +951,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2013-11-10",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Maverick Viñales",
             "team": "KTM"

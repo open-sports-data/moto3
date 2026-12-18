@@ -22,13 +22,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-04-10",
-          "time": null
+          "time": "19:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-04-11",
-          "time": null,
+          "time": "17:00",
           "result": {
             "winner": "Nicolás Terol",
             "team": "Aprilia"
@@ -60,13 +60,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-05-01",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-05-02",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Pol Espargaró",
             "team": "Derbi"
@@ -98,13 +98,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-05-22",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-05-23",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Pol Espargaró",
             "team": "Derbi"
@@ -136,13 +136,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-06-05",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-06-06",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Marc Márquez",
             "team": "Derbi"
@@ -174,13 +174,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-06-19",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-06-20",
-          "time": null,
+          "time": "13:30",
           "result": {
             "winner": "Marc Márquez",
             "team": "Derbi"
@@ -212,13 +212,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-06-25",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-06-26",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Marc Márquez",
             "team": "Derbi"
@@ -250,13 +250,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-07-03",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-07-04",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Marc Márquez",
             "team": "Derbi"
@@ -288,13 +288,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-07-17",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-07-18",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Marc Márquez",
             "team": "Derbi"
@@ -326,13 +326,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-08-14",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-08-15",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Nicolás Terol",
             "team": "Aprilia"
@@ -364,13 +364,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-08-28",
-          "time": null
+          "time": "17:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-08-29",
-          "time": null,
+          "time": "16:00",
           "result": {
             "winner": "Nicolás Terol",
             "team": "Aprilia"
@@ -402,13 +402,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-09-04",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-09-05",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Marc Márquez",
             "team": "Derbi"
@@ -440,13 +440,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-09-18",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-09-19",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Pol Espargaró",
             "team": "Derbi"
@@ -478,13 +478,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-10-02",
-          "time": null
+          "time": "04:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-10-03",
-          "time": null,
+          "time": "03:00",
           "result": {
             "winner": "Marc Márquez",
             "team": "Derbi"
@@ -516,13 +516,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-10-09",
-          "time": null
+          "time": "05:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-10-10",
-          "time": null,
+          "time": "05:00",
           "result": {
             "winner": "Marc Márquez",
             "team": "Derbi"
@@ -554,13 +554,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-10-16",
-          "time": null
+          "time": "02:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-10-17",
-          "time": null,
+          "time": "02:00",
           "result": {
             "winner": "Marc Márquez",
             "team": "Derbi"
@@ -592,13 +592,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-10-30",
-          "time": null
+          "time": "12:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-10-31",
-          "time": null,
+          "time": "14:30",
           "result": {
             "winner": "Marc Márquez",
             "team": "Derbi"
@@ -630,13 +631,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-11-06",
-          "time": null
+          "time": "12:05"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-11-07",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Bradley Smith",
             "team": "Aprilia"

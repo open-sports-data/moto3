@@ -22,13 +22,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-04-09",
-          "time": null
+          "time": "11:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-04-10",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Marco Simoncelli",
             "team": "Nocable.it Race"
@@ -60,13 +61,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-04-16",
-          "time": null
+          "time": "12:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-04-17",
-          "time": null,
+          "time": "13:30",
           "result": {
             "winner": "Mika Kallio",
             "team": "Red Bull KTM GP125"
@@ -98,13 +100,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-04-30",
-          "time": null
+          "time": "05:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-05-01",
-          "time": null,
+          "time": "04:30",
           "result": {
             "winner": "Mattia Pasini",
             "team": "Totti Top Sport – NGS"
@@ -136,13 +139,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-05-14",
-          "time": null
+          "time": "11:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-05-15",
-          "time": null,
+          "time": "09:20",
           "result": {
             "winner": "Thomas Lüthi",
             "team": "Elit Grand Prix"
@@ -174,13 +178,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-06-04",
-          "time": null
+          "time": "11:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-06-05",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Gábor Talmácsi",
             "team": "Red Bull KTM GP125"
@@ -212,13 +217,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-06-11",
-          "time": null
+          "time": "11:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-06-12",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Mattia Pasini",
             "team": "Totti Top Sport – NGS"
@@ -250,13 +256,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-06-24",
-          "time": null
+          "time": "10:35",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-06-25",
-          "time": null,
+          "time": "13:30",
           "result": {
             "winner": "Gábor Talmácsi",
             "team": "Red Bull KTM GP125"
@@ -288,13 +295,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-07-23",
-          "time": null
+          "time": "12:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-07-24",
-          "time": null,
+          "time": "11:30",
           "result": {
             "winner": "Julián Simón",
             "team": "Red Bull KTM GP125"
@@ -326,13 +334,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-07-30",
-          "time": null
+          "time": "11:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-07-31",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Mika Kallio",
             "team": "Red Bull KTM GP125"
@@ -364,13 +373,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-08-27",
-          "time": null
+          "time": "11:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-08-28",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Thomas Lüthi",
             "team": "Elit Grand Prix"
@@ -402,13 +412,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-09-17",
-          "time": null
+          "time": "04:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-09-18",
-          "time": null,
+          "time": "02:00",
           "result": {
             "winner": "Mika Kallio",
             "team": "Red Bull KTM GP125"
@@ -440,13 +451,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-09-24",
-          "time": null
+          "time": "05:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-09-25",
-          "time": null,
+          "time": "04:00",
           "result": {
             "winner": "Thomas Lüthi",
             "team": "Elit Grand Prix"
@@ -478,13 +490,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-09-30",
-          "time": null
+          "time": "10:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-10-01",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Gábor Talmácsi",
             "team": "Red Bull KTM GP125"
@@ -516,13 +529,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-10-15",
-          "time": null
+          "time": "03:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-10-16",
-          "time": null,
+          "time": "01:30",
           "result": {
             "winner": "Thomas Lüthi",
             "team": "Elit Grand Prix"
@@ -554,13 +568,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-10-22",
-          "time": null
+          "time": "10:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-10-23",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Mike Di Meglio",
             "team": "Kopron Racing World"
@@ -592,13 +607,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-11-05",
-          "time": null
+          "time": "12:00",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-11-06",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Mika Kallio",
             "team": "Red Bull KTM GP125"

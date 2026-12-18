@@ -15,38 +15,38 @@
         {
           "session": "FP1",
           "display": "Free Practice 1",
-          "date": "2016-03-18",
-          "time": null
+          "date": "2016-03-17",
+          "time": "15:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2016-03-18",
-          "time": null
+          "date": "2016-03-17",
+          "time": "17:55"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
-          "date": "2016-03-19",
-          "time": null
+          "date": "2016-03-18",
+          "time": "16:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-03-19",
-          "time": null
+          "time": "15:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2016-03-20",
-          "time": null
+          "time": "12:50"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2016-03-20",
-          "time": null,
+          "time": "15:00",
           "result": {
             "winner": "Niccolò Antonelli",
             "team": "Honda"
@@ -72,37 +72,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2016-04-01",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2016-04-01",
-          "time": null
+          "time": "16:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2016-04-02",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-04-02",
-          "time": null
+          "time": "15:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2016-04-03",
-          "time": null
+          "time": "12:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2016-04-03",
-          "time": null,
+          "time": "16:00",
           "result": {
             "winner": "Khairul Idham Pawi",
             "team": "Honda"
@@ -146,7 +146,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-04-09",
-          "time": null
+          "time": "17:35",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -158,7 +159,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2016-04-10",
-          "time": null,
+          "time": "16:00",
           "result": {
             "winner": "Romano Fenati",
             "team": "KTM"
@@ -184,37 +185,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2016-04-22",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2016-04-22",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2016-04-23",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-04-23",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2016-04-24",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2016-04-24",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Brad Binder",
             "team": "KTM"
@@ -240,37 +241,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2016-05-06",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2016-05-06",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2016-05-07",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-05-07",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2016-05-08",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2016-05-08",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Brad Binder",
             "team": "KTM"
@@ -296,37 +297,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2016-05-20",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2016-05-20",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2016-05-21",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-05-21",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2016-05-22",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2016-05-22",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Brad Binder",
             "team": "KTM"
@@ -352,37 +353,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2016-06-03",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2016-06-03",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2016-06-04",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-06-04",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2016-06-05",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2016-06-05",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Jorge Navarro",
             "team": "Honda"
@@ -426,7 +427,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-06-25",
-          "time": null
+          "time": "10:35",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -438,7 +440,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2016-06-26",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Francesco Bagnaia",
             "team": "Mahindra"
@@ -464,37 +466,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2016-07-15",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2016-07-15",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2016-07-16",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-07-16",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2016-07-17",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2016-07-17",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Khairul Idham Pawi",
             "team": "Honda"
@@ -520,37 +522,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2016-08-12",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2016-08-12",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2016-08-13",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-08-13",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2016-08-14",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2016-08-14",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Joan Mir",
             "team": "KTM"
@@ -576,37 +578,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2016-08-19",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2016-08-19",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2016-08-20",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-08-20",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2016-08-21",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2016-08-21",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "John McPhee",
             "team": "Peugeot"
@@ -632,37 +634,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2016-09-02",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2016-09-02",
-          "time": null
+          "time": "12:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2016-09-03",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-09-03",
-          "time": null
+          "time": "11:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2016-09-04",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2016-09-04",
-          "time": null,
+          "time": "11:30",
           "result": {
             "winner": "Brad Binder",
             "team": "KTM"
@@ -688,37 +690,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2016-09-09",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2016-09-09",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2016-09-10",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-09-10",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2016-09-11",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2016-09-11",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Brad Binder",
             "team": "KTM"
@@ -744,37 +746,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2016-09-23",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2016-09-23",
-          "time": null
+          "time": "11:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2016-09-24",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-09-24",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2016-09-25",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2016-09-25",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Jorge Navarro",
             "team": "Honda"
@@ -800,37 +802,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2016-10-14",
-          "time": null
+          "time": "00:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2016-10-14",
-          "time": null
+          "time": "04:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2016-10-15",
-          "time": null
+          "time": "00:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-10-15",
-          "time": null
+          "time": "03:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
-          "date": "2016-10-16",
-          "time": null
+          "date": "2016-10-15",
+          "time": "23:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2016-10-16",
-          "time": null,
+          "time": "02:00",
           "result": {
             "winner": "Enea Bastianini",
             "team": "Honda"
@@ -855,38 +857,38 @@
         {
           "session": "FP1",
           "display": "Free Practice 1",
-          "date": "2016-10-21",
-          "time": null
+          "date": "2016-10-20",
+          "time": "23:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2016-10-21",
-          "time": null
+          "time": "03:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
-          "date": "2016-10-22",
-          "time": null
+          "date": "2016-10-21",
+          "time": "23:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-10-22",
-          "time": null
+          "time": "02:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
-          "date": "2016-10-23",
-          "time": null
+          "date": "2016-10-22",
+          "time": "23:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2016-10-23",
-          "time": null,
+          "time": "02:00",
           "result": {
             "winner": "Brad Binder",
             "team": "KTM"
@@ -912,37 +914,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2016-10-28",
-          "time": null
+          "time": "01:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2016-10-28",
-          "time": null
+          "time": "05:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2016-10-29",
-          "time": null
+          "time": "01:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-10-29",
-          "time": null
+          "time": "04:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2016-10-30",
-          "time": null
+          "time": "01:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2016-10-30",
-          "time": null,
+          "time": "04:00",
           "result": {
             "winner": "Francesco Bagnaia",
             "team": "Mahindra"
@@ -968,37 +970,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2016-11-11",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2016-11-11",
-          "time": null
+          "time": "12:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2016-11-12",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2016-11-12",
-          "time": null
+          "time": "11:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2016-11-13",
-          "time": null
+          "time": "07:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2016-11-13",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Brad Binder",
             "team": "KTM"

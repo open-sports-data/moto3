@@ -4,172 +4,172 @@
 # Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
 
 Round 1 | Qatar motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: VisitQatar Grand Prix | Class: Moto3
-2019-03-08 TBD | Free Practice 1
-2019-03-08 TBD | Free Practice 2
-2019-03-09 TBD | Free Practice 3
-2019-03-09 TBD | Qualifying 1
-2019-03-09 TBD | Qualifying 2
-2019-03-10 TBD | Warm Up
-2019-03-10 TBD | Race | Winner: Kaito Toba | Team: Honda
+2019-03-08 10:50 UTC | Free Practice 1
+2019-03-08 15:10 UTC | Free Practice 2
+2019-03-09 10:25 UTC | Free Practice 3
+2019-03-09 14:30 UTC | Qualifying 1
+2019-03-09 14:55 UTC | Qualifying 2
+2019-03-10 11:40 UTC | Warm Up
+2019-03-10 14:00 UTC | Race | Winner: Kaito Toba | Team: Honda
 
 Round 2 | Argentine Republic motorcycle Grand Prix | Autódromo Termas de Río Hondo | Termas de Río Hondo | Country: AR | Official: Gran Premio Motul de la República Argentina | Class: Moto3
-2019-03-29 TBD | Free Practice 1
-2019-03-29 TBD | Free Practice 2
-2019-03-30 TBD | Free Practice 3
-2019-03-30 TBD | Qualifying 1
-2019-03-30 TBD | Qualifying 2
-2019-03-31 TBD | Warm Up
-2019-03-31 TBD | Race | Winner: Jaume Masiá | Team: KTM
+2019-03-29 12:00 UTC | Free Practice 1
+2019-03-29 16:15 UTC | Free Practice 2
+2019-03-30 12:00 UTC | Free Practice 3
+2019-03-30 15:35 UTC | Qualifying 1
+2019-03-30 16:00 UTC | Qualifying 2
+2019-03-31 12:40 UTC | Warm Up
+2019-03-31 15:00 UTC | Race | Winner: Jaume Masiá | Team: KTM
 
 Round 3 | Motorcycle Grand Prix of the Americas | Circuit of the Americas | Austin | Country: US | Official: Red Bull Grand Prix of The Americas | Class: Moto3
 2019-04-12 TBD | Free Practice 1
 2019-04-12 TBD | Free Practice 2
 2019-04-13 TBD | Free Practice 3
-2019-04-13 TBD | Qualifying 1
-2019-04-13 TBD | Qualifying 2
+2019-04-13 17:35 UTC | Qualifying 1
+2019-04-13 18:00 UTC | Qualifying 2
 2019-04-14 TBD | Warm Up
-2019-04-14 TBD | Race | Winner: Arón Canet | Team: KTM
+2019-04-14 16:00 UTC | Race | Winner: Arón Canet | Team: KTM
 
 Round 4 | Spanish motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio Red Bull de España | Class: Moto3
-2019-05-03 TBD | Free Practice 1
-2019-05-03 TBD | Free Practice 2
-2019-05-04 TBD | Free Practice 3
-2019-05-04 TBD | Qualifying 1
-2019-05-04 TBD | Qualifying 2
-2019-05-05 TBD | Warm Up
-2019-05-05 TBD | Race | Winner: Niccolò Antonelli | Team: Honda
+2019-05-03 07:00 UTC | Free Practice 1
+2019-05-03 11:15 UTC | Free Practice 2
+2019-05-04 07:00 UTC | Free Practice 3
+2019-05-04 10:35 UTC | Qualifying 1
+2019-05-04 11:00 UTC | Qualifying 2
+2019-05-05 06:40 UTC | Warm Up
+2019-05-05 09:00 UTC | Race | Winner: Niccolò Antonelli | Team: Honda
 
 Round 5 | French motorcycle Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Shark Helmets Grand Prix de France | Class: Moto3
-2019-05-17 TBD | Free Practice 1
-2019-05-17 TBD | Free Practice 2
-2019-05-18 TBD | Free Practice 3
-2019-05-18 TBD | Qualifying 1
-2019-05-18 TBD | Qualifying 2
-2019-05-19 TBD | Warm Up
-2019-05-19 TBD | Race | Winner: John McPhee | Team: Honda
+2019-05-17 07:00 UTC | Free Practice 1
+2019-05-17 11:15 UTC | Free Practice 2
+2019-05-18 07:00 UTC | Free Practice 3
+2019-05-18 10:35 UTC | Qualifying 1
+2019-05-18 11:00 UTC | Qualifying 2
+2019-05-19 06:40 UTC | Warm Up
+2019-05-19 09:00 UTC | Race | Winner: John McPhee | Team: Honda
 
 Round 6 | Italian motorcycle Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio d'Italia Oakley | Class: Moto3
-2019-05-31 TBD | Free Practice 1
-2019-05-31 TBD | Free Practice 2
-2019-06-01 TBD | Free Practice 3
-2019-06-01 TBD | Qualifying 1
-2019-06-01 TBD | Qualifying 2
-2019-06-02 TBD | Warm Up
-2019-06-02 TBD | Race | Winner: Tony Arbolino | Team: Honda
+2019-05-31 07:00 UTC | Free Practice 1
+2019-05-31 11:15 UTC | Free Practice 2
+2019-06-01 07:00 UTC | Free Practice 3
+2019-06-01 10:35 UTC | Qualifying 1
+2019-06-01 11:00 UTC | Qualifying 2
+2019-06-02 06:40 UTC | Warm Up
+2019-06-02 09:00 UTC | Race | Winner: Tony Arbolino | Team: Honda
 
 Round 7 | Catalan motorcycle Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Gran Premi Monster Energy de Catalunya | Class: Moto3
-2019-06-14 TBD | Free Practice 1
-2019-06-14 TBD | Free Practice 2
-2019-06-15 TBD | Free Practice 3
-2019-06-15 TBD | Qualifying 1
-2019-06-15 TBD | Qualifying 2
-2019-06-16 TBD | Warm Up
-2019-06-16 TBD | Race | Winner: Marcos Ramírez | Team: Honda
+2019-06-14 07:00 UTC | Free Practice 1
+2019-06-14 11:15 UTC | Free Practice 2
+2019-06-15 07:00 UTC | Free Practice 3
+2019-06-15 10:35 UTC | Qualifying 1
+2019-06-15 11:00 UTC | Qualifying 2
+2019-06-16 06:40 UTC | Warm Up
+2019-06-16 09:00 UTC | Race | Winner: Marcos Ramírez | Team: Honda
 
 Round 8 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Motul TT Assen | Class: Moto3
 2019-06-28 TBD | Free Practice 1
 2019-06-28 TBD | Free Practice 2
 2019-06-29 TBD | Free Practice 3
-2019-06-29 TBD | Qualifying 1
-2019-06-29 TBD | Qualifying 2
+2019-06-29 10:35 UTC | Qualifying 1
+2019-06-29 11:00 UTC | Qualifying 2
 2019-06-30 TBD | Warm Up
-2019-06-30 TBD | Race | Winner: Tony Arbolino | Team: Honda
+2019-06-30 09:00 UTC | Race | Winner: Tony Arbolino | Team: Honda
 
 Round 9 | German motorcycle Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: HJC Helmets Motorrad Grand Prix Deutschland | Class: Moto3
 2019-07-05 TBD | Free Practice 1
 2019-07-05 TBD | Free Practice 2
 2019-07-06 TBD | Free Practice 3
-2019-07-06 TBD | Qualifying 1
-2019-07-06 TBD | Qualifying 2
+2019-07-06 10:35 UTC | Qualifying 1
+2019-07-06 11:00 UTC | Qualifying 2
 2019-07-07 TBD | Warm Up
-2019-07-07 TBD | Race | Winner: Lorenzo Dalla Porta | Team: Honda
+2019-07-07 09:00 UTC | Race | Winner: Lorenzo Dalla Porta | Team: Honda
 
 Round 10 | Czech Republic motorcycle Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Monster Energy Grand Prix České republiky | Class: Moto3
 2019-08-02 TBD | Free Practice 1
 2019-08-02 TBD | Free Practice 2
 2019-08-03 TBD | Free Practice 3
-2019-08-03 TBD | Qualifying 1
-2019-08-03 TBD | Qualifying 2
+2019-08-03 10:35 UTC | Qualifying 1
+2019-08-03 11:00 UTC | Qualifying 2
 2019-08-04 TBD | Warm Up
-2019-08-04 TBD | Race | Winner: Arón Canet | Team: KTM
+2019-08-04 09:00 UTC | Race | Winner: Arón Canet | Team: KTM
 
 Round 11 | Austrian motorcycle Grand Prix | Red Bull Ring | Spielberg | Country: AT | Official: myWorld Motorrad Grand Prix von Österreich | Class: Moto3
 2019-08-09 TBD | Free Practice 1
 2019-08-09 TBD | Free Practice 2
 2019-08-10 TBD | Free Practice 3
-2019-08-10 TBD | Qualifying 1
-2019-08-10 TBD | Qualifying 2
+2019-08-10 10:35 UTC | Qualifying 1
+2019-08-10 11:00 UTC | Qualifying 2
 2019-08-11 TBD | Warm Up
-2019-08-11 TBD | Race | Winner: Romano Fenati | Team: Honda
+2019-08-11 09:00 UTC | Race | Winner: Romano Fenati | Team: Honda
 
 Round 12 | British motorcycle Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: GoPro British Grand Prix | Class: Moto3
 2019-08-23 TBD | Free Practice 1
 2019-08-23 TBD | Free Practice 2
 2019-08-24 TBD | Free Practice 3
-2019-08-24 TBD | Qualifying 1
-2019-08-24 TBD | Qualifying 2
+2019-08-24 11:35 UTC | Qualifying 1
+2019-08-24 12:00 UTC | Qualifying 2
 2019-08-25 TBD | Warm Up
-2019-08-25 TBD | Race | Winner: Marcos Ramírez | Team: Honda
+2019-08-25 10:20 UTC | Race | Winner: Marcos Ramírez | Team: Honda
 
 Round 13 | San Marino and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio Octo di San Marino e della Riviera di Rimini | Class: Moto3
 2019-09-13 TBD | Free Practice 1
 2019-09-13 TBD | Free Practice 2
 2019-09-14 TBD | Free Practice 3
-2019-09-14 TBD | Qualifying 1
-2019-09-14 TBD | Qualifying 2
+2019-09-14 10:35 UTC | Qualifying 1
+2019-09-14 11:00 UTC | Qualifying 2
 2019-09-15 TBD | Warm Up
-2019-09-15 TBD | Race | Winner: Tatsuki Suzuki | Team: Honda
+2019-09-15 09:00 UTC | Race | Winner: Tatsuki Suzuki | Team: Honda
 
 Round 14 | Aragon motorcycle Grand Prix | MotorLand Aragón | Alcañiz | Country: ES | Official: Gran Premio Michelin de Aragón | Class: Moto3
 2019-09-20 TBD | Free Practice 1
 2019-09-20 TBD | Free Practice 2
 2019-09-21 TBD | Free Practice 3
-2019-09-21 TBD | Qualifying 1
-2019-09-21 TBD | Qualifying 2
+2019-09-21 10:35 UTC | Qualifying 1
+2019-09-21 11:00 UTC | Qualifying 2
 2019-09-22 TBD | Warm Up
-2019-09-22 TBD | Race | Winner: Arón Canet | Team: KTM
+2019-09-22 09:20 UTC | Race | Winner: Arón Canet | Team: KTM
 
 Round 15 | Thailand motorcycle Grand Prix | Buriram International Circuit | Buriram | Country: TH | Official: PTT Thailand Grand Prix | Class: Moto3
 2019-10-04 TBD | Free Practice 1
 2019-10-04 TBD | Free Practice 2
 2019-10-05 TBD | Free Practice 3
-2019-10-05 TBD | Qualifying 1
-2019-10-05 TBD | Qualifying 2
+2019-10-05 05:35 UTC | Qualifying 1
+2019-10-05 06:00 UTC | Qualifying 2
 2019-10-06 TBD | Warm Up
-2019-10-06 TBD | Race | Winner: Albert Arenas | Team: KTM
+2019-10-06 04:00 UTC | Race | Winner: Albert Arenas | Team: KTM
 
 Round 16 | Japanese motorcycle Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Motul Grand Prix of Japan | Class: Moto3
-2019-10-18 TBD | Free Practice 1
-2019-10-18 TBD | Free Practice 2
-2019-10-19 TBD | Free Practice 3
-2019-10-19 TBD | Qualifying 1
-2019-10-19 TBD | Qualifying 2
-2019-10-20 TBD | Warm Up
-2019-10-20 TBD | Race | Winner: Lorenzo Dalla Porta | Team: Honda
+2019-10-18 00:00 UTC | Free Practice 1
+2019-10-18 04:15 UTC | Free Practice 2
+2019-10-19 00:00 UTC | Free Practice 3
+2019-10-19 03:35 UTC | Qualifying 1
+2019-10-19 04:00 UTC | Qualifying 2
+2019-10-19 23:40 UTC | Warm Up
+2019-10-20 03:00 UTC | Race | Winner: Lorenzo Dalla Porta | Team: Honda
 
 Round 17 | Australian motorcycle Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: Pramac Generac Australian Motorcycle Grand Prix | Class: Moto3
-2019-10-25 TBD | Free Practice 1
-2019-10-25 TBD | Free Practice 2
-2019-10-26 TBD | Free Practice 3
-2019-10-26 TBD | Qualifying 1
-2019-10-26 TBD | Qualifying 2
-2019-10-27 TBD | Warm Up
-2019-10-27 TBD | Race | Winner: Lorenzo Dalla Porta | Team: Honda
+2019-10-24 22:00 UTC | Free Practice 1
+2019-10-25 02:15 UTC | Free Practice 2
+2019-10-25 22:00 UTC | Free Practice 3
+2019-10-26 01:35 UTC | Qualifying 1
+2019-10-26 02:00 UTC | Qualifying 2
+2019-10-26 21:50 UTC | Warm Up
+2019-10-27 01:00 UTC | Race | Winner: Lorenzo Dalla Porta | Team: Honda
 
 Round 18 | Malaysian motorcycle Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Shell Malaysia Motorcycle Grand Prix | Class: Moto3
 2019-11-01 TBD | Free Practice 1
 2019-11-01 TBD | Free Practice 2
 2019-11-02 TBD | Free Practice 3
-2019-11-02 TBD | Qualifying 1
-2019-11-02 TBD | Qualifying 2
+2019-11-02 04:35 UTC | Qualifying 1
+2019-11-02 05:00 UTC | Qualifying 2
 2019-11-03 TBD | Warm Up
-2019-11-03 TBD | Race | Winner: Lorenzo Dalla Porta | Team: Honda
+2019-11-03 04:00 UTC | Race | Winner: Lorenzo Dalla Porta | Team: Honda
 
 Round 19 | Valencian Community motorcycle Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Motul de la Comunitat Valenciana | Class: Moto3
 2019-11-15 TBD | Free Practice 1
 2019-11-15 TBD | Free Practice 2
 2019-11-16 TBD | Free Practice 3
-2019-11-16 TBD | Qualifying 1
-2019-11-16 TBD | Qualifying 2
+2019-11-16 11:35 UTC | Qualifying 1
+2019-11-16 12:00 UTC | Qualifying 2
 2019-11-17 TBD | Warm Up
-2019-11-17 TBD | Race | Winner: Sergio García | Team: Honda
+2019-11-17 10:00 UTC | Race | Winner: Sergio García | Team: Honda

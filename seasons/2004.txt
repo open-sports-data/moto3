@@ -5,80 +5,80 @@
 
 Round 1 | South African Grand Prix | Phakisa Freeway | Odendaalsrus | Country: ZA | Official: betandwin.com Africa's Grand Prix | Class: 125cc
 2004-04-16 TBD | Practice
-2004-04-17 TBD | Qualifying
-2004-04-18 TBD | Race | Winner: Andrea Dovizioso | Team: Kopron Team Scot
+2004-04-17 11:00 UTC | Qualifying | Approx
+2004-04-18 09:15 UTC | Race | Winner: Andrea Dovizioso | Team: Kopron Team Scot
 
 Round 2 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio Marlboro de España | Class: 125cc
 2004-04-30 TBD | Practice
-2004-05-01 TBD | Qualifying
-2004-05-02 TBD | Race | Winner: Marco Simoncelli | Team: Rauch Bravo
+2004-05-01 11:00 UTC | Qualifying | Approx
+2004-05-02 09:15 UTC | Race | Winner: Marco Simoncelli | Team: Rauch Bravo
 
 Round 3 | French Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Grand Prix Polini de France | Class: 125cc
 2004-05-14 TBD | Practice
-2004-05-15 TBD | Qualifying
-2004-05-16 TBD | Race | Winner: Andrea Dovizioso | Team: Kopron Team Scot
+2004-05-15 11:00 UTC | Qualifying | Approx
+2004-05-16 09:15 UTC | Race | Winner: Andrea Dovizioso | Team: Kopron Team Scot
 
 Round 4 | Italian Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio Cinzano d'Italia | Class: 125cc
 2004-06-04 TBD | Practice
-2004-06-05 TBD | Qualifying
-2004-06-06 TBD | Race | Winner: Roberto Locatelli | Team: Safilo Carrera – LCR
+2004-06-05 11:00 UTC | Qualifying | Approx
+2004-06-06 09:15 UTC | Race | Winner: Roberto Locatelli | Team: Safilo Carrera – LCR
 
 Round 5 | Catalan Grand Prix | Circuit de Catalunya | Montmeló | Country: ES | Official: Gran Premi Gauloises de Catalunya | Class: 125cc
 2004-06-11 TBD | Practice
-2004-06-12 TBD | Qualifying
-2004-06-13 TBD | Race | Winner: Héctor Barberá | Team: Seedorf Racing
+2004-06-12 11:00 UTC | Qualifying | Approx
+2004-06-13 09:15 UTC | Race | Winner: Héctor Barberá | Team: Seedorf Racing
 
 Round 6 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Gauloises TT Assen | Class: 125cc
 2004-06-24 TBD | Practice
-2004-06-25 TBD | Qualifying
-2004-06-26 TBD | Race | Winner: Jorge Lorenzo | Team: Caja Madrid Derbi Racing
+2004-06-25 10:35 UTC | Qualifying | Approx
+2004-06-26 10:15 UTC | Race | Winner: Jorge Lorenzo | Team: Caja Madrid Derbi Racing
 
 Round 7 | Rio de Janeiro Grand Prix | Autódromo Internacional Nelson Piquet | Rio de Janeiro | Country: BR | Official: Cinzano Rio Grand Prix | Class: 125cc
 2004-07-02 TBD | Practice
-2004-07-03 TBD | Qualifying
-2004-07-04 TBD | Race | Winner: Héctor Barberá | Team: Seedorf Racing
+2004-07-03 16:00 UTC | Qualifying | Approx
+2004-07-04 16:00 UTC | Race | Winner: Héctor Barberá | Team: Seedorf Racing
 
 Round 8 | German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: Veltins Motorrad Grand Prix Deutschland | Class: 125cc
 2004-07-16 TBD | Practice
-2004-07-17 TBD | Qualifying
-2004-07-18 TBD | Race | Winner: Roberto Locatelli | Team: Safilo Carrera – LCR
+2004-07-17 11:00 UTC | Qualifying | Approx
+2004-07-18 09:15 UTC | Race | Winner: Roberto Locatelli | Team: Safilo Carrera – LCR
 
 Round 9 | British Grand Prix | Donington Park | Castle Donington | Country: GB | Official: Cinzano British Grand Prix | Class: 125cc
 2004-07-23 TBD | Practice
-2004-07-24 TBD | Qualifying
-2004-07-25 TBD | Race | Winner: Andrea Dovizioso | Team: Kopron Team Scot
+2004-07-24 12:00 UTC | Qualifying | Approx
+2004-07-25 11:45 UTC | Race | Winner: Andrea Dovizioso | Team: Kopron Team Scot
 
 Round 10 | Czech Republic Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Gauloises Grand Prix České republiky | Class: 125cc
 2004-08-20 TBD | Practice
-2004-08-21 TBD | Qualifying
-2004-08-22 TBD | Race | Winner: Jorge Lorenzo | Team: Caja Madrid Derbi Racing
+2004-08-21 11:00 UTC | Qualifying | Approx
+2004-08-22 09:15 UTC | Race | Winner: Jorge Lorenzo | Team: Caja Madrid Derbi Racing
 
 Round 11 | Portuguese Grand Prix | Autódromo do Estoril | Alcabideche | Country: PT | Official: Grande Prémio Marlboro de Portugal | Class: 125cc
 2004-09-03 TBD | Practice
-2004-09-04 TBD | Qualifying
-2004-09-05 TBD | Race | Winner: Héctor Barberá | Team: Seedorf Racing
+2004-09-04 12:00 UTC | Qualifying | Approx
+2004-09-05 10:15 UTC | Race | Winner: Héctor Barberá | Team: Seedorf Racing
 
 Round 12 | Japanese Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Camel Grand Prix of Japan | Class: 125cc
 2004-09-17 TBD | Practice
-2004-09-18 TBD | Qualifying
-2004-09-19 TBD | Race | Winner: Andrea Dovizioso | Team: Kopron Team Scot
+2004-09-18 04:00 UTC | Qualifying | Approx
+2004-09-19 02:15 UTC | Race | Winner: Andrea Dovizioso | Team: Kopron Team Scot
 
 Round 13 | Qatar Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Marlboro Grand Prix of Qatar | Class: 125cc
 2004-09-30 TBD | Practice
-2004-10-01 TBD | Qualifying
-2004-10-02 TBD | Race | Winner: Jorge Lorenzo | Team: Caja Madrid Derbi Racing
+2004-10-01 10:00 UTC | Qualifying | Approx
+2004-10-02 09:15 UTC | Race | Winner: Jorge Lorenzo | Team: Caja Madrid Derbi Racing
 
 Round 14 | Malaysian Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Marlboro Malaysian Motorcycle Grand Prix | Class: 125cc
 2004-10-08 TBD | Practice
-2004-10-09 TBD | Qualifying
-2004-10-10 TBD | Race | Winner: Casey Stoner | Team: Red Bull KTM
+2004-10-09 05:00 UTC | Qualifying | Approx
+2004-10-10 04:30 UTC | Race | Winner: Casey Stoner | Team: Red Bull KTM
 
 Round 15 | Australian Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: Cinzano Australian Grand Prix | Class: 125cc
 2004-10-15 TBD | Practice
-2004-10-16 TBD | Qualifying
-2004-10-17 TBD | Race | Winner: Andrea Dovizioso | Team: Kopron Team Scot
+2004-10-16 03:00 UTC | Qualifying | Approx
+2004-10-17 02:15 UTC | Race | Winner: Andrea Dovizioso | Team: Kopron Team Scot
 
 Round 16 | Valencian Community Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Marlboro Comunitat Valenciana | Class: 125cc
 2004-10-29 TBD | Practice
-2004-10-30 TBD | Qualifying
-2004-10-31 TBD | Race | Winner: Héctor Barberá | Team: Seedorf Racing
+2004-10-30 11:00 UTC | Qualifying | Approx
+2004-10-31 10:15 UTC | Race | Winner: Héctor Barberá | Team: Seedorf Racing

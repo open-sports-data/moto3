@@ -16,43 +16,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-03-26",
-          "time": null
+          "time": "10:50"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-03-26",
-          "time": null
+          "time": "15:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-03-27",
-          "time": null
+          "time": "10:25"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-03-27",
-          "time": null
+          "time": "14:30"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-03-27",
-          "time": null
+          "time": "14:55"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-03-28",
-          "time": null
+          "time": "11:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-03-28",
-          "time": null,
+          "time": "14:00",
           "result": {
             "winner": "Jaume Masià",
             "team": "Red Bull KTM Ajo"
@@ -78,43 +78,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-04-02",
-          "time": null
+          "time": "10:50"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-04-02",
-          "time": null
+          "time": "15:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-04-03",
-          "time": null
+          "time": "10:25"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-04-03",
-          "time": null
+          "time": "14:30"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-04-03",
-          "time": null
+          "time": "14:55"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-04-04",
-          "time": null
+          "time": "11:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-04-04",
-          "time": null,
+          "time": "14:00",
           "result": {
             "winner": "Pedro Acosta",
             "team": "Red Bull KTM Ajo"
@@ -140,43 +140,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-04-16",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-04-16",
-          "time": null
+          "time": "12:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-04-17",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-04-17",
-          "time": null
+          "time": "11:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-04-17",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-04-18",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-04-18",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Pedro Acosta",
             "team": "Red Bull KTM Ajo"
@@ -202,43 +202,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-04-30",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-04-30",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-05-01",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-05-01",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-05-01",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-05-02",
-          "time": null
+          "time": "06:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-05-02",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Pedro Acosta",
             "team": "Red Bull KTM Ajo"
@@ -264,43 +264,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-05-14",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-05-14",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-05-15",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-05-15",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-05-15",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-05-16",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-05-16",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Sergio García",
             "team": "Gaviota GasGas Aspar Team"
@@ -326,43 +326,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-05-28",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-05-28",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-05-29",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-05-29",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-05-29",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-05-30",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-05-30",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Dennis Foggia",
             "team": "Leopard Racing"
@@ -388,43 +388,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-06-04",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-06-04",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-06-05",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-06-05",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-06-05",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-06-06",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-06-06",
-          "time": null,
+          "time": "09:20",
           "result": {
             "winner": "Sergio García",
             "team": "Solunion GasGas Aspar Team"
@@ -450,43 +450,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-06-18",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-06-18",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-06-19",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-06-19",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-06-19",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-06-20",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-06-20",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Pedro Acosta",
             "team": "Red Bull KTM Ajo"
@@ -512,43 +512,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-06-25",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-06-25",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-06-26",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-06-26",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-06-26",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-06-27",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-06-27",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Dennis Foggia",
             "team": "Leopard Racing"
@@ -574,43 +574,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-08-06",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-08-06",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-08-07",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-08-07",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-08-07",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-08-08",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-08-08",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Pedro Acosta",
             "team": "Red Bull KTM Ajo"
@@ -636,43 +636,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-08-13",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-08-13",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-08-14",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-08-14",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-08-14",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-08-15",
-          "time": null
+          "time": "06:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-08-15",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Sergio García",
             "team": "Santander Consumer GasGas"
@@ -698,43 +698,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-08-27",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-08-27",
-          "time": null
+          "time": "12:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-08-28",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-08-28",
-          "time": null
+          "time": "11:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-08-28",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-08-29",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-08-29",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Romano Fenati",
             "team": "Sterilgarda Max Racing Team"
@@ -760,43 +760,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-09-10",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-09-10",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-09-11",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-09-11",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-09-11",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-09-12",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-09-12",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Dennis Foggia",
             "team": "Leopard Racing"
@@ -822,43 +822,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-09-17",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-09-17",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-09-18",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-09-18",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-09-18",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-09-19",
-          "time": null
+          "time": "06:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-09-19",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Dennis Foggia",
             "team": "Leopard Racing"
@@ -884,43 +884,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-10-01",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-10-01",
-          "time": null
+          "time": "18:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-10-02",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-10-02",
-          "time": null
+          "time": "17:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-10-02",
-          "time": null
+          "time": "18:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-10-03",
-          "time": null
+          "time": "13:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-10-03",
-          "time": null,
+          "time": "16:00",
           "result": {
             "winner": "Izan Guevara",
             "team": "Solunion GasGas Aspar Team"
@@ -946,43 +946,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-10-22",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-10-22",
-          "time": null
+          "time": "11:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-10-23",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-10-23",
-          "time": null
+          "time": "10:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-10-23",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-10-24",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-10-24",
-          "time": null,
+          "time": "09:00",
           "result": {
             "winner": "Dennis Foggia",
             "team": "Leopard Racing"
@@ -1008,43 +1008,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-11-05",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-11-05",
-          "time": null
+          "time": "13:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-11-06",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-11-06",
-          "time": null
+          "time": "12:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-11-06",
-          "time": null
+          "time": "13:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-11-07",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-11-07",
-          "time": null,
+          "time": "11:20",
           "result": {
             "winner": "Pedro Acosta",
             "team": "Red Bull KTM Ajo"
@@ -1070,43 +1070,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-11-12",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-11-12",
-          "time": null
+          "time": "12:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-11-13",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-11-13",
-          "time": null
+          "time": "11:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-11-13",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-11-14",
-          "time": null
+          "time": "07:40"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-11-14",
-          "time": null,
+          "time": "10:00",
           "result": {
             "winner": "Xavier Artigas",
             "team": "Leopard Racing"

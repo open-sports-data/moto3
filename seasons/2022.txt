@@ -4,181 +4,181 @@
 # Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
 
 Round 1 | Qatar motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Grand Prix of Qatar | Class: Moto3
-2022-03-04 TBD | Free Practice 1
-2022-03-04 TBD | Free Practice 2
-2022-03-05 TBD | Free Practice 3
-2022-03-05 TBD | Qualifying 1
-2022-03-05 TBD | Qualifying 2
-2022-03-06 TBD | Warm Up
-2022-03-06 TBD | Race | Winner: Andrea Migno | Team: Rivacold Snipers Team
+2022-03-04 08:50 UTC | Free Practice 1
+2022-03-04 13:10 UTC | Free Practice 2
+2022-03-05 08:25 UTC | Free Practice 3
+2022-03-05 12:30 UTC | Qualifying 1
+2022-03-05 12:55 UTC | Qualifying 2
+2022-03-06 10:00 UTC | Warm Up
+2022-03-06 12:00 UTC | Race | Winner: Andrea Migno | Team: Rivacold Snipers Team
 
 Round 2 | Indonesian motorcycle Grand Prix | Mandalika International Street Circuit | Mandalika | Country: ID | Official: Pertamina Grand Prix of Indonesia | Class: Moto3
-2022-03-18 TBD | Free Practice 1
-2022-03-18 TBD | Free Practice 2
-2022-03-19 TBD | Free Practice 3
-2022-03-19 TBD | Qualifying 1
-2022-03-19 TBD | Qualifying 2
-2022-03-20 TBD | Warm Up
-2022-03-20 TBD | Race | Winner: Dennis Foggia | Team: Leopard Racing
+2022-03-18 01:00 UTC | Free Practice 1
+2022-03-18 05:15 UTC | Free Practice 2
+2022-03-19 01:00 UTC | Free Practice 3
+2022-03-19 04:35 UTC | Qualifying 1
+2022-03-19 05:00 UTC | Qualifying 2
+2022-03-20 02:00 UTC | Warm Up
+2022-03-20 04:00 UTC | Race | Winner: Dennis Foggia | Team: Leopard Racing
 
 Round 3 | Argentine Republic motorcycle Grand Prix | Autódromo Termas de Río Hondo | Termas de Río Hondo | Country: AR | Official: Gran Premio Michelin de la República Argentina | Class: Moto3
-2022-04-01 TBD | Free Practice 1
-2022-04-01 TBD | Free Practice 2
+2022-04-02 11:15 UTC | Free Practice 1
+2022-04-02 13:25 UTC | Free Practice 2
 2022-04-02 TBD | Free Practice 3
-2022-04-02 TBD | Qualifying 1
-2022-04-02 TBD | Qualifying 2
-2022-04-03 TBD | Warm Up
-2022-04-03 TBD | Race | Winner: Sergio García | Team: Solunion GasGas Aspar Team
+2022-04-02 16:50 UTC | Qualifying 1
+2022-04-02 17:15 UTC | Qualifying 2
+2022-04-03 12:20 UTC | Warm Up
+2022-04-03 15:00 UTC | Race | Winner: Sergio García | Team: Solunion GasGas Aspar Team
 
 Round 4 | Motorcycle Grand Prix of the Americas | Circuit of the Americas | Austin | Country: US | Official: Red Bull Grand Prix of The Americas | Class: Moto3
-2022-04-08 TBD | Free Practice 1
-2022-04-08 TBD | Free Practice 2
-2022-04-09 TBD | Free Practice 3
-2022-04-09 TBD | Qualifying 1
-2022-04-09 TBD | Qualifying 2
-2022-04-10 TBD | Warm Up
-2022-04-10 TBD | Race | Winner: Jaume Masià | Team: Red Bull KTM Ajo
+2022-04-08 15:55 UTC | Free Practice 1
+2022-04-08 20:10 UTC | Free Practice 2
+2022-04-09 15:55 UTC | Free Practice 3
+2022-04-09 20:10 UTC | Qualifying 1
+2022-04-09 20:35 UTC | Qualifying 2
+2022-04-10 15:10 UTC | Warm Up
+2022-04-10 19:30 UTC | Race | Winner: Jaume Masià | Team: Red Bull KTM Ajo
 
 Round 5 | Portuguese motorcycle Grand Prix | Autódromo Internacional do Algarve | Portimão | Country: PT | Official: Grande Prémio Tissot de Portugal | Class: Moto3
-2022-04-22 TBD | Free Practice 1
-2022-04-22 TBD | Free Practice 2
-2022-04-23 TBD | Free Practice 3
-2022-04-23 TBD | Qualifying 1
-2022-04-23 TBD | Qualifying 2
-2022-04-24 TBD | Warm Up
-2022-04-24 TBD | Race | Winner: Sergio García | Team: Valresa GasGas Aspar Team
+2022-04-22 08:00 UTC | Free Practice 1
+2022-04-22 12:15 UTC | Free Practice 2
+2022-04-23 08:00 UTC | Free Practice 3
+2022-04-23 11:35 UTC | Qualifying 1
+2022-04-23 12:00 UTC | Qualifying 2
+2022-04-24 08:20 UTC | Warm Up
+2022-04-24 10:20 UTC | Race | Winner: Sergio García | Team: Valresa GasGas Aspar Team
 
 Round 6 | Spanish motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio Red Bull de España | Class: Moto3
-2022-04-29 TBD | Free Practice 1
-2022-04-29 TBD | Free Practice 2
-2022-04-30 TBD | Free Practice 3
-2022-04-30 TBD | Qualifying 1
-2022-04-30 TBD | Qualifying 2
-2022-05-01 TBD | Warm Up
-2022-05-01 TBD | Race | Winner: Izan Guevara | Team: Gaviota GasGas Aspar Team
+2022-04-29 07:00 UTC | Free Practice 1
+2022-04-29 11:15 UTC | Free Practice 2
+2022-04-30 07:00 UTC | Free Practice 3
+2022-04-30 10:35 UTC | Qualifying 1
+2022-04-30 11:00 UTC | Qualifying 2
+2022-05-01 07:00 UTC | Warm Up
+2022-05-01 09:00 UTC | Race | Winner: Izan Guevara | Team: Gaviota GasGas Aspar Team
 
 Round 7 | French motorcycle Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Shark Grand Prix de France | Class: Moto3
-2022-05-13 TBD | Free Practice 1
-2022-05-13 TBD | Free Practice 2
-2022-05-14 TBD | Free Practice 3
-2022-05-14 TBD | Qualifying 1
-2022-05-14 TBD | Qualifying 2
-2022-05-15 TBD | Warm Up
-2022-05-15 TBD | Race | Winner: Jaume Masià | Team: Red Bull KTM Ajo
+2022-05-13 07:00 UTC | Free Practice 1
+2022-05-13 11:15 UTC | Free Practice 2
+2022-05-14 07:00 UTC | Free Practice 3
+2022-05-14 10:35 UTC | Qualifying 1
+2022-05-14 11:00 UTC | Qualifying 2
+2022-05-15 07:00 UTC | Warm Up
+2022-05-15 09:00 UTC | Race | Winner: Jaume Masià | Team: Red Bull KTM Ajo
 
 Round 8 | Italian motorcycle Grand Prix | Mugello Circuit | Scarperia | Country: IT | Official: Gran Premio d'Italia Oakley | Class: Moto3
-2022-05-27 TBD | Free Practice 1
-2022-05-27 TBD | Free Practice 2
-2022-05-28 TBD | Free Practice 3
-2022-05-28 TBD | Qualifying 1
-2022-05-28 TBD | Qualifying 2
-2022-05-29 TBD | Warm Up
-2022-05-29 TBD | Race | Winner: Sergio García | Team: Valresa GasGas Aspar Team
+2022-05-27 07:00 UTC | Free Practice 1
+2022-05-27 11:15 UTC | Free Practice 2
+2022-05-28 07:00 UTC | Free Practice 3
+2022-05-28 10:35 UTC | Qualifying 1
+2022-05-28 11:00 UTC | Qualifying 2
+2022-05-29 07:00 UTC | Warm Up
+2022-05-29 09:00 UTC | Race | Winner: Sergio García | Team: Valresa GasGas Aspar Team
 
 Round 9 | Catalan motorcycle Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Gran Premi Monster Energy de Catalunya | Class: Moto3
-2022-06-03 TBD | Free Practice 1
-2022-06-03 TBD | Free Practice 2
-2022-06-04 TBD | Free Practice 3
-2022-06-04 TBD | Qualifying 1
-2022-06-04 TBD | Qualifying 2
-2022-06-05 TBD | Warm Up
-2022-06-05 TBD | Race | Winner: Izan Guevara | Team: Valresa GasGas Aspar Team
+2022-06-03 07:00 UTC | Free Practice 1
+2022-06-03 11:15 UTC | Free Practice 2
+2022-06-04 07:00 UTC | Free Practice 3
+2022-06-04 10:35 UTC | Qualifying 1
+2022-06-04 11:00 UTC | Qualifying 2
+2022-06-05 07:00 UTC | Warm Up
+2022-06-05 09:00 UTC | Race | Winner: Izan Guevara | Team: Valresa GasGas Aspar Team
 
 Round 10 | German motorcycle Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: Liqui Moly Motorrad Grand Prix Deutschland | Class: Moto3
-2022-06-17 TBD | Free Practice 1
-2022-06-17 TBD | Free Practice 2
-2022-06-18 TBD | Free Practice 3
-2022-06-18 TBD | Qualifying 1
-2022-06-18 TBD | Qualifying 2
-2022-06-19 TBD | Warm Up
-2022-06-19 TBD | Race | Winner: Izan Guevara | Team: GasGas Aspar Team
+2022-06-17 07:00 UTC | Free Practice 1
+2022-06-17 11:15 UTC | Free Practice 2
+2022-06-18 07:00 UTC | Free Practice 3
+2022-06-18 10:35 UTC | Qualifying 1
+2022-06-18 11:00 UTC | Qualifying 2
+2022-06-19 07:00 UTC | Warm Up
+2022-06-19 09:00 UTC | Race | Winner: Izan Guevara | Team: GasGas Aspar Team
 
 Round 11 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Motul TT Assen | Class: Moto3
-2022-06-24 TBD | Free Practice 1
-2022-06-24 TBD | Free Practice 2
-2022-06-25 TBD | Free Practice 3
-2022-06-25 TBD | Qualifying 1
-2022-06-25 TBD | Qualifying 2
-2022-06-26 TBD | Warm Up
-2022-06-26 TBD | Race | Winner: Ayumu Sasaki | Team: Sterilgarda Husqvarna Max
+2022-06-24 07:00 UTC | Free Practice 1
+2022-06-24 11:15 UTC | Free Practice 2
+2022-06-25 07:00 UTC | Free Practice 3
+2022-06-25 10:35 UTC | Qualifying 1
+2022-06-25 11:00 UTC | Qualifying 2
+2022-06-26 07:00 UTC | Warm Up
+2022-06-26 09:00 UTC | Race | Winner: Ayumu Sasaki | Team: Sterilgarda Husqvarna Max
 
 Round 12 | British motorcycle Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: Monster Energy British Grand Prix | Class: Moto3
-2022-08-05 TBD | Free Practice 1
-2022-08-05 TBD | Free Practice 2
-2022-08-06 TBD | Free Practice 3
-2022-08-06 TBD | Qualifying 1
-2022-08-06 TBD | Qualifying 2
-2022-08-07 TBD | Warm Up
-2022-08-07 TBD | Race | Winner: Dennis Foggia | Team: Leopard Racing
+2022-08-05 08:00 UTC | Free Practice 1
+2022-08-05 12:15 UTC | Free Practice 2
+2022-08-06 08:00 UTC | Free Practice 3
+2022-08-06 11:35 UTC | Qualifying 1
+2022-08-06 12:00 UTC | Qualifying 2
+2022-08-07 08:20 UTC | Warm Up
+2022-08-07 10:20 UTC | Race | Winner: Dennis Foggia | Team: Leopard Racing
 
 Round 13 | Austrian motorcycle Grand Prix | Red Bull Ring | Spielberg | Country: AT | Official: CryptoData Motorrad Grand Prix von Österreich | Class: Moto3
-2022-08-19 TBD | Free Practice 1
-2022-08-19 TBD | Free Practice 2
-2022-08-20 TBD | Free Practice 3
-2022-08-20 TBD | Qualifying 1
-2022-08-20 TBD | Qualifying 2
-2022-08-21 TBD | Warm Up
-2022-08-21 TBD | Race | Winner: Ayumu Sasaki | Team: Sterilgarda Husqvarna Max
+2022-08-19 07:00 UTC | Free Practice 1
+2022-08-19 11:15 UTC | Free Practice 2
+2022-08-20 07:00 UTC | Free Practice 3
+2022-08-20 10:35 UTC | Qualifying 1
+2022-08-20 11:00 UTC | Qualifying 2
+2022-08-21 07:00 UTC | Warm Up
+2022-08-21 09:00 UTC | Race | Winner: Ayumu Sasaki | Team: Sterilgarda Husqvarna Max
 
 Round 14 | San Marino and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio Gryfyn di San Marino e della Riviera di Rimini | Class: Moto3
-2022-09-02 TBD | Free Practice 1
-2022-09-02 TBD | Free Practice 2
-2022-09-03 TBD | Free Practice 3
-2022-09-03 TBD | Qualifying 1
-2022-09-03 TBD | Qualifying 2
-2022-09-04 TBD | Warm Up
-2022-09-04 TBD | Race | Winner: Dennis Foggia | Team: Leopard Racing
+2022-09-02 07:00 UTC | Free Practice 1
+2022-09-02 11:15 UTC | Free Practice 2
+2022-09-03 07:00 UTC | Free Practice 3
+2022-09-03 10:35 UTC | Qualifying 1
+2022-09-03 11:00 UTC | Qualifying 2
+2022-09-04 07:00 UTC | Warm Up
+2022-09-04 09:00 UTC | Race | Winner: Dennis Foggia | Team: Leopard Racing
 
 Round 15 | Aragon motorcycle Grand Prix | MotorLand Aragón | Alcañiz | Country: ES | Official: Gran Premio Animoca Brands de Aragón | Class: Moto3
-2022-09-16 TBD | Free Practice 1
-2022-09-16 TBD | Free Practice 2
-2022-09-17 TBD | Free Practice 3
-2022-09-17 TBD | Qualifying 1
-2022-09-17 TBD | Qualifying 2
-2022-09-18 TBD | Warm Up
-2022-09-18 TBD | Race | Winner: Izan Guevara | Team: AutoSolar GasGas Aspar Team
+2022-09-16 07:00 UTC | Free Practice 1
+2022-09-16 11:15 UTC | Free Practice 2
+2022-09-17 07:00 UTC | Free Practice 3
+2022-09-17 10:35 UTC | Qualifying 1
+2022-09-17 11:00 UTC | Qualifying 2
+2022-09-18 07:00 UTC | Warm Up
+2022-09-18 09:00 UTC | Race | Winner: Izan Guevara | Team: AutoSolar GasGas Aspar Team
 
 Round 16 | Japanese motorcycle Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Motul Grand Prix of Japan | Class: Moto3
-2022-09-23 TBD | Free Practice 1
-2022-09-23 TBD | Free Practice 2
+2022-09-23 04:15 UTC | Free Practice 1
+2022-09-24 00:00 UTC | Free Practice 2
 2022-09-24 TBD | Free Practice 3
-2022-09-24 TBD | Qualifying 1
-2022-09-24 TBD | Qualifying 2
-2022-09-25 TBD | Warm Up
-2022-09-25 TBD | Race | Winner: Izan Guevara | Team: AutoSolar GasGas Aspar Team
+2022-09-24 03:35 UTC | Qualifying 1
+2022-09-24 04:00 UTC | Qualifying 2
+2022-09-25 01:00 UTC | Warm Up
+2022-09-25 03:00 UTC | Race | Winner: Izan Guevara | Team: AutoSolar GasGas Aspar Team
 
 Round 17 | Thailand motorcycle Grand Prix | Buriram International Circuit | Buriram | Country: TH | Official: OR Thailand Grand Prix | Class: Moto3
-2022-09-30 TBD | Free Practice 1
-2022-09-30 TBD | Free Practice 2
-2022-10-01 TBD | Free Practice 3
-2022-10-01 TBD | Qualifying 1
-2022-10-01 TBD | Qualifying 2
-2022-10-02 TBD | Warm Up
-2022-10-02 TBD | Race | Winner: Dennis Foggia | Team: Leopard Racing
+2022-09-30 02:00 UTC | Free Practice 1
+2022-09-30 06:15 UTC | Free Practice 2
+2022-10-01 02:00 UTC | Free Practice 3
+2022-10-01 05:35 UTC | Qualifying 1
+2022-10-01 06:00 UTC | Qualifying 2
+2022-10-02 03:00 UTC | Warm Up
+2022-10-02 05:00 UTC | Race | Winner: Dennis Foggia | Team: Leopard Racing
 
 Round 18 | Australian motorcycle Grand Prix | Phillip Island Grand Prix Circuit | Cowes | Country: AU | Official: Animoca Brands Australian Motorcycle Grand Prix | Class: Moto3
-2022-10-14 TBD | Free Practice 1
-2022-10-14 TBD | Free Practice 2
-2022-10-15 TBD | Free Practice 3
-2022-10-15 TBD | Qualifying 1
-2022-10-15 TBD | Qualifying 2
-2022-10-16 TBD | Warm Up
-2022-10-16 TBD | Race | Winner: Izan Guevara | Team: Gaviota GasGas Aspar Team
+2022-10-13 22:00 UTC | Free Practice 1
+2022-10-14 02:15 UTC | Free Practice 2
+2022-10-14 22:00 UTC | Free Practice 3
+2022-10-15 01:35 UTC | Qualifying 1
+2022-10-15 02:00 UTC | Qualifying 2
+2022-10-15 22:00 UTC | Warm Up
+2022-10-16 00:00 UTC | Race | Winner: Izan Guevara | Team: Gaviota GasGas Aspar Team
 
 Round 19 | Malaysian motorcycle Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Petronas Grand Prix of Malaysia | Class: Moto3
-2022-10-21 TBD | Free Practice 1
-2022-10-21 TBD | Free Practice 2
-2022-10-22 TBD | Free Practice 3
-2022-10-22 TBD | Qualifying 1
-2022-10-22 TBD | Qualifying 2
-2022-10-23 TBD | Warm Up
-2022-10-23 TBD | Race | Winner: John McPhee | Team: Sterilgarda Husqvarna Max
+2022-10-21 01:00 UTC | Free Practice 1
+2022-10-21 05:15 UTC | Free Practice 2
+2022-10-22 01:00 UTC | Free Practice 3
+2022-10-22 04:35 UTC | Qualifying 1
+2022-10-22 05:00 UTC | Qualifying 2
+2022-10-23 02:00 UTC | Warm Up
+2022-10-23 04:00 UTC | Race | Winner: John McPhee | Team: Sterilgarda Husqvarna Max
 
 Round 20 | Valencian Community motorcycle Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Motul de la Comunitat Valenciana | Class: Moto3
-2022-11-04 TBD | Free Practice 1
-2022-11-04 TBD | Free Practice 2
-2022-11-05 TBD | Free Practice 3
-2022-11-05 TBD | Qualifying 1
-2022-11-05 TBD | Qualifying 2
-2022-11-06 TBD | Warm Up
-2022-11-06 TBD | Race | Winner: Izan Guevara | Team: Valresa GasGas Aspar Team
+2022-11-04 08:00 UTC | Free Practice 1
+2022-11-04 12:15 UTC | Free Practice 2
+2022-11-05 08:00 UTC | Free Practice 3
+2022-11-05 11:35 UTC | Qualifying 1
+2022-11-05 12:00 UTC | Qualifying 2
+2022-11-06 08:00 UTC | Warm Up
+2022-11-06 10:00 UTC | Race | Winner: Izan Guevara | Team: Valresa GasGas Aspar Team
