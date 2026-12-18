@@ -9,7 +9,7 @@
       "circuit": "Lusail International Circuit",
       "location": "Lusail",
       "country": "QA",
-      "official_name": "23x15px",
+      "official_name": "Commercialbank Grand Prix of Qatar",
       "class_label": "125cc",
       "sessions": [
         {
@@ -47,7 +47,7 @@
       "circuit": "Circuito de Jerez",
       "location": "Jerez de la Frontera",
       "country": "ES",
-      "official_name": "23x15px",
+      "official_name": "Gran Premio bwin de España",
       "class_label": "125cc",
       "sessions": [
         {
@@ -85,7 +85,7 @@
       "circuit": "Autódromo do Estoril",
       "location": "Alcabideche",
       "country": "PT",
-      "official_name": "23x15px",
+      "official_name": "bwin Portuguese Grand Prix",
       "class_label": "125cc",
       "sessions": [
         {
@@ -123,7 +123,7 @@
       "circuit": "Bugatti Circuit",
       "location": "Le Mans",
       "country": "FR",
-      "official_name": "23x15px",
+      "official_name": "Monster Energy Grand Prix de France",
       "class_label": "125cc",
       "sessions": [
         {
@@ -161,7 +161,7 @@
       "circuit": "Circuit de Catalunya",
       "location": "Montmeló",
       "country": "ES",
-      "official_name": "23x15px",
+      "official_name": "Gran Premi Aperol de Catalunya",
       "class_label": "125cc",
       "sessions": [
         {
@@ -199,7 +199,7 @@
       "circuit": "Silverstone Circuit",
       "location": "Silverstone",
       "country": "GB",
-      "official_name": "23x15px",
+      "official_name": "AirAsia British Grand Prix",
       "class_label": "125cc",
       "sessions": [
         {
@@ -237,7 +237,7 @@
       "circuit": "TT Circuit Assen",
       "location": "Assen",
       "country": "NL",
-      "official_name": "23x15px",
+      "official_name": "Iveco TT Assen",
       "class_label": "125cc",
       "sessions": [
         {
@@ -275,7 +275,7 @@
       "circuit": "Mugello Circuit",
       "location": "Scarperia e San Piero",
       "country": "IT",
-      "official_name": "23x15px",
+      "official_name": "Gran Premio d'Italia TIM",
       "class_label": "125cc",
       "sessions": [
         {
@@ -313,7 +313,7 @@
       "circuit": "Sachsenring",
       "location": "Hohenstein-Ernstthal",
       "country": "DE",
-      "official_name": "23x15px",
+      "official_name": "eni Motorrad Grand Prix Deutschland",
       "class_label": "125cc",
       "sessions": [
         {
@@ -351,7 +351,7 @@
       "circuit": "Brno Circuit",
       "location": "Brno",
       "country": "CZ",
-      "official_name": "23x15px",
+      "official_name": "Cardion AB Grand Prix České republiky",
       "class_label": "125cc",
       "sessions": [
         {
@@ -389,7 +389,7 @@
       "circuit": "Indianapolis Motor Speedway",
       "location": "Speedway",
       "country": "US",
-      "official_name": "23x15px",
+      "official_name": "Red Bull Indianapolis Grand Prix",
       "class_label": "125cc",
       "sessions": [
         {
@@ -427,7 +427,7 @@
       "circuit": "Misano World Circuit",
       "location": "Misano Adriatico",
       "country": "IT",
-      "official_name": "23x15px",
+      "official_name": "Gran Premio Aperol di San Marino e Della Riviera di Rimini",
       "class_label": "125cc",
       "sessions": [
         {
@@ -465,7 +465,7 @@
       "circuit": "MotorLand Aragón",
       "location": "Alcañiz",
       "country": "ES",
-      "official_name": "23x15px",
+      "official_name": "Gran Premio de Aragón",
       "class_label": "125cc",
       "sessions": [
         {
@@ -503,7 +503,7 @@
       "circuit": "Twin Ring Motegi",
       "location": "Motegi",
       "country": "JP",
-      "official_name": "23x15px",
+      "official_name": "Grand Prix of Japan",
       "class_label": "125cc",
       "sessions": [
         {
@@ -541,7 +541,7 @@
       "circuit": "Phillip Island Grand Prix Circuit",
       "location": "Ventnor",
       "country": "AU",
-      "official_name": "23x15px",
+      "official_name": "Iveco Australian Motorcycle Grand Prix",
       "class_label": "125cc",
       "sessions": [
         {
@@ -579,7 +579,7 @@
       "circuit": "Sepang International Circuit",
       "location": "Sepang",
       "country": "MY",
-      "official_name": "23x15px",
+      "official_name": "Shell Advance Malaysian Motorcycle Grand Prix",
       "class_label": "125cc",
       "sessions": [
         {
@@ -617,7 +617,7 @@
       "circuit": "Circuit Ricardo Tormo",
       "location": "Cheste",
       "country": "ES",
-      "official_name": "23x15px",
+      "official_name": "Gran Premio Generali de la Comunitat Valenciana",
       "class_label": "125cc",
       "sessions": [
         {

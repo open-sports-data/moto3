@@ -31,7 +31,7 @@
               "points": 16
             },
             {
-              "pos": "4{{refn|name=1p|1-position penalty for exceeding track limits.|group=\"n\"}}",
+              "pos": "4",
               "driver": "Jaume Masiá",
               "team": "Honda",
               "points": 13
@@ -43,13 +43,13 @@
               "points": 11
             },
             {
-              "pos": "6{{refn|name=1p|group=\"n\"}}",
+              "pos": "6",
               "driver": "Gabriel Rodrigo",
               "team": "Honda",
               "points": 10
             },
             {
-              "pos": "7{{refn|name=1p|group=\"n\"}}",
+              "pos": "7",
               "driver": "Jeremy Alcoba",
               "team": "Honda",
               "points": 9
@@ -67,7 +67,7 @@
               "points": 7
             },
             {
-              "pos": "10{{refn|name=1p|group=\"n\"}}",
+              "pos": "10",
               "driver": "Raúl Fernández",
               "team": "KTM",
               "points": 6
@@ -97,7 +97,7 @@
               "points": 2
             },
             {
-              "pos": "15{{refn|name=1p|group=\"n\"}}",
+              "pos": "15",
               "driver": "Tony Arbolino",
               "team": "Honda",
               "points": 1
@@ -294,7 +294,7 @@
               "points": 2
             },
             {
-              "pos": "15{{refn|1-position penalty for exceeding track limits on the last lap.|group=\"n\"}}",
+              "pos": "15",
               "driver": "Jeremy Alcoba",
               "team": "Honda",
               "points": 1
@@ -819,19 +819,19 @@
               "points": 16
             },
             {
-              "pos": "4{{refn|name=1p|1-position penalty for exceeding track limits on the last lap.|group=\"n\"}}",
+              "pos": "4",
               "driver": "Ai Ogura",
               "team": "Honda",
               "points": 13
             },
             {
-              "pos": "5{{refn|name=1p|group=\"n\"}}",
+              "pos": "5",
               "driver": "Celestino Vietti",
               "team": "KTM",
               "points": 11
             },
             {
-              "pos": "6{{refn|2-position penalty for exceeding track limits on the last lap.|group=\"n\"}}",
+              "pos": "6",
               "driver": "Darryn Binder",
               "team": "KTM",
               "points": 10
@@ -867,7 +867,7 @@
               "points": 5
             },
             {
-              "pos": "12{{refn|name=1p|group=\"n\"}}",
+              "pos": "12",
               "driver": "Andrea Migno",
               "team": "KTM",
               "points": 4
@@ -957,13 +957,13 @@
               "points": 0
             },
             {
-              "pos": "27{{refn|name=1p|group=\"n\"}}",
+              "pos": "27",
               "driver": "Davide Pizzoli",
               "team": "KTM",
               "points": 0
             },
             {
-              "pos": "28{{refn|name=1p|group=\"n\"}}",
+              "pos": "28",
               "driver": "Jason Dupasquier",
               "team": "KTM",
               "points": 0
@@ -1064,7 +1064,7 @@
               "points": 5
             },
             {
-              "pos": "12{{refn|1-position penalty for irresponsible riding.|group=\"n\"}}",
+              "pos": "12",
               "driver": "Filip Salač",
               "team": "Honda",
               "points": 4
@@ -1512,7 +1512,7 @@
               "points": 0
             },
             {
-              "pos": "22{{refn|name=1p|group=\"n\"}}",
+              "pos": "22",
               "driver": "Barry Baltus",
               "team": "KTM",
               "points": 0
@@ -1619,13 +1619,13 @@
               "points": 10
             },
             {
-              "pos": "7{{refn|name=1p|1-position penalty for exceeding track limits on the last lap.|group=\"n\"}}",
+              "pos": "7",
               "driver": "Jaume Masiá",
               "team": "Honda",
               "points": 9
             },
             {
-              "pos": "8{{refn|name=1p|group=\"n\"}}",
+              "pos": "8",
               "driver": "Celestino Vietti",
               "team": "KTM",
               "points": 8
