@@ -5,7 +5,7 @@
   "rounds": [
     {
       "round": 1,
-      "grand_prix": "File:Flag of Qatar.svg",
+      "grand_prix": "Qatar motorcycle Grand Prix",
       "circuit": "Lusail International Circuit",
       "location": "Lusail",
       "country": "QA",
@@ -43,7 +43,7 @@
     },
     {
       "round": 2,
-      "grand_prix": "File:Flag of Spain.svg",
+      "grand_prix": "Spanish motorcycle Grand Prix",
       "circuit": "Circuito de Jerez",
       "location": "Jerez de la Frontera",
       "country": "ES",
@@ -81,7 +81,7 @@
     },
     {
       "round": 3,
-      "grand_prix": "File:Flag of Portugal.svg",
+      "grand_prix": "Portuguese motorcycle Grand Prix",
       "circuit": "Autódromo do Estoril",
       "location": "Alcabideche",
       "country": "PT",
@@ -119,7 +119,7 @@
     },
     {
       "round": 4,
-      "grand_prix": "File:Flag of France.svg",
+      "grand_prix": "French motorcycle Grand Prix",
       "circuit": "Bugatti Circuit",
       "location": "Le Mans",
       "country": "FR",
@@ -157,7 +157,7 @@
     },
     {
       "round": 5,
-      "grand_prix": "File:Flag of Catalonia.svg",
+      "grand_prix": "Catalan motorcycle Grand Prix",
       "circuit": "Circuit de Catalunya",
       "location": "Montmeló",
       "country": "ES",
@@ -195,7 +195,7 @@
     },
     {
       "round": 6,
-      "grand_prix": "File:Flag of the United Kingdom.svg",
+      "grand_prix": "British motorcycle Grand Prix",
       "circuit": "Silverstone Circuit",
       "location": "Silverstone",
       "country": "GB",
@@ -233,7 +233,7 @@
     },
     {
       "round": 7,
-      "grand_prix": "File:Flag of the Netherlands.svg",
+      "grand_prix": "Dutch TT",
       "circuit": "TT Circuit Assen",
       "location": "Assen",
       "country": "NL",
@@ -271,7 +271,7 @@
     },
     {
       "round": 8,
-      "grand_prix": "File:Flag of Italy.svg",
+      "grand_prix": "Italian motorcycle Grand Prix",
       "circuit": "Mugello Circuit",
       "location": "Scarperia e San Piero",
       "country": "IT",
@@ -309,7 +309,7 @@
     },
     {
       "round": 9,
-      "grand_prix": "File:Flag of Germany.svg",
+      "grand_prix": "German motorcycle Grand Prix",
       "circuit": "Sachsenring",
       "location": "Hohenstein-Ernstthal",
       "country": "DE",
@@ -347,7 +347,7 @@
     },
     {
       "round": 10,
-      "grand_prix": "File:Flag of the Czech Republic.svg",
+      "grand_prix": "Czech Republic motorcycle Grand Prix",
       "circuit": "Brno Circuit",
       "location": "Brno",
       "country": "CZ",
@@ -385,7 +385,7 @@
     },
     {
       "round": 11,
-      "grand_prix": "File:Flag of Indianapolis.svg",
+      "grand_prix": "Indianapolis motorcycle Grand Prix",
       "circuit": "Indianapolis Motor Speedway",
       "location": "Speedway",
       "country": "US",
@@ -423,7 +423,7 @@
     },
     {
       "round": 12,
-      "grand_prix": "File:Flag of San Marino.svg",
+      "grand_prix": "San Marino and Rimini Riviera motorcycle Grand Prix",
       "circuit": "Misano World Circuit",
       "location": "Misano Adriatico",
       "country": "IT",
@@ -461,7 +461,7 @@
     },
     {
       "round": 13,
-      "grand_prix": "File:Flag of Aragon.svg",
+      "grand_prix": "Aragon motorcycle Grand Prix",
       "circuit": "MotorLand Aragón",
       "location": "Alcañiz",
       "country": "ES",
@@ -499,7 +499,7 @@
     },
     {
       "round": 14,
-      "grand_prix": "File:Flag of Japan.svg",
+      "grand_prix": "Japanese motorcycle Grand Prix",
       "circuit": "Twin Ring Motegi",
       "location": "Motegi",
       "country": "JP",
@@ -537,7 +537,7 @@
     },
     {
       "round": 15,
-      "grand_prix": "File:Flag of Australia (converted).svg",
+      "grand_prix": "Australian motorcycle Grand Prix",
       "circuit": "Phillip Island Grand Prix Circuit",
       "location": "Ventnor",
       "country": "AU",
@@ -575,7 +575,7 @@
     },
     {
       "round": 16,
-      "grand_prix": "File:Flag of Malaysia.svg",
+      "grand_prix": "Malaysian motorcycle Grand Prix",
       "circuit": "Sepang International Circuit",
       "location": "Sepang",
       "country": "MY",
@@ -613,7 +613,7 @@
     },
     {
       "round": 17,
-      "grand_prix": "File:Bandera de la Comunidad Valenciana (2x3).svg",
+      "grand_prix": "Valencian Community motorcycle Grand Prix",
       "circuit": "Circuit Ricardo Tormo",
       "location": "Cheste",
       "country": "ES",

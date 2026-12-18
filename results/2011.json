@@ -7,7 +7,7 @@
   "rounds": [
     {
       "round": 1,
-      "grand_prix": "File:Flag of Qatar.svg",
+      "grand_prix": "Qatar motorcycle Grand Prix",
       "date": "2011-03-20",
       "sessions": {
         "RACE": {
@@ -210,7 +210,7 @@
     },
     {
       "round": 2,
-      "grand_prix": "File:Flag of Spain.svg",
+      "grand_prix": "Spanish motorcycle Grand Prix",
       "date": "2011-04-03",
       "sessions": {
         "RACE": {
@@ -431,7 +431,7 @@
     },
     {
       "round": 3,
-      "grand_prix": "File:Flag of Portugal.svg",
+      "grand_prix": "Portuguese motorcycle Grand Prix",
       "date": "2011-05-01",
       "sessions": {
         "RACE": {
@@ -640,7 +640,7 @@
     },
     {
       "round": 4,
-      "grand_prix": "File:Flag of France.svg",
+      "grand_prix": "French motorcycle Grand Prix",
       "date": "2011-05-15",
       "sessions": {
         "RACE": {
@@ -855,7 +855,7 @@
     },
     {
       "round": 5,
-      "grand_prix": "File:Flag of Catalonia.svg",
+      "grand_prix": "Catalan motorcycle Grand Prix",
       "date": "2011-06-05",
       "sessions": {
         "RACE": {
@@ -1076,7 +1076,7 @@
     },
     {
       "round": 6,
-      "grand_prix": "File:Flag of the United Kingdom.svg",
+      "grand_prix": "British motorcycle Grand Prix",
       "date": "2011-06-12",
       "sessions": {
         "RACE": {
@@ -1279,7 +1279,7 @@
     },
     {
       "round": 7,
-      "grand_prix": "File:Flag of the Netherlands.svg",
+      "grand_prix": "Dutch TT",
       "date": "2011-06-25",
       "sessions": {
         "RACE": {
@@ -1512,7 +1512,7 @@
     },
     {
       "round": 8,
-      "grand_prix": "File:Flag of Italy.svg",
+      "grand_prix": "Italian motorcycle Grand Prix",
       "date": "2011-07-03",
       "sessions": {
         "RACE": {
@@ -1733,7 +1733,7 @@
     },
     {
       "round": 9,
-      "grand_prix": "File:Flag of Germany.svg",
+      "grand_prix": "German motorcycle Grand Prix",
       "date": "2011-07-17",
       "sessions": {
         "RACE": {
@@ -1966,7 +1966,7 @@
     },
     {
       "round": 10,
-      "grand_prix": "File:Flag of the Czech Republic.svg",
+      "grand_prix": "Czech Republic motorcycle Grand Prix",
       "date": "2011-08-14",
       "sessions": {
         "RACE": {
@@ -2193,7 +2193,7 @@
     },
     {
       "round": 11,
-      "grand_prix": "File:Flag of Indianapolis.svg",
+      "grand_prix": "Indianapolis motorcycle Grand Prix",
       "date": "2011-08-28",
       "sessions": {
         "RACE": {
@@ -2396,7 +2396,7 @@
     },
     {
       "round": 12,
-      "grand_prix": "File:Flag of San Marino.svg",
+      "grand_prix": "San Marino and Rimini Riviera motorcycle Grand Prix",
       "date": "2011-09-04",
       "sessions": {
         "RACE": {
@@ -2629,7 +2629,7 @@
     },
     {
       "round": 13,
-      "grand_prix": "File:Flag of Aragon.svg",
+      "grand_prix": "Aragon motorcycle Grand Prix",
       "date": "2011-09-18",
       "sessions": {
         "RACE": {
@@ -2844,7 +2844,7 @@
     },
     {
       "round": 14,
-      "grand_prix": "File:Flag of Japan.svg",
+      "grand_prix": "Japanese motorcycle Grand Prix",
       "date": "2011-10-02",
       "sessions": {
         "RACE": {
@@ -3071,7 +3071,7 @@
     },
     {
       "round": 15,
-      "grand_prix": "File:Flag of Australia (converted).svg",
+      "grand_prix": "Australian motorcycle Grand Prix",
       "date": "2011-10-16",
       "sessions": {
         "RACE": {
@@ -3304,7 +3304,7 @@
     },
     {
       "round": 16,
-      "grand_prix": "File:Flag of Malaysia.svg",
+      "grand_prix": "Malaysian motorcycle Grand Prix",
       "date": "2011-10-23",
       "sessions": {
         "RACE": {
@@ -3513,7 +3513,7 @@
     },
     {
       "round": 17,
-      "grand_prix": "File:Bandera de la Comunidad Valenciana (2x3).svg",
+      "grand_prix": "Valencian Community motorcycle Grand Prix",
       "date": "2011-11-06",
       "sessions": {
         "RACE": {
